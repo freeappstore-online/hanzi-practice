@@ -11,10 +11,15 @@ import type { ReviewEvent } from './review'
 /**
  * Card practice, as in the Language app: one card at a time, the character hidden, you draw it,
  * the card turns green (or flashes red on a wrong stroke) and the next character comes up by itself.
+ * Optional rounds after drawing: pick the meaning, pick the pinyin, from four choices each.
  */
 const CHARS=CATALOG.filter(i=>i.kind==='character')
-const OUTLINE_KEY='hanzi-practice:cards-outline'
-const readOutline=()=>{try{return localStorage.getItem(OUTLINE_KEY)==='1'}catch{return false}}
+const OPTIONS_KEY='hanzi-practice:cards-options'
+type Options={outline:boolean;meaning:boolean;pinyin:boolean}
+const DEFAULTS:Options={outline:false,meaning:false,pinyin:false}
+const readOptions=():Options=>{try{return {...DEFAULTS,...JSON.parse(localStorage.getItem(OPTIONS_KEY)??'{}')}}catch{return DEFAULTS}}
+const plain=(s:string)=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
+const shuffle=<T,>(list:T[])=>{const a=[...list];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 
 // Reviews that are due first, then new characters in course order, then the longest-waiting ones.
 function pick(stats:StudyStats,recent:string[]):StudyItem {
@@ -27,29 +32,57 @@ function pick(stats:StudyStats,recent:string[]):StudyItem {
   return rest[0]??CHARS[0]
 }
 
+// Four answers: the right one and three others; for pinyin, same-sounding syllables with other tones first.
+function choices(item:StudyItem,field:'meaning'|'pinyin'):string[] {
+  const right=item[field]
+  const others=[...new Set(CHARS.map(i=>i[field]).filter(v=>v!==right))]
+  const close=field==='pinyin'?shuffle(others.filter(v=>plain(v)===plain(right))):[]
+  const picked=[...close,...shuffle(others.filter(v=>!close.includes(v)))].slice(0,3)
+  return shuffle([right,...picked])
+}
+
+type Phase='draw'|'meaning'|'pinyin'|'done'
 type Result=null|'correct'|'wrong'
 export function PracticeCards({stats,onCharacterComplete,onReviewEvent,onPacks}:{
   stats:StudyStats;onCharacterComplete:(a:Attempt)=>void;onReviewEvent:(e:ReviewEvent)=>void;onPacks:()=>void
 }) {
   const recent=useRef<string[]>([])
   const [item,setItem]=useState<StudyItem>(()=>pick(stats,[]))
-  const [outline,setOutline]=useState(readOutline)
+  const [options,setOptions]=useState(readOptions)
+  const [showOptions,setShowOptions]=useState(false)
   const [round,setRound]=useState(0)
+  const [phase,setPhase]=useState<Phase>('draw')
   const [result,setResult]=useState<Result>(null)
   const [strokes,setStrokes]=useState({done:0,total:0})
   const [mistakes,setMistakes]=useState(0)
+  const [choice,setChoice]=useState<{list:string[];picked:string|null}>({list:[],picked:null})
   const [score,setScore]=useState({cards:0,clean:0,streak:0})
   const [failed,setFailed]=useState(false)
   const node=useRef<HTMLDivElement>(null),writer=useRef<HanziWriter|null>(null)
-  const attempt=useRef<ReviewEvent|null>(null),hints=useRef(0),advanceTimer=useRef<ReturnType<typeof setTimeout>>(undefined),flashTimer=useRef<ReturnType<typeof setTimeout>>(undefined)
-  const callbacks=useRef({onCharacterComplete,onReviewEvent,stats})
-  callbacks.current={onCharacterComplete,onReviewEvent,stats}
-  const mode=outline?'guided':'recall'
+  const attempt=useRef<ReviewEvent|null>(null),hints=useRef(0),missed=useRef(false)
+  const advanceTimer=useRef<ReturnType<typeof setTimeout>>(undefined),flashTimer=useRef<ReturnType<typeof setTimeout>>(undefined)
+  const live=useRef({onCharacterComplete,onReviewEvent,stats,options,item})
+  live.current={onCharacterComplete,onReviewEvent,stats,options,item}
+  const mode=options.outline?'guided':'recall'
 
-  const advance=()=>{
+  const setOption=(key:keyof Options)=>{const next={...options,[key]:!options[key]};setOptions(next);try{localStorage.setItem(OPTIONS_KEY,JSON.stringify(next))}catch{/* Kept for this tab. */}}
+  const goNext=(delay:number)=>{
     clearTimeout(advanceTimer.current)
-    recent.current=[item.text,...recent.current].slice(0,8)
-    setItem(pick(callbacks.current.stats,recent.current))
+    advanceTimer.current=setTimeout(()=>{const cur=live.current.item;recent.current=[cur.text,...recent.current].slice(0,8);setItem(pick(live.current.stats,recent.current))},delay)
+  }
+  const finish=(delay:number)=>{
+    const clean=!missed.current
+    setScore(s=>({cards:s.cards+1,clean:s.clean+Number(clean),streak:clean?s.streak+1:0}))
+    setPhase('done');goNext(delay)
+  }
+  // After drawing: meaning round, then pinyin round, then the next card.
+  const nextRound=(from:Phase,delay:number)=>{
+    const o=live.current.options,cur=live.current.item
+    const order:Phase[]=['meaning','pinyin']
+    const upcoming=order.slice(from==='draw'?0:order.indexOf(from)+1).find(p=>o[p as 'meaning'|'pinyin'])
+    if(!upcoming){finish(delay);return}
+    clearTimeout(advanceTimer.current)
+    advanceTimer.current=setTimeout(()=>{setResult(null);setChoice({list:choices(cur,upcoming as 'meaning'|'pinyin'),picked:null});setPhase(upcoming)},from==='draw'?700:delay)
   }
   const play=(text=item.text)=>{try{void new Audio(audioPath(text)).play().catch(()=>{})}catch{/* Audio is optional. */}}
 
@@ -57,11 +90,12 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent,onPacks}:
     const target=node.current
     if(!target)return
     let canceled=false
-    setResult(null);setMistakes(0);setStrokes({done:0,total:0});setFailed(false);hints.current=0
+    setPhase('draw');setResult(null);setMistakes(0);setStrokes({done:0,total:0});setFailed(false);setChoice({list:[],picked:null})
+    hints.current=0;missed.current=false
     attempt.current={id:crypto.randomUUID(),character:item.text,mode,mistakes:0,hints:0,at:new Date().toISOString(),completed:false}
     const css=getComputedStyle(document.documentElement)
     const size=target.clientWidth||280
-    const w=new HanziWriter(target,{width:size,height:size,padding:20,showCharacter:false,showOutline:outline,
+    const w=new HanziWriter(target,{width:size,height:size,padding:20,showCharacter:false,showOutline:options.outline,
       strokeColor:css.getPropertyValue('--ink').trim(),drawingColor:css.getPropertyValue('--accent').trim(),
       highlightColor:css.getPropertyValue('--success').trim(),outlineColor:css.getPropertyValue(document.documentElement.dataset.theme==='dark'?'--muted':'--accent-soft').trim(),
       charDataLoader:loadCharacterData,strokeAnimationSpeed:1,delayBetweenStrokes:250})
@@ -74,8 +108,9 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent,onPacks}:
       void w.quiz({showHintAfterMisses:3,highlightOnComplete:true,
         onMistake:d=>{
           if(canceled||!attempt.current)return
+          missed.current=true
           attempt.current={...attempt.current,mistakes:d.totalMistakes,at:new Date().toISOString()}
-          setMistakes(d.totalMistakes);setResult('wrong');callbacks.current.onReviewEvent(attempt.current)
+          setMistakes(d.totalMistakes);setResult('wrong');live.current.onReviewEvent(attempt.current)
           clearTimeout(flashTimer.current);flashTimer.current=setTimeout(()=>setResult(r=>r==='wrong'?null:r),450)
         },
         onCorrectStroke:d=>{if(!canceled)setStrokes(s=>({...s,done:d.strokeNum+1}))},
@@ -84,52 +119,77 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent,onPacks}:
           const done={...attempt.current,mistakes:d.totalMistakes,hints:hints.current,completed:true,at:new Date().toISOString()}
           attempt.current=null
           clearTimeout(flashTimer.current);setResult('correct');play(done.character)
-          callbacks.current.onReviewEvent(done)
-          callbacks.current.onCharacterComplete({character:done.character,mode:done.mode,mistakes:done.mistakes,hints:done.hints,at:done.at})
-          const clean=!done.mistakes&&!done.hints
-          setScore(s=>({cards:s.cards+1,clean:s.clean+Number(clean),streak:clean?s.streak+1:0}))
-          advanceTimer.current=setTimeout(()=>{recent.current=[done.character,...recent.current].slice(0,8);setItem(pick(callbacks.current.stats,recent.current))},1300)
+          live.current.onReviewEvent(done)
+          live.current.onCharacterComplete({character:done.character,mode:done.mode,mistakes:done.mistakes,hints:done.hints,at:done.at})
+          nextRound('draw',1300)
         },
       })
     }).catch(()=>{if(!canceled)setFailed(true)})
     // Warm the next likely card so it opens instantly.
-    void loadCharacterData(pick(callbacks.current.stats,[item.text,...recent.current]).text).catch(()=>{})
+    void loadCharacterData(pick(live.current.stats,[item.text,...recent.current]).text).catch(()=>{})
     return ()=>{canceled=true;clearTimeout(advanceTimer.current);clearTimeout(flashTimer.current);resize.disconnect();w.cancelQuiz();target.replaceChildren();writer.current=null}
-  },[item.id,outline,round])
+  },[item.id,options.outline,round])
 
+  const answer=(value:string)=>{
+    if(choice.picked||(phase!=='meaning'&&phase!=='pinyin'))return
+    const right=value===item[phase]
+    if(!right)missed.current=true
+    setChoice(c=>({...c,picked:value}));setResult(right?'correct':'wrong')
+    if(phase==='pinyin')play()
+    nextRound(phase,right?600:1400)
+  }
   const hint=()=>{
     if(!attempt.current||!writer.current)return
-    hints.current++;attempt.current={...attempt.current,hints:hints.current,at:new Date().toISOString()}
-    callbacks.current.onReviewEvent(attempt.current)
+    hints.current++;missed.current=true;attempt.current={...attempt.current,hints:hints.current,at:new Date().toISOString()}
+    live.current.onReviewEvent(attempt.current)
     void writer.current.highlightStroke(strokes.done)
   }
-  const toggleOutline=()=>{const next=!outline;setOutline(next);try{localStorage.setItem(OUTLINE_KEY,next?'1':'0')}catch{/* Kept for this tab. */}}
-  const skip=()=>{setScore(s=>({...s,streak:0}));advance()}
+  const skip=()=>{setScore(s=>({...s,streak:0}));goNext(0)}
 
+  const drawing=phase==='draw'
+  const hideMeaning=options.meaning&&(drawing||phase==='meaning')
+  const hidePinyin=options.pinyin&&phase!=='done'&&phase!=='meaning'?true:options.pinyin&&phase==='meaning'
   const tone=result==='correct'?'border-success bg-success-soft':result==='wrong'?'border-danger bg-danger-soft ring-2 ring-danger ring-inset':'border-line-strong'
+  const question=phase==='meaning'?'What does it mean?':phase==='pinyin'?'How is it pronounced?':''
   return <div className="mx-auto flex max-w-md flex-col gap-3">
     <div className="flex items-center justify-between gap-2">
       <h1 className="text-2xl font-bold">Practice</h1>
       <div className="flex items-center gap-1">
-        <Button iconOnly role="switch" aria-checked={outline} aria-label="Show outline" title={outline?'Outline on':'From memory'} onClick={toggleOutline}><PracticeIcon name={outline?'guide':'memory'}/></Button>
+        <Button aria-expanded={showOptions} onClick={()=>setShowOptions(v=>!v)}>Options</Button>
         <Button onClick={onPacks}>Packs</Button>
       </div>
     </div>
+    {showOptions&&<fieldset className="grid gap-2 rounded-2xl border border-line-strong bg-panel p-3 text-sm">
+      <legend className="px-1 text-xs font-bold uppercase tracking-wide text-muted">Card options</legend>
+      <label className="flex min-h-9 items-center justify-between gap-3"><span>Show outline while drawing</span><input type="checkbox" checked={options.outline} onChange={()=>setOption('outline')}/></label>
+      <label className="flex min-h-9 items-center justify-between gap-3"><span>Then pick the meaning (4 choices)</span><input type="checkbox" checked={options.meaning} onChange={()=>setOption('meaning')}/></label>
+      <label className="flex min-h-9 items-center justify-between gap-3"><span>Then pick the pinyin (4 choices)</span><input type="checkbox" checked={options.pinyin} onChange={()=>setOption('pinyin')}/></label>
+    </fieldset>}
     <div className="flex justify-center gap-4 text-xs font-semibold tabular-nums text-muted" aria-live="polite">
       <span>{score.cards} done</span><span>{score.clean} clean</span><span>🔥 {score.streak}</span>
     </div>
     <div className={`flex flex-col items-center gap-2 rounded-[2rem] border p-4 text-center shadow-[var(--shadow-soft)] transition-colors duration-200 ${tone}`} style={{background:result?undefined:'var(--card-gradient)'}}>
-      <button type="button" className="display-font text-4xl leading-none text-ink" onClick={()=>play()} aria-label={`Play ${item.pinyin}`} title="Play sound">{item.pinyin} 🔊</button>
-      <p className="min-h-5 text-base text-muted">{item.meaning}</p>
+      <button type="button" className="display-font min-h-10 text-4xl leading-none text-ink" onClick={()=>play()} aria-label={hidePinyin?'Play sound':`Play ${item.pinyin}`} title="Play sound">{hidePinyin?(hideMeaning?'🔊 Listen':'🔊'):`${item.pinyin} 🔊`}</button>
+      <p className="min-h-5 text-base text-muted">{hideMeaning?' ':item.meaning}</p>
       <div className="relative aspect-square w-full max-w-[min(320px,calc(100svh-340px))] min-w-[200px] overflow-hidden rounded-2xl bg-paper">
         <svg aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full text-line-strong" viewBox="0 0 100 100"><path d="M50 0V100 M0 50H100 M0 0L100 100 M100 0L0 100" stroke="currentColor" strokeWidth=".4" strokeDasharray="2 2"/></svg>
-        <div key={`${item.id}:${outline}:${round}`} ref={node} role="img" aria-label={`Draw the character for ${item.pinyin}`} className="relative aspect-square w-full touch-none select-none"/>
+        <div key={`${item.id}:${options.outline}:${round}`} ref={node} role="img" aria-label={`Draw the character for ${hidePinyin?'this sound':item.pinyin}`} className={`relative aspect-square w-full touch-none select-none ${drawing?'':'pointer-events-none'}`}/>
       </div>
-      <p className="text-xs tabular-nums text-muted">{result==='correct'?<span className="display-font text-lg text-success">{item.text} ✓</span>:`${strokes.done}/${strokes.total} strokes${mistakes?` · ${mistakes} wrong`:''}`}</p>
+      {question?<div className="w-full" role="group" aria-label={question}>
+        <p className="mb-2 text-sm font-bold">{question}</p>
+        <div className="grid grid-cols-2 gap-2">
+          {choice.list.map(value=>{
+            const right=value===item[phase as 'meaning'|'pinyin'],picked=choice.picked===value
+            const look=!choice.picked?'border-line-strong bg-panel hover:bg-paper-deep':right?'border-success bg-success-soft text-success':picked?'border-danger bg-danger-soft text-danger':'border-line opacity-60'
+            return <button key={value} type="button" disabled={!!choice.picked} onClick={()=>answer(value)} className={`min-h-12 rounded-2xl border px-2 py-2 text-sm font-semibold ${phase==='pinyin'?'display-font text-lg':''} ${look}`}>{value}</button>
+          })}
+        </div>
+      </div>
+      :<p className="text-xs tabular-nums text-muted">{phase==='done'||result==='correct'?<span className="display-font text-lg text-success">{item.text} ✓</span>:`${strokes.done}/${strokes.total} strokes${mistakes?` · ${mistakes} wrong`:''}`}</p>}
     </div>
     {failed&&<p role="alert" className="text-center text-sm text-danger">Couldn't load this character. <button className="underline" onClick={()=>setRound(n=>n+1)}>Retry</button></p>}
     <div className="flex justify-center gap-2">
-      <Button iconOnly aria-label="Show next stroke" title="Show next stroke" disabled={!!result&&result!=='wrong'} onClick={hint}><PracticeIcon name="hint"/></Button>
+      <Button iconOnly aria-label="Show next stroke" title="Show next stroke" disabled={!drawing} onClick={hint}><PracticeIcon name="hint"/></Button>
       <Button iconOnly aria-label="Start this card again" title="Start again" onClick={()=>setRound(n=>n+1)}><PracticeIcon name="restart"/></Button>
       <Button iconOnly aria-label="Skip to next character" title="Skip" onClick={skip}><PracticeIcon name="next"/></Button>
     </div>
