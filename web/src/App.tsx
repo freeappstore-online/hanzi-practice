@@ -35,7 +35,7 @@ export default function App() {
     setPath(href);dispatchEvent(new PopStateEvent('popstate'))
   },[])
   useEffect(()=>{const sync=()=>setPath(location.pathname);addEventListener('popstate',sync);return()=>removeEventListener('popstate',sync)},[])
-  return <Shell app={fas} appName="Hanzi" nav={[]} onNavigate={navigate} profileHref="/profile"><Screens path={path} navigate={navigate}/></Shell>
+  return <Shell app={fas} appName="Hanzi" nav={[]} statusBar={false} onNavigate={navigate} profileHref="/profile"><Screens path={path} navigate={navigate}/></Shell>
 }
 function Screens({path,navigate}:{path:string;navigate:(href:string,replace?:boolean)=>void}) {
   const data=useStudyProgress()

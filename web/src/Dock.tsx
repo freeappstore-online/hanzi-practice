@@ -10,7 +10,7 @@ const PACK_PATHS=['/','/pack','/session']
 export function Dock({items,currentPath,onNavigate}:{items:DockItem[];currentPath:string;onNavigate:(href:string)=>void}) {
   const path=currentPath.split(/[?#]/)[0]!
   const current=PACK_PATHS.includes(path)?'/':path
-  return <nav aria-label="Main" className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-panel/92 px-2 pt-1 pb-[calc(env(safe-area-inset-bottom)+0.25rem)] backdrop-blur-2xl lg:static lg:mb-4 lg:border-0 lg:bg-transparent lg:p-0 lg:backdrop-blur-none">
+  return <nav aria-label="Main" className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-panel-glass px-2 pt-1 pb-[calc(env(safe-area-inset-bottom)+0.25rem)] backdrop-blur-2xl lg:static lg:mb-4 lg:border-0 lg:bg-transparent lg:p-0 lg:backdrop-blur-none">
     <div className="mx-auto grid max-w-md grid-cols-5 lg:flex lg:max-w-none lg:gap-1">
       {items.map(item=>{
         const active=current===item.href
