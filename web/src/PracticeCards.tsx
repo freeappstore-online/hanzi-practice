@@ -43,8 +43,8 @@ function choices(item:StudyItem,field:'meaning'|'pinyin'):string[] {
 
 type Phase='draw'|'meaning'|'pinyin'|'done'
 type Result=null|'correct'|'wrong'
-export function PracticeCards({stats,onCharacterComplete,onReviewEvent,onPacks}:{
-  stats:StudyStats;onCharacterComplete:(a:Attempt)=>void;onReviewEvent:(e:ReviewEvent)=>void;onPacks:()=>void
+export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
+  stats:StudyStats;onCharacterComplete:(a:Attempt)=>void;onReviewEvent:(e:ReviewEvent)=>void
 }) {
   const recent=useRef<string[]>([])
   const [item,setItem]=useState<StudyItem>(()=>pick(stats,[]))
@@ -151,27 +151,15 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent,onPacks}:
   const hidePinyin=options.pinyin&&phase!=='done'&&phase!=='meaning'?true:options.pinyin&&phase==='meaning'
   const tone=result==='correct'?'border-success bg-success-soft':result==='wrong'?'border-danger bg-danger-soft ring-2 ring-danger ring-inset':'border-line-strong'
   const question=phase==='meaning'?'What does it mean?':phase==='pinyin'?'How is it pronounced?':''
-  return <div className="mx-auto flex max-w-md flex-col gap-3">
-    <div className="flex items-center justify-between gap-2">
-      <h1 className="text-2xl font-bold">Practice</h1>
-      <div className="flex items-center gap-1">
-        <Button aria-expanded={showOptions} onClick={()=>setShowOptions(v=>!v)}>Options</Button>
-        <Button onClick={onPacks}>Packs</Button>
-      </div>
-    </div>
-    {showOptions&&<fieldset className="grid gap-2 rounded-2xl border border-line-strong bg-panel p-3 text-sm">
-      <legend className="px-1 text-xs font-bold uppercase tracking-wide text-muted">Card options</legend>
-      <label className="flex min-h-9 items-center justify-between gap-3"><span>Show outline while drawing</span><input type="checkbox" checked={options.outline} onChange={()=>setOption('outline')}/></label>
-      <label className="flex min-h-9 items-center justify-between gap-3"><span>Then pick the meaning (4 choices)</span><input type="checkbox" checked={options.meaning} onChange={()=>setOption('meaning')}/></label>
-      <label className="flex min-h-9 items-center justify-between gap-3"><span>Then pick the pinyin (4 choices)</span><input type="checkbox" checked={options.pinyin} onChange={()=>setOption('pinyin')}/></label>
-    </fieldset>}
-    <div className="flex justify-center gap-4 text-xs font-semibold tabular-nums text-muted" aria-live="polite">
-      <span>{score.cards} done</span><span>{score.clean} clean</span><span>🔥 {score.streak}</span>
-    </div>
-    <div className={`flex flex-col items-center gap-2 rounded-[2rem] border p-4 text-center shadow-[var(--shadow-soft)] transition-colors duration-200 ${tone}`} style={{background:result?undefined:'var(--card-gradient)'}}>
+  // Everything fits one screen under the top bar: the board shrinks with the window height.
+  const board=question?'max-w-[min(440px,calc(100svh-380px))]':'max-w-[min(440px,calc(100svh-240px))]'
+  return <div className="mx-auto flex max-w-md flex-col gap-2">
+    <h1 className="sr-only">Practice</h1>
+    <p className="sr-only" aria-live="polite">{score.cards} done, {score.clean} clean, streak {score.streak}</p>
+    <div className={`flex flex-col items-center gap-1.5 rounded-[2rem] border p-3 text-center shadow-[var(--shadow-soft)] transition-colors duration-200 ${tone}`} style={{background:result?undefined:'var(--card-gradient)'}}>
       <button type="button" className="display-font min-h-10 text-4xl leading-none text-ink" onClick={()=>play()} aria-label={hidePinyin?'Play sound':`Play ${item.pinyin}`} title="Play sound">{hidePinyin?(hideMeaning?'🔊 Listen':'🔊'):`${item.pinyin} 🔊`}</button>
-      <p className="min-h-5 text-base text-muted">{hideMeaning?' ':item.meaning}</p>
-      <div className="relative aspect-square w-full max-w-[min(320px,calc(100svh-340px))] min-w-[200px] overflow-hidden rounded-2xl bg-paper">
+      <p className="min-h-5 text-sm text-muted">{hideMeaning?' ':item.meaning}</p>
+      <div className={`relative aspect-square w-full ${board} min-w-[180px] overflow-hidden rounded-2xl bg-paper`}>
         <svg aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full text-line-strong" viewBox="0 0 100 100"><path d="M50 0V100 M0 50H100 M0 0L100 100 M100 0L0 100" stroke="currentColor" strokeWidth=".4" strokeDasharray="2 2"/></svg>
         <div key={`${item.id}:${options.outline}:${round}`} ref={node} role="img" aria-label={`Draw the character for ${hidePinyin?'this sound':item.pinyin}`} className={`relative aspect-square w-full touch-none select-none ${drawing?'':'pointer-events-none'}`}/>
       </div>
@@ -192,6 +180,13 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent,onPacks}:
       <Button iconOnly aria-label="Show next stroke" title="Show next stroke" disabled={!drawing} onClick={hint}><PracticeIcon name="hint"/></Button>
       <Button iconOnly aria-label="Start this card again" title="Start again" onClick={()=>setRound(n=>n+1)}><PracticeIcon name="restart"/></Button>
       <Button iconOnly aria-label="Skip to next character" title="Skip" onClick={skip}><PracticeIcon name="next"/></Button>
+      <Button iconOnly aria-label="Card options" title="Options" aria-expanded={showOptions} onClick={()=>setShowOptions(v=>!v)}><PracticeIcon name="filters"/></Button>
     </div>
+    {showOptions&&<fieldset className="grid gap-2 rounded-2xl border border-line-strong bg-panel p-3 text-sm">
+      <legend className="px-1 text-xs font-bold uppercase tracking-wide text-muted">Card options</legend>
+      <label className="flex min-h-9 items-center justify-between gap-3"><span>Show outline while drawing</span><input type="checkbox" checked={options.outline} onChange={()=>setOption('outline')}/></label>
+      <label className="flex min-h-9 items-center justify-between gap-3"><span>Then pick the meaning (4 choices)</span><input type="checkbox" checked={options.meaning} onChange={()=>setOption('meaning')}/></label>
+      <label className="flex min-h-9 items-center justify-between gap-3"><span>Then pick the pinyin (4 choices)</span><input type="checkbox" checked={options.pinyin} onChange={()=>setOption('pinyin')}/></label>
+    </fieldset>}
   </div>
 }

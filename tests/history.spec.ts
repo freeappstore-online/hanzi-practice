@@ -5,7 +5,7 @@ const key='hanzi-practice:history:v1'
 test('recent packs retain independent checkpoints, word outcomes, completion percentages and skipped items',async({page})=>{
   test.setTimeout(60000)
   await page.setViewportSize({width:320,height:800})
-  await page.goto('/')
+  await page.goto('/packs')
   await page.evaluate(()=>{
     localStorage.removeItem('hanzi-practice:history:v1')
     localStorage.setItem('hanzi-practice:preferences:v1',JSON.stringify({character:'一',autoplay:false}))
@@ -62,7 +62,7 @@ test('recent packs retain independent checkpoints, word outcomes, completion per
 })
 
 test('new packs created in another tab remain available without changing the active queue',async({page,context})=>{
-  await page.goto('/')
+  await page.goto('/packs')
   await openLibrary(page)
   await page.getByPlaceholder('Search this pack').fill('一')
   await page.getByRole('button',{name:/Practice \d+ matching items/}).click()
@@ -81,7 +81,7 @@ test('new packs created in another tab remain available without changing the act
 
 
 test('browsing and reloading does not invent a practice run',async({page})=>{
-  await page.goto('/')
+  await page.goto('/packs')
   await page.reload()
   await expect(page.getByRole('region',{name:'Recent practice'})).toHaveCount(0)
   await expect(page.getByRole('button',{name:'Resume practice',exact:true})).toHaveCount(0)

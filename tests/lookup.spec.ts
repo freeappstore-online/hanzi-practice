@@ -2,10 +2,10 @@ import {test,expect} from '@playwright/test'
 import {draw} from './helpers'
 
 test('lookup is a separate quiet screen and searches Hanzi, pinyin and English without pack filters',async({page})=>{
-  await page.setViewportSize({width:320,height:800});await page.goto('/')
+  await page.setViewportSize({width:320,height:800});await page.goto('/packs')
   await page.getByRole('button',{name:'Open pack HSK 3',exact:true}).click()
   await page.getByRole('button',{name:'Back to packs'}).click()
-  await page.getByRole('button',{name:'Character lookup',exact:true}).click()
+  await page.getByRole('navigation',{name:'Main'}).getByRole('link',{name:'Lookup',exact:true}).click()
   await expect(page).toHaveURL(/\/lookup$/)
   await expect(page.getByRole('heading',{name:'Lookup',exact:true})).toBeVisible()
   await expect(page.getByRole('article')).toHaveCount(0)

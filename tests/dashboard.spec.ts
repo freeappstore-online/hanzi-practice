@@ -3,8 +3,8 @@ import {setFilters,draw} from './helpers'
 
 test('mobile dashboard discovers packs across dimensions and opens an inspectable selection',async({page})=>{
   await page.addInitScript(()=>{if(!localStorage.getItem('hanzi-practice:study:v1'))localStorage.setItem('hanzi-practice:study:v1',JSON.stringify({search:'rice',filters:{hsk:['hsk:3']}}))})
-  await page.setViewportSize({width:320,height:800});await page.goto('/')
-  await expect(page).toHaveURL(/\/$/)
+  await page.setViewportSize({width:320,height:800});await page.goto('/packs')
+  await expect(page).toHaveURL(/\/packs$/)
   await expect(page.getByRole('button',{name:'Open pack HSK 1',exact:true})).toBeVisible()
   await expect(page.getByRole('button',{name:'Practice 一',exact:true})).toHaveCount(0)
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
@@ -29,7 +29,7 @@ test('mobile dashboard discovers packs across dimensions and opens an inspectabl
 })
 
 test('saved filter packs are searchable and can start directly with exactly their matching items',async({page})=>{
-  await page.goto('/');await setFilters(page,{'Content':['Words'],'HSK':['HSK 1'],'Topic':['Food & drink'],'Audio':['Human audio']})
+  await page.goto('/packs');await setFilters(page,{'Content':['Words'],'HSK':['HSK 1'],'Topic':['Food & drink'],'Audio':['Human audio']})
   await page.getByRole('button',{name:'Save selection',exact:true}).click()
   await page.getByRole('textbox',{name:'Name',exact:true}).fill('My food')
   await page.getByRole('button',{name:'Save',exact:true}).click()

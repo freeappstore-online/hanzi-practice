@@ -9,7 +9,7 @@ const built = readdirSync(assets).filter(name => name.endsWith('.css'))
 
 test('Tailwind compiles app tokens and SDK-only menu utilities', () => {
   // The app never uses these drawer classes: losing @source must fail this test.
-  for (const selector of [['bg', 'panel'], ['text', 'ink'], ['bg', 'popover'], ['w', '72']].map(parts => '.' + parts.join('-') + '{')) {
+  for (const selector of [['bg', 'panel'], ['text', 'ink'], ['bg', 'popover'], ['w', '\\[288px\\]']].map(parts => '.' + parts.join('-') + '{')) {
     assert.ok(built.includes(selector), 'Missing compiled utility: ' + selector);
   }
   assert.ok(built.includes('animation:var(--animate-' + 'sdk-drawer)'));

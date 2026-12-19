@@ -17,8 +17,14 @@ const descriptions:Record<AudioSource,string>={
 function Arrow({down=false}:{down?:boolean}) {
   return <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d={down?'M12 4v16m-7-7 7 7 7-7':'M12 20V4m-7 7 7-7 7 7'} /></svg>
 }
-export function Profile({app}:{app:FreeAppStore}) {
-  useDocumentTitle('Profile — Hanzi')
+function Go({href,label,detail,navigate}:{href:string;label:string;detail:string;navigate:(href:string)=>void}) {
+  return <a href={href} onClick={e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();navigate(href)}}
+    className="flex min-h-12 items-center justify-between gap-3 rounded border border-line bg-panel px-3 hover:bg-paper-deep">
+    <span><span className="block font-bold">{label}</span><span className="block text-sm text-muted">{detail}</span></span><span aria-hidden="true">→</span>
+  </a>
+}
+export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=>void}) {
+  useDocumentTitle('Settings — Hanzi')
   const {user,signIn,signOut}=useAuth(app)
   const {settings,save,error}=useAudioSettings()
   const player=useRef<HTMLAudioElement>(null)
@@ -36,7 +42,11 @@ export function Profile({app}:{app:FreeAppStore}) {
     save({...settings,order})
   }
   return <div className="mx-auto max-w-xl">
-    <PageHeader title="Profile" />
+    <PageHeader title="Settings" />
+    <nav aria-label="More" className="mb-5 grid gap-2">
+      <Go href="/packs" label="Packs" detail="Study sets, filters, saved selections and recent practice" navigate={navigate}/>
+      <Go href="/about" label="About" detail="How it works, backup and credits" navigate={navigate}/>
+    </nav>
     <div className="mb-5 flex items-center gap-3">
       <Avatar user={user} size={36} /><span className="min-w-0 flex-1 truncate font-bold">{user?.login ?? 'On this device'}</span>
       <Button iconOnly aria-label={user ? 'Sign out' : 'Sign in'} title={user ? 'Sign out' : 'Sign in'} onClick={user ? signOut : signIn}><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M10 4H4v16h6M10 12h11m-4-4 4 4-4 4" /></svg></Button>
