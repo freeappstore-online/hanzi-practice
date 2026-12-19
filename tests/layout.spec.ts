@@ -11,7 +11,8 @@ for(const size of [{width:390,height:844},{width:360,height:640},{width:1280,hei
     await expect(header.getByRole('link',{name:'Settings',exact:true})).toBeVisible()
     await expect(header).not.toContainText('Hanzi')
     await expect(page.locator('[data-fas-bottom-nav]')).toHaveCount(0)
-    await expect(page.getByRole('heading',{name:'Practice'})).toBeHidden()
+    // The heading is for screen readers only: it takes no room on screen.
+    expect((await page.getByRole('heading',{name:'Practice'}).boundingBox())!.height).toBeLessThanOrEqual(1)
     await expect(page.getByRole('button',{name:'Card options'})).toBeVisible()
     await expect(page.getByRole('img',{name:/Draw the character/})).toBeVisible()
     expect((await header.boundingBox())!.height).toBeLessThanOrEqual(64)

@@ -18,7 +18,7 @@ test('mobile dashboard discovers packs across dimensions and opens an inspectabl
   await expect(page.getByRole('heading',{name:'Food & drink',exact:true})).toBeVisible()
   await page.getByRole('button',{name:'Back to packs'}).click()
   await page.reload()
-  await expect(page).toHaveURL(/\/$/)
+  await expect(page).toHaveURL(/\/packs$/)
   for(const category of ['kind','type','tone','audio','strokes','status']){
     await page.getByRole('combobox',{name:'Browse packs by'}).selectOption(category)
     await expect(page.getByRole('button',{name:/^Open pack /}).first()).toBeVisible()
