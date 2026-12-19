@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { initApp } from '@freeappstore/sdk'
-import { PageHeader, Shell, type NavItem } from '@freeappstore/sdk/ui'
+import { PageHeader, Shell } from '@freeappstore/sdk/ui'
 import { Profile } from './Profile'
 import { About } from './About'
 import { CharacterLookup } from './CharacterLookup'
@@ -11,7 +11,7 @@ import { StudyLibrary } from './StudyLibrary'
 import { StudyProgress } from './StudyProgress'
 import { PracticeSession } from './PracticeSession'
 import { PracticeCards } from './PracticeCards'
-import { Dock } from './Dock'
+import { Dock, type DockItem } from './Dock'
 import { useStudyProgress } from './useStudyProgress'
 import { CATALOG, EMPTY_FILTERS, ITEM_BY_ID, filterCatalog, studyStats, type StudyItem } from './catalog'
 import { DEFAULT_SELECTION, SESSION_KEY, STUDY_KEY, createSession, parseSession, readStudyPreferences, type Session, type Selection, type StudyPreferences } from './study-state'
@@ -21,12 +21,12 @@ import { Button } from './Button'
 import { HISTORY_KEY, emptyHistory, mergeHistory, newRun, parseHistory, resumeRun, runStats, advanceRun, type PracticeHistory } from './practice-history'
 const fas=initApp({appId:'hanzi-practice'})
 const svg=(d:ReactNode)=><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden>{d}</svg>
-const NAV:NavItem[]=[
-  {label:'Practice',href:'/practice',title:'Practice — Hanzi',icon:svg(<path d="M4 16l1-4 8.5-8.5a2 2 0 012.8 2.8L7.8 14.8 4 16z" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"/>)},
-  {label:'Packs',href:'/',title:'Packs — Hanzi',icon:svg(<><rect x="3" y="3" width="6" height="6" rx="1.5" stroke="currentColor" strokeWidth="1.8"/><rect x="11" y="3" width="6" height="6" rx="1.5" stroke="currentColor" strokeWidth="1.8"/><rect x="3" y="11" width="6" height="6" rx="1.5" stroke="currentColor" strokeWidth="1.8"/><rect x="11" y="11" width="6" height="6" rx="1.5" stroke="currentColor" strokeWidth="1.8"/></>)},
-  {label:'Lookup',href:'/lookup',title:'Lookup — Hanzi',icon:svg(<><circle cx="8.5" cy="8.5" r="5.5" stroke="currentColor" strokeWidth="1.8"/><path d="M13 13l3.5 3.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/></>)},
-  {label:'Progress',href:'/progress',title:'Progress — Hanzi',icon:svg(<path d="M4 16V11M10 16V5M16 16V8" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>)},
-  {label:'About',href:'/about',title:'About — Hanzi',icon:svg(<><circle cx="10" cy="10" r="7" stroke="currentColor" strokeWidth="1.8"/><path d="M10 9v4.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/><circle cx="10" cy="6.5" r="1" fill="currentColor"/></>)},
+const NAV:DockItem[]=[
+  {label:'Practice',href:'/practice',icon:svg(<path d="M4 16l1-4 8.5-8.5a2 2 0 012.8 2.8L7.8 14.8 4 16z" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"/>)},
+  {label:'Packs',href:'/',icon:svg(<><rect x="3" y="3" width="6" height="6" rx="1.5" stroke="currentColor" strokeWidth="1.8"/><rect x="11" y="3" width="6" height="6" rx="1.5" stroke="currentColor" strokeWidth="1.8"/><rect x="3" y="11" width="6" height="6" rx="1.5" stroke="currentColor" strokeWidth="1.8"/><rect x="11" y="11" width="6" height="6" rx="1.5" stroke="currentColor" strokeWidth="1.8"/></>)},
+  {label:'Lookup',href:'/lookup',icon:svg(<><circle cx="8.5" cy="8.5" r="5.5" stroke="currentColor" strokeWidth="1.8"/><path d="M13 13l3.5 3.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/></>)},
+  {label:'Progress',href:'/progress',icon:svg(<path d="M4 16V11M10 16V5M16 16V8" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>)},
+  {label:'About',href:'/about',icon:svg(<><circle cx="10" cy="10" r="7" stroke="currentColor" strokeWidth="1.8"/><path d="M10 9v4.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/><circle cx="10" cy="6.5" r="1" fill="currentColor"/></>)},
 ]
 export default function App() {
   const [path,setPath]=useState(location.pathname)
@@ -35,7 +35,7 @@ export default function App() {
     setPath(href);dispatchEvent(new PopStateEvent('popstate'))
   },[])
   useEffect(()=>{const sync=()=>setPath(location.pathname);addEventListener('popstate',sync);return()=>removeEventListener('popstate',sync)},[])
-  return <Shell app={fas} appName="Hanzi" nav={NAV} renderNav={nav=><Dock {...nav}/>} statusBar={false} onNavigate={navigate} profileHref="/profile"><Screens path={path} navigate={navigate}/></Shell>
+  return <Shell app={fas} appName="Hanzi" nav={[]} onNavigate={navigate} profileHref="/profile"><Screens path={path} navigate={navigate}/></Shell>
 }
 function Screens({path,navigate}:{path:string;navigate:(href:string,replace?:boolean)=>void}) {
   const data=useStudyProgress()
@@ -100,6 +100,7 @@ function Screens({path,navigate}:{path:string;navigate:(href:string,replace?:boo
   const due=filterCatalog({...EMPTY_FILTERS,status:['status:due']},'',stats,now).length
   const updateStudy=(value:StudyPreferences)=>setStudy(value)
   return <div className="mx-auto w-full max-w-5xl p-4 pb-24 sm:p-7 sm:pb-24 lg:pb-7">
+    <Dock items={NAV} currentPath={path} onNavigate={href=>navigate(href)}/>
     {(warning||data.warning)&&<p role="alert" className="mb-4 rounded border border-warning bg-warning-soft p-3 text-sm">{warning||data.warning}</p>}
     {path==='/session' ? (session&&item ? <>
       <div className="sr-only"><PageHeader title="Practice session"/></div>
