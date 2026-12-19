@@ -6,10 +6,10 @@ import { About } from './About'
 import { CharacterLookup } from './CharacterLookup'
 import { PracticeDashboard } from './PracticeDashboard'
 import { PracticeHistory as RecentPractice } from './PracticeHistory'
-import { PracticeIcon } from './PracticeIcon'
 import { StudyLibrary } from './StudyLibrary'
 import { StudyProgress } from './StudyProgress'
 import { PracticeSession } from './PracticeSession'
+import { Dock } from './Dock'
 import { useStudyProgress } from './useStudyProgress'
 import { CATALOG, EMPTY_FILTERS, ITEM_BY_ID, filterCatalog, studyStats, type StudyItem } from './catalog'
 import { DEFAULT_SELECTION, SESSION_KEY, STUDY_KEY, createSession, parseSession, readStudyPreferences, type Session, type Selection, type StudyPreferences } from './study-state'
@@ -18,7 +18,13 @@ import type { Mode } from './progress'
 import { Button } from './Button'
 import { HISTORY_KEY, emptyHistory, mergeHistory, newRun, parseHistory, resumeRun, runStats, advanceRun, type PracticeHistory } from './practice-history'
 const fas=initApp({appId:'hanzi-practice'})
-const NAV:NavItem[]=[{label:'Packs',href:'/',title:'Packs — Hanzi'},{label:'Lookup',href:'/lookup',title:'Lookup — Hanzi'},{label:'Progress',href:'/progress',title:'Progress — Hanzi'},{label:'About',href:'/about',title:'About — Hanzi'}]
+const svg=(d:React.ReactNode)=><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden>{d}</svg>
+const NAV:NavItem[]=[
+  {label:'Practice',href:'/',title:'Practice — Hanzi',icon:svg(<path d="M4 16l1-4 8.5-8.5a2 2 0 012.8 2.8L7.8 14.8 4 16z" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"/>)},
+  {label:'Lookup',href:'/lookup',title:'Lookup — Hanzi',icon:svg(<><circle cx="8.5" cy="8.5" r="5.5" stroke="currentColor" strokeWidth="1.8"/><path d="M13 13l3.5 3.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/></>)},
+  {label:'Progress',href:'/progress',title:'Progress — Hanzi',icon:svg(<path d="M4 16V11M10 16V5M16 16V8" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>)},
+  {label:'About',href:'/about',title:'About — Hanzi',icon:svg(<><circle cx="10" cy="10" r="7" stroke="currentColor" strokeWidth="1.8"/><path d="M10 9v4.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/><circle cx="10" cy="6.5" r="1" fill="currentColor"/></>)},
+]
 export default function App() {
   const [path,setPath]=useState(location.pathname)
   const navigate=useCallback((href:string,replace=false)=>{
@@ -26,7 +32,7 @@ export default function App() {
     setPath(href);dispatchEvent(new PopStateEvent('popstate'))
   },[])
   useEffect(()=>{const sync=()=>setPath(location.pathname);addEventListener('popstate',sync);return()=>removeEventListener('popstate',sync)},[])
-  return <Shell app={fas} appName="Hanzi" nav={NAV} onNavigate={navigate} profileHref="/profile"><Screens path={path} navigate={navigate}/></Shell>
+  return <Shell app={fas} appName="Hanzi" nav={NAV} renderNav={nav=><Dock {...nav}/>} statusBar={false} onNavigate={navigate} profileHref="/profile"><Screens path={path} navigate={navigate}/></Shell>
 }
 function Screens({path,navigate}:{path:string;navigate:(href:string,replace?:boolean)=>void}) {
   const data=useStudyProgress()
@@ -90,7 +96,7 @@ function Screens({path,navigate}:{path:string;navigate:(href:string,replace?:boo
   const openSelection=(selection:Selection)=>{setStudy({...selection,saved:study.saved});navigate('/pack')}
   const due=filterCatalog({...EMPTY_FILTERS,status:['status:due']},'',stats,now).length
   const updateStudy=(value:StudyPreferences)=>setStudy(value)
-  return <div className="mx-auto w-full max-w-5xl p-4 sm:p-7">
+  return <div className="mx-auto w-full max-w-5xl p-4 pb-24 sm:p-7 sm:pb-24 lg:pb-7">
     {(warning||data.warning)&&<p role="alert" className="mb-4 rounded border border-warning bg-warning-soft p-3 text-sm">{warning||data.warning}</p>}
     {path==='/session' ? (session&&item ? <>
       <div className="sr-only"><PageHeader title="Practice session"/></div>
@@ -98,7 +104,7 @@ function Screens({path,navigate}:{path:string;navigate:(href:string,replace?:boo
         if(item.kind==='word')data.completeWord(item.text)
         else setPreferences(p=>({...p,character:item.text}))
         setPracticeHistory(h=>({...h,runs:h.runs.map(r=>r.id===h.activeId?{...r,updatedAt:result.at,session:{...r.session,completed:true},results:{...r.results,[item.id]:result}}:r)}))
-      }} onRestart={()=>setSession(s=>({...s,completed:false}))} onJump={index=>setSession(s=>({...s,index,completed:false}))} finishedIds={Object.keys(activeRun!.results)} doneCount={runStats(activeRun!).done} onRemaining={()=>resume(practiceHistory.activeId,returnTo)} onNext={next} backLabel={returnTo==='/progress'?'Back to progress':returnTo==='/lookup'?'Back to lookup':returnTo==='/'?'Back to packs':'Back to filters'} onBack={()=>navigate(returnTo)} />
+      }} onRestart={()=>setSession(s=>({...s,completed:false}))} onJump={index=>setSession(s=>({...s,index,completed:false}))} finishedIds={Object.keys(activeRun!.results)} doneCount={runStats(activeRun!).done} onRemaining={()=>resume(practiceHistory.activeId,returnTo)} onNext={next} backLabel={returnTo==='/progress'?'Back to progress':returnTo==='/lookup'?'Back to lookup':returnTo==='/'?'Back to practice':'Back to filters'} onBack={()=>navigate(returnTo)} />
     </> : <><PageHeader title="Practice"/><Button onClick={()=>navigate('/')}>Choose practice</Button></>)
       : path==='/progress'?<StudyProgress progress={data.progress} stats={stats} practice={(items,mode)=>start(items,undefined,undefined,mode)} selectStatus={selectStatus}/>
       : path==='/lookup'?<CharacterLookup stats={stats} practice={item=>start([item],undefined,item.text,'guided')}/>
@@ -106,7 +112,7 @@ function Screens({path,navigate}:{path:string;navigate:(href:string,replace?:boo
       : path==='/profile'?<Profile app={fas}/>
       : path==='/about'?<About/>
       : <>
-        <div className="flex items-center justify-between gap-3"><PageHeader title="Packs"/><Button iconOnly aria-label="Character lookup" title="Character lookup" onClick={()=>navigate('/lookup')}><PracticeIcon name="search"/></Button></div>
+        <PageHeader title="Practice"/>
         <RecentPractice runs={practiceHistory.runs} resume={resume}/>
         {due>0&&<button className="mb-4 flex min-h-11 w-full items-center justify-between rounded border border-accent bg-accent-soft px-3 text-sm font-bold" onClick={()=>selectStatus('due')}><span>Ready to review</span><span>{due} →</span></button>}
         <PracticeDashboard preferences={study} stats={stats} now={now} open={openSelection} start={start}/>
