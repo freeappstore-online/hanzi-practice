@@ -4,7 +4,7 @@ import type { ShellNavContext } from '@freeappstore/sdk/ui'
  * The main screens, as in the store's other apps: a dock fixed to the bottom up to tablet width
  * (icon over label, clear of the home indicator), and a plain row in the top bar on a computer.
  */
-const PRACTICE_PATHS=['/','/pack','/session']
+const PRACTICE_PATHS=['/','/packs','/pack','/session']
 
 export function Dock({items,currentPath,onNavigate}:ShellNavContext) {
   const path=currentPath.split(/[?#]/)[0]!

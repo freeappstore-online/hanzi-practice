@@ -6,9 +6,11 @@ import { About } from './About'
 import { CharacterLookup } from './CharacterLookup'
 import { PracticeDashboard } from './PracticeDashboard'
 import { PracticeHistory as RecentPractice } from './PracticeHistory'
+import { PracticeIcon } from './PracticeIcon'
 import { StudyLibrary } from './StudyLibrary'
 import { StudyProgress } from './StudyProgress'
 import { PracticeSession } from './PracticeSession'
+import { PracticeCards } from './PracticeCards'
 import { Dock } from './Dock'
 import { useStudyProgress } from './useStudyProgress'
 import { CATALOG, EMPTY_FILTERS, ITEM_BY_ID, filterCatalog, studyStats, type StudyItem } from './catalog'
@@ -25,6 +27,7 @@ const NAV:NavItem[]=[
   {label:'Progress',href:'/progress',title:'Progress — Hanzi',icon:svg(<path d="M4 16V11M10 16V5M16 16V8" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>)},
   {label:'About',href:'/about',title:'About — Hanzi',icon:svg(<><circle cx="10" cy="10" r="7" stroke="currentColor" strokeWidth="1.8"/><path d="M10 9v4.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/><circle cx="10" cy="6.5" r="1" fill="currentColor"/></>)},
 ]
+const RETURN_PATHS=['/','/packs','/pack','/lookup','/progress']
 export default function App() {
   const [path,setPath]=useState(location.pathname)
   const navigate=useCallback((href:string,replace=false)=>{
@@ -41,7 +44,7 @@ function Screens({path,navigate}:{path:string;navigate:(href:string,replace?:boo
   const [warning,setWarning]=useState('')
   const [now,setNow]=useState(Date.now)
   useEffect(()=>{const timer=setInterval(()=>setNow(Date.now()),15000);return()=>clearInterval(timer)},[])
-  const [returnTo,setReturnTo]=useState(()=>{try{const saved=sessionStorage.getItem('hanzi-practice:return-to');return saved&&['/','/pack','/lookup','/progress'].includes(saved)?saved:'/pack'}catch{return '/pack'}})
+  const [returnTo,setReturnTo]=useState(()=>{try{const saved=sessionStorage.getItem('hanzi-practice:return-to');return saved&&RETURN_PATHS.includes(saved)?saved:'/pack'}catch{return '/pack'}})
   const rememberReturn=(value:string)=>{setReturnTo(value);try{sessionStorage.setItem('hanzi-practice:return-to',value)}catch{/* Navigation still works. */}}
   const [practiceHistory,setPracticeHistory]=useState<PracticeHistory>(()=>{
     try {
@@ -80,12 +83,12 @@ function Screens({path,navigate}:{path:string;navigate:(href:string,replace?:boo
   const start=(items:StudyItem[],id?:string,name?:string,mode?:Mode)=>{
     const next=createSession(items,id,mode??(study.filters.status.includes('status:due')?'recall':'guided'))
     if(!next)return
-    rememberReturn(path==='/lookup'||path==='/progress'?path:'/pack')
+    rememberReturn(['/lookup','/progress','/packs'].includes(path)?path:'/pack')
     const run=newRun(next,name||items.slice(0,3).map(i=>i.text).join(' · '))
     setPracticeHistory(h=>({activeId:run.id,runs:[run,...h.runs].slice(0,100)}));navigate('/session')
   }
   const next=useCallback(()=>setPracticeHistory(h=>({...h,runs:h.runs.map(r=>r.id===h.activeId?advanceRun(r):r)})),[])
-  const resume=(id=practiceHistory.activeId,destination='/')=>{
+  const resume=(id=practiceHistory.activeId,destination='/packs')=>{
     rememberReturn(destination)
     setPracticeHistory(h=>({...h,activeId:id,runs:h.runs.map(r=>r.id===id?resumeRun(r):r)}));navigate('/session')
   }
@@ -104,19 +107,20 @@ function Screens({path,navigate}:{path:string;navigate:(href:string,replace?:boo
         if(item.kind==='word')data.completeWord(item.text)
         else setPreferences(p=>({...p,character:item.text}))
         setPracticeHistory(h=>({...h,runs:h.runs.map(r=>r.id===h.activeId?{...r,updatedAt:result.at,session:{...r.session,completed:true},results:{...r.results,[item.id]:result}}:r)}))
-      }} onRestart={()=>setSession(s=>({...s,completed:false}))} onJump={index=>setSession(s=>({...s,index,completed:false}))} finishedIds={Object.keys(activeRun!.results)} doneCount={runStats(activeRun!).done} onRemaining={()=>resume(practiceHistory.activeId,returnTo)} onNext={next} backLabel={returnTo==='/progress'?'Back to progress':returnTo==='/lookup'?'Back to lookup':returnTo==='/'?'Back to practice':'Back to filters'} onBack={()=>navigate(returnTo)} />
+      }} onRestart={()=>setSession(s=>({...s,completed:false}))} onJump={index=>setSession(s=>({...s,index,completed:false}))} finishedIds={Object.keys(activeRun!.results)} doneCount={runStats(activeRun!).done} onRemaining={()=>resume(practiceHistory.activeId,returnTo)} onNext={next} backLabel={returnTo==='/progress'?'Back to progress':returnTo==='/lookup'?'Back to lookup':returnTo==='/packs'?'Back to packs':'Back to filters'} onBack={()=>navigate(returnTo)} />
     </> : <><PageHeader title="Practice"/><Button onClick={()=>navigate('/')}>Choose practice</Button></>)
       : path==='/progress'?<StudyProgress progress={data.progress} stats={stats} practice={(items,mode)=>start(items,undefined,undefined,mode)} selectStatus={selectStatus}/>
       : path==='/lookup'?<CharacterLookup stats={stats} practice={item=>start([item],undefined,item.text,'guided')}/>
-      : path==='/pack'?<StudyLibrary preferences={study} onChange={updateStudy} stats={stats} start={start} onBack={()=>navigate('/')}/>
+      : path==='/pack'?<StudyLibrary preferences={study} onChange={updateStudy} stats={stats} start={start} onBack={()=>navigate('/packs')}/>
       : path==='/profile'?<Profile app={fas}/>
       : path==='/about'?<About/>
-      : <>
-        <PageHeader title="Practice"/>
+      : path==='/packs'?<>
+        <div className="flex items-center gap-2"><Button iconOnly aria-label="Back to cards" title="Back to cards" onClick={()=>navigate('/')}><PracticeIcon name="back"/></Button><PageHeader title="Packs"/></div>
         <RecentPractice runs={practiceHistory.runs} resume={resume}/>
         {due>0&&<button className="mb-4 flex min-h-11 w-full items-center justify-between rounded border border-accent bg-accent-soft px-3 text-sm font-bold" onClick={()=>selectStatus('due')}><span>Ready to review</span><span>{due} →</span></button>}
         <PracticeDashboard preferences={study} stats={stats} now={now} open={openSelection} start={start}/>
       </>
+      : <PracticeCards stats={stats} onCharacterComplete={data.complete} onReviewEvent={data.reviewEvent} onPacks={()=>navigate('/packs')}/>
     }
   </div>
 }
