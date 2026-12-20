@@ -186,3 +186,40 @@ for(const size of [{width:360,height:640},{width:1280,height:800}])for(const pat
     expect(await noVerticalScroll(page)).toBe(true)
   })
 }
+
+// #16: a wrong answer stays red and the card waits for the right one.
+test('a wrong pronunciation pick stays on screen until the right answer is tapped',async({page})=>{
+  await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({outline:true,meaning:true,pinyin:true,first:'pinyin'})))
+  await page.setViewportSize({width:390,height:844});await page.goto('/')
+  await drawOnCard(page,'一')
+  const pinyin=page.getByRole('group',{name:'How is it pronounced?'})
+  await expect(pinyin).toBeVisible()
+  const wrongPick=pinyin.getByRole('button').filter({hasNotText:/^yī$/}).first()
+  const wrongText=(await wrongPick.textContent())!.trim()
+  await wrongPick.click()
+  await expect(pinyin.getByRole('button',{name:`${wrongText}, wrong`})).toBeDisabled()
+  await page.waitForTimeout(1800)
+  await expect(pinyin).toBeVisible()
+  await expect(page.getByRole('group',{name:'What does it mean?'})).toHaveCount(0)
+  await pinyin.getByRole('button',{name:'yī',exact:true}).click()
+  await expect(page.getByRole('group',{name:'What does it mean?'})).toBeVisible()
+})
+
+// #17: new characters come in HSK order, a few at a time, as earlier ones are mastered.
+const seedCards=(page:import('@playwright/test').Page,cards:Record<string,{correct:number;wrong:number;lastSeen:number}>)=>page.addInitScript(c=>localStorage.setItem('hanzi-practice:card-stats:v1',JSON.stringify(c)),cards)
+test('a full learning set keeps Practice on those characters instead of a new one',async({page})=>{
+  const old=Date.now()-86400000
+  await seedCards(page,Object.fromEntries(['一','二','三','四','五'].map((c,i)=>[c,{correct:1,wrong:i===2?2:0,lastSeen:old}])))
+  await page.setViewportSize({width:390,height:844});await page.goto('/')
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-character','三')
+})
+test('once a level is known, Practice moves on to the next HSK level by itself',async({page})=>{
+  const tags=JSON.parse(readFileSync('web/src/character-tags.json','utf8')) as Record<string,{hsk:number|null}>
+  const hsk1=Object.entries(tags).filter(([,t])=>t.hsk===1).map(([c])=>c)
+  await seedCards(page,Object.fromEntries(hsk1.map(c=>[c,{correct:2,wrong:0,lastSeen:Date.now()-86400000}])))
+  await page.setViewportSize({width:390,height:844});await page.goto('/')
+  const shown=await page.getByTestId('practice-screen').getAttribute('data-character')
+  expect(tags[shown!]?.hsk).toBe(2)
+  await page.goto('/progress')
+  await expect(page.getByTestId('current-level')).toContainText('Now learning: HSK 2 · 0 of')
+})

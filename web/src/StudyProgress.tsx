@@ -4,6 +4,7 @@ import { CATALOG, type StudyItem, type StudyStats } from './catalog'
 import { localDay, type Mode, type Progress } from './progress'
 import { isRetired, unretire, useCardStats } from './card-stats'
 import { usePracticeOptions } from './practice-options'
+import { currentLevel } from './progression'
 
 /**
  * Per-character stats, laid out like the Language app's stats (#14): summary tiles, what to focus on,
@@ -37,6 +38,7 @@ export function StudyProgress({progress,stats,practice,selectStatus}:{progress:P
   const seen=rows.filter(r=>r.total>0),unseen=rows.filter(r=>!r.seen)
   const struggling=seen.filter(r=>r.pct<50),learning=seen.filter(r=>r.pct>=50&&r.pct<90),mastered=seen.filter(r=>r.pct>=90&&r.total>=3)
   const retired=rows.filter(r=>r.retired)
+  const level=currentLevel(CHARS,cards,retireAfter)
   const answers=seen.reduce((n,r)=>n+r.total,0),right=seen.reduce((n,r)=>n+r.correct,0)
   const overall=answers?Math.round(right/answers*100):0
 
@@ -60,6 +62,7 @@ export function StudyProgress({progress,stats,practice,selectStatus}:{progress:P
       Focus on: <span lang="zh-Hans">{[...struggling].sort((a,b)=>a.pct-b.pct).slice(0,8).map(r=>r.item.text).join(' ')}</span>{struggling.length>8?` (+${struggling.length-8} more)`:''}
     </p>}
     <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted">
+      <span data-testid="current-level">{level?`Now learning: ${level.label} · ${level.known} of ${level.total} known`:'Every level known'}</span>
       <span>{seen.length} practised · {unseen.length} not yet</span>
       {retireAfter>0&&<span>{retired.length} retired</span>}
       {retired.length>0&&<button type="button" className="font-semibold text-accent-deep underline" onClick={()=>unretire(retired.map(r=>r.item.text))}>Bring all back</button>}

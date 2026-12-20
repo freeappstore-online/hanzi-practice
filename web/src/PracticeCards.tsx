@@ -10,6 +10,7 @@ import { CATALOG, type StudyItem, type StudyStats } from './catalog'
 import type { Attempt } from './progress'
 import type { ReviewEvent } from './review'
 import { isRetired, readCardStats, recordCardResult, unretire, useCardStats } from './card-stats'
+import { learningOrder, nextToLearn } from './progression'
 
 /**
  * Card practice, as in the Language app: one card at a time, the character hidden, you draw it,
@@ -17,19 +18,20 @@ import { isRetired, readCardStats, recordCardResult, unretire, useCardStats } fr
  * Optional rounds after drawing: pick the meaning, pick the pinyin, from two to four choices (Settings > Appearance).
  * The sound plays once when a card appears. The whole screen fits the window: the board shrinks rather than the page scrolling.
  */
-const CHARS=CATALOG.filter(i=>i.kind==='character')
+const CHARS=learningOrder(CATALOG.filter(i=>i.kind==='character'))
 const plain=(s:string)=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
 const shuffle=<T,>(list:T[])=>{const a=[...list];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 
-// Reviews that are due first, then new characters in course order, then the longest-waiting ones.
+// Reviews that are due first, then a new character in HSK order while the learning set has room,
+// then the weakest learning one, then the longest-waiting ones (#17).
 // Characters that have been right often enough are left out (Settings > Practice, #13).
 function pick(stats:StudyStats,recent:string[],retireAfter=0):StudyItem {
-  const cards=retireAfter?readCardStats():{}
+  const cards=readCardStats()
   const now=Date.now(),skip=(i:StudyItem)=>!recent.includes(i.text)&&!isRetired(cards,i.text,retireAfter)
   const due=CHARS.filter(i=>skip(i)&&(stats.reviews[i.text]?.due??Infinity)<=now).sort((a,b)=>stats.reviews[a.text].due-stats.reviews[b.text].due)
   if(due.length)return due[0]
-  const fresh=CHARS.find(i=>skip(i)&&!stats.counts[i.text])
-  if(fresh)return fresh
+  const next=nextToLearn(CHARS,cards,stats.counts,retireAfter,skip)
+  if(next)return next
   const rest=CHARS.filter(skip).sort((a,b)=>(stats.reviews[a.text]?.due??0)-(stats.reviews[b.text]?.due??0))
   // Few characters left: allow a recent one again rather than a retired one.
   return rest[0]??(recent.length?pick(stats,[],retireAfter):CHARS[0])
@@ -64,7 +66,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   const [result,setResult]=useState<Result>(null)
   const [strokes,setStrokes]=useState({done:0,total:0})
   const [mistakes,setMistakes]=useState(0)
-  const [choice,setChoice]=useState<{list:string[];picked:string|null}>({list:[],picked:null})
+  const [choice,setChoice]=useState<{list:string[];wrong:string[];picked:string|null}>({list:[],wrong:[],picked:null})
   const [score,setScore]=useState({cards:0,clean:0,streak:0})
   const [failed,setFailed]=useState(false)
   const node=useRef<HTMLDivElement>(null),writer=useRef<HanziWriter|null>(null)
@@ -92,7 +94,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
     const upcoming=order.slice(from==='draw'?0:order.indexOf(from)+1).find(p=>o[p as 'meaning'|'pinyin'])
     if(!upcoming){finish(delay);return}
     clearTimeout(advanceTimer.current)
-    advanceTimer.current=setTimeout(()=>{setResult(null);setChoice({list:choices(cur,upcoming as 'meaning'|'pinyin',live.current.appearance.answerCount),picked:null});setPhase(upcoming)},from==='draw'?700:delay)
+    advanceTimer.current=setTimeout(()=>{setResult(null);setChoice({list:choices(cur,upcoming as 'meaning'|'pinyin',live.current.appearance.answerCount),wrong:[],picked:null});setPhase(upcoming)},from==='draw'?700:delay)
   }
   const play=(text=item.text)=>{try{void new Audio(audioPath(text)).play().catch(()=>{})}catch{/* Audio is optional. */}}
 
@@ -120,7 +122,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
     const target=node.current
     if(!target)return
     let canceled=false
-    setPhase('draw');setResult(null);setMistakes(0);setStrokes({done:0,total:0});setFailed(false);setChoice({list:[],picked:null})
+    setPhase('draw');setResult(null);setMistakes(0);setStrokes({done:0,total:0});setFailed(false);setChoice({list:[],wrong:[],picked:null})
     hints.current=0;missed.current=false
     attempt.current={id:crypto.randomUUID(),character:item.text,mode,mistakes:0,hints:0,at:new Date().toISOString(),completed:false}
     const css=getComputedStyle(document.documentElement)
@@ -148,7 +150,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
           if(canceled||!attempt.current)return
           const done={...attempt.current,mistakes:d.totalMistakes,hints:hints.current,completed:true,at:new Date().toISOString()}
           attempt.current=null
-          clearTimeout(flashTimer.current);setResult('correct')
+          clearTimeout(flashTimer.current);setResult(missed.current?null:'correct')
           live.current.onReviewEvent(done)
           live.current.onCharacterComplete({character:done.character,mode:done.mode,mistakes:done.mistakes,hints:done.hints,at:done.at})
           nextRound('draw',1300)
@@ -161,12 +163,12 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   },[item.id,options.outline,round])
 
   const answer=(value:string)=>{
-    if(choice.picked||(phase!=='meaning'&&phase!=='pinyin'))return
-    const right=value===item[phase]
-    if(!right)missed.current=true
+    if(choice.picked||choice.wrong.includes(value)||(phase!=='meaning'&&phase!=='pinyin'))return
+    // A wrong pick stays on screen in red; the card waits until the right answer is tapped (#16).
+    if(value!==item[phase]){missed.current=true;setChoice(c=>({...c,wrong:[...c.wrong,value]}));setResult('wrong');return}
     if(phase==='meaning'&&options.sound==='meaning')play()
-    setChoice(c=>({...c,picked:value}));setResult(right?'correct':'wrong')
-    nextRound(phase,right?600:1400)
+    setChoice(c=>({...c,picked:value}));setResult(choice.wrong.length?null:'correct')
+    nextRound(phase,choice.wrong.length?900:600)
   }
   const hint=()=>{
     if(!attempt.current||!writer.current)return
@@ -190,7 +192,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
     <p className="text-sm text-muted">Each one has been right {options.retireAfter} time{options.retireAfter>1?'s':''}. Bring them back, or change this in Settings.</p>
     <Button onClick={()=>{unretire(retired.map(i=>i.text));setItem(pick(stats,[],0));setRound(r=>r+1)}}>Bring them all back</Button>
   </div>
-  return <div ref={rootRef} data-testid="practice-screen" data-viewport={viewport} className="mx-auto flex max-w-md flex-col gap-2">
+  return <div ref={rootRef} data-testid="practice-screen" data-character={item.text} data-viewport={viewport} className="mx-auto flex max-w-md flex-col gap-2">
     <h1 className="sr-only">Practice</h1>
     <p className="sr-only" aria-live="polite">{score.cards} done, {score.clean} clean, streak {score.streak}</p>
     <div className={`flex flex-col items-center gap-1.5 rounded-[2rem] border p-3 text-center shadow-[var(--shadow-soft)] transition-colors duration-200 ${tone}`} style={{background:result?undefined:'var(--card-gradient)'}}>
@@ -204,13 +206,13 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
         <p className="mb-2 text-sm font-bold">{question}</p>
         <div className={`grid gap-2 ${appearance.answerCount===3?'grid-cols-3':'grid-cols-2'}`}>
           {choice.list.map(value=>{
-            const right=value===item[phase as 'meaning'|'pinyin'],picked=choice.picked===value
-            const look=!choice.picked?'border-line-strong bg-panel hover:bg-paper-deep':right?'border-success bg-success-soft text-success':picked?'border-danger bg-danger-soft text-danger':'border-line opacity-60'
-            return <button key={value} type="button" disabled={!!choice.picked} onClick={()=>answer(value)} className={`min-h-12 break-words rounded-2xl border px-2 py-2 font-semibold leading-tight ${phase==='pinyin'?`display-font ${text.pinyin}`:text.meaning} ${look}`}>{value}</button>
+            const right=choice.picked===value,wrong=choice.wrong.includes(value)
+            const look=right?'border-success bg-success-soft text-success':wrong?'border-danger bg-danger-soft text-danger':choice.picked?'border-line opacity-60':'border-line-strong bg-panel hover:bg-paper-deep'
+            return <button key={value} type="button" disabled={!!choice.picked||wrong} aria-label={right?`${value}, right`:wrong?`${value}, wrong`:undefined} onClick={()=>answer(value)} className={`relative min-h-12 break-words rounded-2xl border px-2 py-2 font-semibold leading-tight ${phase==='pinyin'?`display-font ${text.pinyin}`:text.meaning} ${look}`}>{value}{right||wrong?<span aria-hidden="true" className="absolute right-2 top-1 text-sm">{right?'✓':'✗'}</span>:null}</button>
           })}
         </div>
       </div>
-      :<p className="text-xs tabular-nums text-muted">{phase==='done'||result==='correct'?<span className="display-font text-lg text-success">{item.text} ✓</span>:`${strokes.done}/${strokes.total} strokes${mistakes?` · ${mistakes} wrong`:''}`}</p>}
+      :<p className="text-xs tabular-nums text-muted">{phase==='done'||result==='correct'?(missed.current?<span className="display-font text-lg text-warning">{item.text} · keep practising</span>:<span className="display-font text-lg text-success">{item.text} ✓</span>):`${strokes.done}/${strokes.total} strokes${mistakes?` · ${mistakes} wrong`:''}`}</p>}
     </div>
     {failed&&<p role="alert" className="text-center text-sm text-danger">Couldn't load this character. <button className="underline" onClick={()=>setRound(n=>n+1)}>Retry</button></p>}
     <div className="relative flex justify-center gap-2">
