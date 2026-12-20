@@ -31,7 +31,8 @@ test('after one online visit every screen and a practice card work offline, with
   await expect(page.getByRole('heading',{name:'Settings',exact:true})).toBeVisible()
   await expect(offline).toHaveAttribute('data-state','ready')
   // The brand fonts come from the app itself.
-  expect(await page.evaluate(async()=>{await document.fonts.ready;return document.fonts.check('16px "Manrope Variable"')&&document.fonts.check('16px "Fraunces Variable"')})).toBe(true)
+  // Loading each one offline only works if it was saved with the app.
+  expect(await page.evaluate(async()=>[(await document.fonts.load('700 16px "Manrope Variable"')).length,(await document.fonts.load('700 32px "Fraunces Variable"')).length])).toEqual([1,1])
 
   const nav=page.getByRole('navigation',{name:'Main'})
   await nav.getByRole('link',{name:'Lookup'}).click()
