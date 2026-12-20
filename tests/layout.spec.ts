@@ -319,3 +319,40 @@ test('stroke checking defaults to Normal and can be set to Relaxed in Settings',
   await drawOnCard(page,shown)
   await expect(page.getByText(`${shown} ✓`)).toBeVisible()
 })
+
+// #23: on phones the Practice card is never wider than the screen, at every answer size, answer count and practice mode.
+const fitsWidth=(page:import('@playwright/test').Page)=>page.evaluate(()=>{
+  const width=document.documentElement.clientWidth,screen=document.querySelector('[data-testid="practice-screen"]')!
+  const wide=[screen,...screen.querySelectorAll('*'),...document.querySelectorAll('nav *')].filter(el=>{const r=el.getBoundingClientRect();return r.width>0&&(r.right>width+0.5||r.left<-0.5)})
+    .map(el=>`${el.tagName}.${(el.getAttribute('class')??'').slice(0,40)} ${Math.round(el.getBoundingClientRect().left)}-${Math.round(el.getBoundingClientRect().right)}`)
+  const main=document.getElementById('main')!,card=screen.firstElementChild?.nextElementSibling?.nextElementSibling as HTMLElement|null
+  if(document.documentElement.scrollWidth>width+1)wide.push(`page ${document.documentElement.scrollWidth}`)
+  if(main.scrollWidth>main.clientWidth+1)wide.push(`main ${main.scrollWidth}>${main.clientWidth}`)
+  if(card&&card.scrollWidth>card.clientWidth+1)wide.push(`card ${card.scrollWidth}>${card.clientWidth}`)
+  return wide
+})
+for(const size of [{width:375,height:667},{width:390,height:844},{width:430,height:932}]){
+  for(const direction of ['sound','english'] as const){
+    test(`Practice card fits the width at ${size.width}x${size.height} in ${direction} mode`,async({page})=>{
+      test.setTimeout(120_000)
+      await page.setViewportSize(size)
+      for(const answerSize of ['s','xl'])for(const answerCount of [2,3,4]){
+        await page.goto('/')
+        await page.evaluate(([direction,answerSize,answerCount])=>{
+          localStorage.setItem('hanzi-practice:appearance',JSON.stringify({answerSize,answerCount}))
+          localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({direction,outline:true,meaning:true,pinyin:false}))
+        },[direction,answerSize,answerCount] as const)
+        await page.reload()
+        // Go through Progress and back, as on the phone (#21).
+        const nav=page.getByRole('navigation',{name:'Main'})
+        await nav.getByRole('link',{name:'Progress'}).click();await nav.getByRole('link',{name:'Practice'}).click()
+        await expect(page.getByTestId('practice-screen')).toBeVisible()
+        expect(await fitsWidth(page),`${answerSize} ${answerCount} before drawing`).toEqual([])
+        await drawOnCard(page,'一')
+        await expect(page.getByRole('group',{name:direction==='english'?'Which tone?':'What does it mean?'})).toBeVisible()
+        expect(await fitsWidth(page),`${answerSize} ${answerCount} answers`).toEqual([])
+        expect(await noVerticalScroll(page)).toBe(true)
+      }
+    })
+  }
+}
