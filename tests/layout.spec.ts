@@ -84,3 +84,46 @@ test('answer size and count are set in Settings and the card options float witho
   await expect(page.getByText('Then pick the meaning (3 choices)')).toBeVisible()
   expect(await noVerticalScroll(page)).toBe(true)
 })
+
+// #12: what Practice asks, in which order, and when the word plays.
+const spyAudio=(page:import('@playwright/test').Page)=>page.addInitScript(()=>{
+  ;(window as any).played=[]
+  const play=HTMLMediaElement.prototype.play
+  HTMLMediaElement.prototype.play=function(){(window as any).played.push(this.src);return play.call(this)}
+})
+const played=(page:import('@playwright/test').Page)=>page.evaluate(()=>((window as any).played as string[]).filter(s=>s.includes('/audio/')).length)
+test('by default the word plays once when the card appears and not after drawing',async({page})=>{
+  await spyAudio(page);await page.setViewportSize({width:390,height:844});await page.goto('/')
+  await expect.poll(()=>played(page)).toBe(1)
+  await drawOnCard(page,'一')
+  await expect(page.getByText('一 ✓')).toBeVisible()
+  await page.waitForTimeout(400)
+  expect(await played(page)).toBe(1)
+})
+test('pronunciation can be asked first and the word can wait until the meaning is shown',async({page})=>{
+  await spyAudio(page)
+  await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({outline:true,meaning:true,pinyin:true,first:'pinyin',sound:'meaning'})))
+  await page.setViewportSize({width:360,height:640});await page.goto('/')
+  await expect(page.getByRole('button',{name:'Play sound'})).toBeVisible()
+  await page.waitForTimeout(300)
+  expect(await played(page)).toBe(0)
+  await drawOnCard(page,'一')
+  const pinyin=page.getByRole('group',{name:'How is it pronounced?'})
+  await expect(pinyin).toBeVisible()
+  await expect(page.getByText('one',{exact:true})).toHaveCount(0)
+  expect(await noVerticalScroll(page)).toBe(true)
+  await pinyin.getByRole('button',{name:'yī',exact:true}).click()
+  const meaning=page.getByRole('group',{name:'What does it mean?'})
+  await expect(meaning).toBeVisible()
+  expect(await played(page)).toBe(0)
+  await meaning.getByRole('button',{name:'one',exact:true}).click()
+  await expect.poll(()=>played(page)).toBe(1)
+})
+test('Practice settings are saved from Settings',async({page})=>{
+  await page.setViewportSize({width:390,height:844});await page.goto('/profile')
+  const section=page.getByRole('region',{name:'Practice'})
+  await section.getByRole('checkbox',{name:'Meaning'}).check()
+  await section.getByRole('group',{name:'Ask first'}).getByText('Pronunciation',{exact:true}).click()
+  await section.getByRole('group',{name:'Say the word'}).getByText('Once the meaning is shown').click()
+  expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:cards-options')!))).toMatchObject({meaning:true,first:'pinyin',sound:'meaning'})
+})

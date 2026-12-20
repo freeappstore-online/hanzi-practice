@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
+import { Choice } from './Choice'
+import { usePracticeOptions } from './practice-options'
 import { ANSWER_COUNTS, ANSWER_SIZES, useAppearance, type AnswerCount } from './appearance'
 import { Avatar, PageHeader, ProfilePage, ThemeToggle, TextSizeToggle, useDocumentTitle } from '@freeappstore/sdk/ui'
 import { useAuth } from '@freeappstore/sdk/hooks'
@@ -24,19 +26,10 @@ function Go({href,label,detail,navigate}:{href:string;label:string;detail:string
     <span><span className="block font-bold">{label}</span><span className="block text-sm text-muted">{detail}</span></span><span aria-hidden="true">→</span>
   </a>
 }
-/** One row of pill-shaped radio buttons. */
-function Choice<T extends string>({legend,value,options,onChange}:{legend:string;value:T;options:{value:T;label:string}[];onChange:(value:T)=>void}) {
-  return <fieldset className="flex flex-wrap items-center gap-2">
-    <legend className="mb-1 w-full text-sm font-semibold">{legend}</legend>
-    {options.map(o=><label key={o.value} className={`inline-flex min-h-10 cursor-pointer items-center rounded-full border px-3 text-sm has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-accent ${o.value===value?'border-accent bg-accent-soft font-bold text-accent-deep':'border-line-strong bg-panel'}`}>
-      <input type="radio" className="sr-only" name={legend} value={o.value} checked={o.value===value} onChange={()=>onChange(o.value)}/>{o.label}
-    </label>)}
-  </fieldset>
-}
-
 export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=>void}) {
   useDocumentTitle('Settings — Hanzi')
   const [appearance,setAppearance]=useAppearance()
+  const [practice,setPractice]=usePracticeOptions()
   const {user,signIn,signOut}=useAuth(app)
   const {settings,save,error}=useAudioSettings()
   const player=useRef<HTMLAudioElement>(null)
@@ -97,6 +90,17 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
       <audio ref={player} preload="none" />
     </section>
     {user && <details className="mt-4 rounded border border-line p-3"><summary className="cursor-pointer font-bold">Account</summary><ProfilePage app={app} showThemeToggle={false} /></details>}
+    <section aria-labelledby="practice-heading" className="mt-4 grid gap-3 rounded border border-line-strong bg-panel p-3 sm:p-4">
+      <h2 id="practice-heading" className="font-bold">Practice</h2>
+      <fieldset className="grid gap-1">
+        <legend className="mb-1 text-sm font-semibold">After drawing, also ask</legend>
+        <label className="flex min-h-9 items-center justify-between gap-3 text-sm"><span>Meaning</span><input type="checkbox" checked={practice.meaning} onChange={()=>setPractice({meaning:!practice.meaning})}/></label>
+        <label className="flex min-h-9 items-center justify-between gap-3 text-sm"><span>Pronunciation (pinyin)</span><input type="checkbox" checked={practice.pinyin} onChange={()=>setPractice({pinyin:!practice.pinyin})}/></label>
+      </fieldset>
+      <Choice legend="Ask first" value={practice.first} options={[{value:'meaning',label:'Meaning'},{value:'pinyin',label:'Pronunciation'}]} onChange={first=>setPractice({first})}/>
+      <Choice legend="Say the word" value={practice.sound} options={[{value:'start',label:'When the card appears'},{value:'meaning',label:'Once the meaning is shown'}]} onChange={sound=>setPractice({sound})}/>
+      <label className="flex min-h-9 items-center justify-between gap-3 text-sm"><span>Show outline while drawing</span><input type="checkbox" checked={practice.outline} onChange={()=>setPractice({outline:!practice.outline})}/></label>
+    </section>
     <section aria-labelledby="appearance-heading" className="mt-4 grid gap-3 rounded border border-line-strong bg-panel p-3 sm:p-4">
       <div className="flex items-center gap-3"><h2 id="appearance-heading" className="flex-1 font-bold">Appearance</h2><TextSizeToggle /><ThemeToggle /></div>
       <Choice legend="Answer text size" value={appearance.answerSize} options={ANSWER_SIZES} onChange={answerSize=>setAppearance({answerSize})}/>
