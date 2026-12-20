@@ -273,4 +273,6 @@ html, body { height: 100%; overflow: hidden; }
 #root { height: 100dvh; min-height: 0; box-sizing: border-box; display: flex; flex-direction: column; }
 #root > div { flex: 1 1 auto; min-height: 0; padding-bottom: 0; overflow: hidden; }
 #root > div { position: relative; }
-#root .fas-main { position: relative; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+#root .fas-main { position: relative; min-height: 0; min-width: 0; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; }
+/* #21: nothing scrolls sideways; the one screen-level scroll area is the content area (or, on Progress, its character list). */
+#root .fas-main > * { min-width: 0; }

@@ -5,7 +5,8 @@ import { PracticeIcon } from './PracticeIcon'
 import { loadCharacterData } from './characterData'
 import { audioPath } from './audio'
 import { answerText, useAppearance } from './appearance'
-import { roundOrder, usePracticeOptions, type PracticeOptions } from './practice-options'
+import { MODES, cardOptions, roundOrder, toneChoices, usePracticeOptions, type PracticeOptions } from './practice-options'
+import { Choice } from './Choice'
 import { CATALOG, type StudyItem, type StudyStats } from './catalog'
 import type { Attempt } from './progress'
 import type { ReviewEvent } from './review'
@@ -54,7 +55,8 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   stats:StudyStats;onCharacterComplete:(a:Attempt)=>void;onReviewEvent:(e:ReviewEvent)=>void
 }) {
   const recent=useRef<string[]>(readRecent())
-  const [options,setOptions]=usePracticeOptions()
+  const [saved,setOptions]=usePracticeOptions()
+  const options=cardOptions(saved),english=options.direction==='english'
   const [item,setItem]=useState<StudyItem>(()=>pick(stats,recent.current,options.retireAfter))
   const cardStats=useCardStats()
   const retired=options.retireAfter?CHARS.filter(i=>isRetired(cardStats,i.text,options.retireAfter)):[]
@@ -78,7 +80,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   live.current={onCharacterComplete,onReviewEvent,stats,options,item,appearance}
   const mode=options.outline?'guided':'recall'
 
-  const setOption=(key:'outline'|'meaning'|'pinyin')=>setOptions({[key]:!options[key]})
+  const setOption=(key:'outline'|'meaning'|'pinyin')=>setOptions({[key]:!saved[key]})
   const goNext=(delay:number)=>{
     clearTimeout(advanceTimer.current)
     advanceTimer.current=setTimeout(()=>{const cur=live.current.item;recent.current=[cur.text,...recent.current.filter(t=>t!==cur.text)].slice(0,8);saveRecent(recent.current);setItem(pick(live.current.stats,recent.current,live.current.options.retireAfter))},delay)
@@ -98,7 +100,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
     const upcoming=order.slice(from==='draw'?0:order.indexOf(from)+1).find(p=>o[p as 'meaning'|'pinyin'])
     if(!upcoming){finish(delay);return}
     clearTimeout(advanceTimer.current)
-    advanceTimer.current=setTimeout(()=>{setResult(null);setChoice({list:choices(cur,upcoming as 'meaning'|'pinyin',live.current.appearance.answerCount),wrong:[],picked:null});setPhase(upcoming)},from==='draw'?700:delay)
+    advanceTimer.current=setTimeout(()=>{setResult(null);setChoice({list:o.direction==='english'?toneChoices(cur.pinyin):choices(cur,upcoming as 'meaning'|'pinyin',live.current.appearance.answerCount),wrong:[],picked:null});setPhase(upcoming)},from==='draw'?700:delay)
   }
   const play=(text=item.text)=>{try{void new Audio(audioPath(text)).play().catch(()=>{})}catch{/* Audio is optional. */}}
 
@@ -114,7 +116,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
     if(!root||!board)return
     const px=(el:Element|null,prop:'paddingBottom')=>el?parseFloat(getComputedStyle(el)[prop])||0:0
     const height=visualViewport?.height??innerHeight
-    const room=height-(root.getBoundingClientRect().top+scrollY)-px(root.parentElement,'paddingBottom')-px(document.getElementById('root'),'paddingBottom')
+    const main=document.getElementById('main'),room=height-(root.getBoundingClientRect().top+scrollY+(main?.scrollTop??0))-px(root.parentElement,'paddingBottom')-px(document.getElementById('root'),'paddingBottom')
     const card=board.parentElement,width=card?card.clientWidth-parseFloat(getComputedStyle(card).paddingLeft)-parseFloat(getComputedStyle(card).paddingRight):board.offsetWidth
     const next=Math.max(96,Math.floor(Math.min(440,width,board.offsetHeight+room-root.offsetHeight)))
     if(Math.abs(next-boardSize)>1)setBoardSize(next)
@@ -122,7 +124,8 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   // A half-done card holds back an app update (#19).
   useEffect(()=>{setPracticeBusy(phase!=='done'&&(strokes.done>0||phase!=='draw'));return ()=>setPracticeBusy(false)},[phase,strokes.done])
   // Pronounce each card once (#9, #12): as it appears, or, if asked, once the meaning is shown.
-  useEffect(()=>{const o=live.current.options;if(o.sound==='start'||!o.meaning)play(item.text)},[item.id,round])
+  // English to Chinese (#18) keeps the sound until the tone is right.
+  useEffect(()=>{const o=live.current.options;if(o.direction!=='english'&&(o.sound==='start'||!o.meaning))play(item.text)},[item.id,round,options.direction])
 
   useEffect(()=>{
     const target=node.current
@@ -166,13 +169,13 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
     // Warm the next likely card so it opens instantly.
     void loadCharacterData(pick(live.current.stats,[item.text,...recent.current],live.current.options.retireAfter).text).catch(()=>{})
     return ()=>{canceled=true;clearTimeout(advanceTimer.current);clearTimeout(flashTimer.current);resize.disconnect();w.cancelQuiz();target.replaceChildren();writer.current=null}
-  },[item.id,options.outline,round])
+  },[item.id,options.outline,options.direction,round])
 
   const answer=(value:string)=>{
     if(choice.picked||choice.wrong.includes(value)||(phase!=='meaning'&&phase!=='pinyin'))return
     // A wrong pick stays on screen in red; the card waits until the right answer is tapped (#16).
     if(value!==item[phase]){missed.current=true;setChoice(c=>({...c,wrong:[...c.wrong,value]}));setResult('wrong');return}
-    if(phase==='meaning'&&options.sound==='meaning')play()
+    if((phase==='meaning'&&options.sound==='meaning')||english)play()
     setChoice(c=>({...c,picked:value}));setResult(choice.wrong.length?null:'correct')
     nextRound(phase,choice.wrong.length?900:600)
   }
@@ -190,7 +193,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   const hidden=(f:'meaning'|'pinyin')=>options[f]&&phase!=='done'&&(drawing||order.indexOf(f)>=order.indexOf(phase as 'meaning'|'pinyin'))
   const hideMeaning=hidden('meaning'),hidePinyin=hidden('pinyin')
   const tone=result==='correct'?'border-success bg-success-soft':result==='wrong'?'border-danger bg-danger-soft ring-2 ring-danger ring-inset':'border-line-strong'
-  const question=phase==='meaning'?'What does it mean?':phase==='pinyin'?'How is it pronounced?':''
+  const question=phase==='meaning'?'What does it mean?':phase==='pinyin'?(english?'Which tone?':'How is it pronounced?'):''
   // Everything fits one screen under the top bar: the board shrinks with the window height.
   const text=answerText[appearance.answerSize]
   if(allRetired)return <div data-testid="practice-screen" className="mx-auto flex max-w-md flex-col items-center gap-3 py-10 text-center">
@@ -202,11 +205,11 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
     <h1 className="sr-only">Practice</h1>
     <p className="sr-only" aria-live="polite">{score.cards} done, {score.clean} clean, streak {score.streak}</p>
     <div className={`flex flex-col items-center gap-1.5 rounded-[2rem] border p-3 text-center shadow-[var(--shadow-soft)] transition-colors duration-200 ${tone}`} style={{background:result?undefined:'var(--card-gradient)'}}>
-      <button type="button" className="inline-flex min-h-10 min-w-10 items-center justify-center gap-1.5 rounded-full px-2 text-ink hover:text-accent-deep" onClick={()=>play()} aria-label={hidePinyin?'Play sound':`Play ${item.pinyin}`} title="Play sound">{hidePinyin?null:<span className="display-font text-2xl leading-none">{item.pinyin}</span>}<span className="text-muted"><PracticeIcon name="speaker" size={18}/></span></button>
-      <p className="min-h-5 text-sm text-muted">{hideMeaning?' ':item.meaning}</p>
+      {english&&phase!=='done'&&!choice.picked?<span className="min-h-10" aria-hidden="true"/>:<button type="button" className="inline-flex min-h-10 min-w-10 items-center justify-center gap-1.5 rounded-full px-2 text-ink hover:text-accent-deep" onClick={()=>play()} aria-label={hidePinyin?'Play sound':`Play ${item.pinyin}`} title="Play sound">{hidePinyin?null:<span className="display-font text-2xl leading-none">{item.pinyin}</span>}<span className="text-muted"><PracticeIcon name="speaker" size={18}/></span></button>}
+      <p className={english?'min-h-5 text-lg font-semibold text-ink':'min-h-5 text-sm text-muted'}>{hideMeaning?' ':item.meaning}</p>
       <div ref={boardRef} style={{width:boardSize}} className="relative aspect-square max-w-full overflow-hidden rounded-2xl bg-paper">
         <svg aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full text-line-strong" viewBox="0 0 100 100"><path d="M50 0V100 M0 50H100 M0 0L100 100 M100 0L0 100" stroke="currentColor" strokeWidth=".4" strokeDasharray="2 2"/></svg>
-        <div key={`${item.id}:${options.outline}:${round}`} ref={node} role="img" aria-label={`Draw the character for ${hidePinyin?'this sound':item.pinyin}`} className={`relative aspect-square w-full touch-none select-none ${drawing?'':'pointer-events-none'}`}/>
+        <div key={`${item.id}:${options.outline}:${options.direction}:${round}`} ref={node} role="img" aria-label={`Draw the character for ${english?item.meaning:hidePinyin?'this sound':item.pinyin}`} className={`relative aspect-square w-full touch-none select-none ${drawing?'':'pointer-events-none'}`}/>
       </div>
       {question?<div className="w-full" role="group" aria-label={question}>
         <p className="mb-2 text-sm font-bold">{question}</p>
@@ -228,9 +231,11 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
       <Button iconOnly aria-label="Card options" title="Options" aria-expanded={showOptions} onClick={()=>setShowOptions(v=>!v)}><PracticeIcon name="filters"/></Button>
     {showOptions&&<fieldset className="absolute bottom-full right-0 z-20 mb-2 grid w-80 max-w-full gap-2 rounded-2xl border border-line-strong bg-panel p-3 text-left text-sm shadow-[var(--shadow-soft)]">
       <legend className="px-1 text-xs font-bold uppercase tracking-wide text-muted">Card options</legend>
-      <label className="flex min-h-9 items-center justify-between gap-3"><span>Show outline while drawing</span><input type="checkbox" checked={options.outline} onChange={()=>setOption('outline')}/></label>
-      <label className="flex min-h-9 items-center justify-between gap-3"><span>Then pick the meaning ({appearance.answerCount} choices)</span><input type="checkbox" checked={options.meaning} onChange={()=>setOption('meaning')}/></label>
-      <label className="flex min-h-9 items-center justify-between gap-3"><span>Then pick the pinyin ({appearance.answerCount} choices)</span><input type="checkbox" checked={options.pinyin} onChange={()=>setOption('pinyin')}/></label>
+      <Choice legend="Practice mode" value={saved.direction} options={MODES} onChange={direction=>setOptions({direction})}/>
+      {english?<p className="text-xs text-muted">Write the character for the English word with no outline, then pick the tone.</p>:<>
+      <label className="flex min-h-9 items-center justify-between gap-3"><span>Show outline while drawing</span><input type="checkbox" checked={saved.outline} onChange={()=>setOption('outline')}/></label>
+      <label className="flex min-h-9 items-center justify-between gap-3"><span>Then pick the meaning ({appearance.answerCount} choices)</span><input type="checkbox" checked={saved.meaning} onChange={()=>setOption('meaning')}/></label>
+      <label className="flex min-h-9 items-center justify-between gap-3"><span>Then pick the pinyin ({appearance.answerCount} choices)</span><input type="checkbox" checked={saved.pinyin} onChange={()=>setOption('pinyin')}/></label></>}
       <p className="text-xs text-muted">Order, when the word plays, and answer size are in Settings.</p>
     </fieldset>}
     </div>

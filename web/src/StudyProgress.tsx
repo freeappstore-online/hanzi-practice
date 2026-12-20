@@ -68,10 +68,10 @@ export function StudyProgress({progress,stats,practice,selectStatus}:{progress:P
       {retired.length>0&&<button type="button" className="font-semibold text-accent-deep underline" onClick={()=>unretire(retired.map(r=>r.item.text))}>Bring all back</button>}
       <span className="ml-auto flex gap-1">{[['due','Review'],['weak','Needs work']].map(([id,label])=><button key={id} type="button" className="rounded-full border border-line px-2 py-0.5 font-semibold text-ink" onClick={()=>selectStatus(id)}>{label}</button>)}</span>
     </div>
-    <div role="group" aria-label="Sort characters" className="flex shrink-0 gap-1 overflow-x-auto">
+    <div role="group" aria-label="Sort characters" className="flex shrink-0 flex-wrap gap-1">
       {SORTS.map(({key,label})=><button key={key} type="button" aria-pressed={sort===key} className={`shrink-0 rounded-full px-2.5 py-1 text-xs font-semibold ${sort===key?'bg-ink text-paper':'text-muted'}`} onClick={()=>setSort(key)}>{label}</button>)}
     </div>
-    <ul aria-label="Characters" data-testid="character-stats" className="min-h-32 flex-1 overflow-y-auto overscroll-contain rounded border border-line bg-panel">
+    <ul aria-label="Characters" data-testid="character-stats" className="min-h-0 flex-1 overflow-y-auto overflow-x-hidden overscroll-contain rounded border border-line bg-panel">
       {sorted.map(r=><li key={r.item.id} data-testid={`stats-${r.item.text}`} className="flex items-center gap-2 border-b border-line pr-2 last:border-b-0">
         <button type="button" aria-label={`Practice ${r.item.text}`} className="flex min-w-0 flex-1 items-center gap-3 px-3 py-1.5 text-left hover:bg-paper-deep" onClick={()=>practice([r.item],lastMode.get(r.item.text)??'guided')}>
           <span className="w-9 shrink-0 text-center text-3xl leading-none" lang="zh-Hans">{r.item.text}</span>

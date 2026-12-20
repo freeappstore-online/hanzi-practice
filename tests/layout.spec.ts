@@ -236,3 +236,72 @@ test('reopening the app does not show the last character again',async({page})=>{
   await page.reload()
   await expect(page.getByTestId('practice-screen')).not.toHaveAttribute('data-character','一')
 })
+
+// #18: English to Chinese — the meaning is the prompt, the character is written with no outline, then the tone is picked.
+test('English to Chinese shows the meaning, hides the sound until the right tone, and keeps a wrong tone on screen',async({page})=>{
+  await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({direction:'english'})))
+  await spyAudio(page);await page.setViewportSize({width:390,height:844});await page.goto('/')
+  await expect(page.getByRole('img',{name:'Draw the character for one'})).toBeVisible()
+  await expect(page.getByRole('button',{name:/^Play/})).toHaveCount(0)
+  await page.waitForTimeout(400)
+  expect(await played(page)).toBe(0)
+  await drawOnCard(page,'一')
+  const tones=page.getByRole('group',{name:'Which tone?'})
+  await expect(tones).toBeVisible()
+  await expect(tones.getByRole('button')).toHaveText(['yī','yí','yǐ','yì'].map(t=>new RegExp(`^${t}`)))
+  await tones.getByRole('button',{name:'yí',exact:true}).click()
+  await expect(tones.getByRole('button',{name:'yí, wrong'})).toBeDisabled()
+  await page.waitForTimeout(1200)
+  await expect(tones).toBeVisible()
+  expect(await played(page)).toBe(0)
+  await tones.getByRole('button',{name:'yī',exact:true}).click()
+  await expect.poll(()=>played(page)).toBe(1)
+  expect(await noVerticalScroll(page)).toBe(true)
+})
+test('Settings saves the practice mode',async({page})=>{
+  await page.setViewportSize({width:390,height:844});await page.goto('/profile')
+  await page.getByRole('group',{name:'Practice mode'}).getByText('English to Chinese').click()
+  await expect.poll(()=>page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:cards-options')??'{}').direction)).toBe('english')
+  await page.getByRole('link',{name:'Practice'}).click()
+  await expect(page.getByRole('img',{name:'Draw the character for one'})).toBeVisible()
+})
+
+// #21: one scroll area at most on every screen, nothing scrolls sideways, also after Practice → Progress → Practice.
+const scrollAreas=(page:import('@playwright/test').Page)=>page.evaluate(()=>{
+  const vertical:string[]=[],sideways:string[]=[]
+  for(const el of [document.documentElement,document.body,...document.querySelectorAll('body *')]){
+    const s=getComputedStyle(el),name=el.tagName+(el.id?'#'+el.id:'')+(el.getAttribute('data-testid')?`[${el.getAttribute('data-testid')}]`:'')
+    const scrolls=(v:string)=>v==='auto'||v==='scroll'
+    const root=el===document.documentElement||el===document.body
+    if((root||scrolls(s.overflowY))&&el.scrollHeight>el.clientHeight+1&&(root?el.scrollHeight>innerHeight+1:true))vertical.push(name)
+    if((root||scrolls(s.overflowX))&&el.scrollWidth>el.clientWidth+1&&(root?el.scrollWidth>innerWidth+1:true))sideways.push(name)
+  }
+  return {vertical,sideways,page:document.documentElement.scrollWidth>innerWidth}
+})
+for(const size of [{width:360,height:640},{width:390,height:844},{width:1280,height:800}])for(const path of ['/','/lookup','/progress','/profile','/about','/packs']){
+  test(`${path} has at most one scroll area and none sideways at ${size.width}x${size.height}`,async({page})=>{
+    await page.setViewportSize(size);await page.goto(path)
+    await expect(page.getByRole('navigation').first()).toBeVisible()
+    await page.waitForTimeout(300)
+    const a=await scrollAreas(page)
+    expect(a.vertical.length,a.vertical.join(', ')).toBeLessThanOrEqual(1)
+    expect(a.sideways,a.sideways.join(', ')).toEqual([])
+    expect(a.page).toBe(false)
+  })
+}
+test('going Practice → Progress → Practice leaves nothing scrolled sideways and the card still fits',async({page})=>{
+  await page.setViewportSize({width:360,height:640});await page.goto('/')
+  await expect(page.getByTestId('practice-screen')).toBeVisible()
+  await page.getByRole('link',{name:'Progress'}).click()
+  await expect(page.getByTestId('character-stats')).toBeVisible()
+  await page.evaluate(()=>{const m=document.getElementById('main')!;m.scrollTo(400,400);document.querySelector('[data-testid="character-stats"]')!.scrollTo(400,400)})
+  await page.mouse.move(180,500);await page.mouse.wheel(300,300)
+  await page.getByRole('link',{name:'Practice'}).click()
+  await expect(page.getByTestId('practice-screen')).toBeVisible()
+  await page.waitForTimeout(300)
+  const a=await scrollAreas(page)
+  expect(a.sideways,a.sideways.join(', ')).toEqual([])
+  expect(a.vertical.length,a.vertical.join(', ')).toBeLessThanOrEqual(1)
+  expect(await page.evaluate(()=>[document.getElementById('main')!.scrollLeft,document.getElementById('main')!.scrollTop])).toEqual([0,0])
+  expect(await noVerticalScroll(page)).toBe(true)
+})

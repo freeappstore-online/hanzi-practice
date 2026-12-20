@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Choice } from './Choice'
-import { RETIRE_CHOICES, usePracticeOptions, type RetireAfter } from './practice-options'
+import { MODES, RETIRE_CHOICES, usePracticeOptions, type RetireAfter } from './practice-options'
 import { ANSWER_COUNTS, ANSWER_SIZES, useAppearance, type AnswerCount } from './appearance'
 import { Avatar, PageHeader, ProfilePage, ThemeToggle, TextSizeToggle, useDocumentTitle } from '@freeappstore/sdk/ui'
 import { useAuth } from '@freeappstore/sdk/hooks'
@@ -93,6 +93,8 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
     {user && <details className="mt-4 rounded border border-line p-3"><summary className="cursor-pointer font-bold">Account</summary><ProfilePage app={app} showThemeToggle={false} /></details>}
     <section aria-labelledby="practice-heading" className="mt-4 grid gap-3 rounded border border-line-strong bg-panel p-3 sm:p-4">
       <h2 id="practice-heading" className="font-bold">Practice</h2>
+      <Choice legend="Practice mode" value={practice.direction} options={MODES} onChange={direction=>setPractice({direction})}/>
+      {practice.direction==='english'&&<p className="text-xs text-muted">English to Chinese shows the meaning, you write the character with no outline, then pick the tone. The choices below apply to Write what you hear.</p>}
       <fieldset className="grid gap-1">
         <legend className="mb-1 text-sm font-semibold">After drawing, also ask</legend>
         <label className="flex min-h-9 items-center justify-between gap-3 text-sm"><span>Meaning</span><input type="checkbox" checked={practice.meaning} onChange={()=>setPractice({meaning:!practice.meaning})}/></label>

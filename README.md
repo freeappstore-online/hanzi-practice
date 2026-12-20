@@ -17,6 +17,8 @@ A free Chinese character stroke practice app: https://hanzi.freeappstore.online
 - No screen scrolls the page: the top bar stays put and long content scrolls in the area below it.
 - A wrong answer stays on the card in red until the right one is tapped, and only a clean card shows a green tick.
 - Practice shuffles among due cards, the characters being learned and the next few new ones, and remembers the last cards shown across visits, so the order changes and cards don't repeat too soon. A missed question brings a card back sooner.
+- English to Chinese (Settings > Practice mode, or the card options): the card shows the English meaning, you write the character with no outline or guide lines, then pick the tone. A wrong tone stays until the right one is tapped, and the word plays once the tone is right. It counts toward the same stats, retiring and levels.
+- No screen scrolls the page or scrolls sideways. On Progress the character list is the only scroll area, and each screen opens scrolled to the top.
 - Practice moves on by itself: new characters come in HSK order, at most 5 being learned at a time, and the next arrives as earlier ones are known (right as often as Settings > Practice says, or twice). Progress shows the level you are on. Packs still let you pick a level by hand.
 - Updates follow the FreeAppStore practice: the Settings gear shows a dot when one is ready, and Settings > App updates activates it, never in the middle of a card.
 - Tap the character, pinyin, or example word for Mandarin pronunciation. The gear at the top right opens Settings, where you can reorder or disable human recordings, Kokoro model clips, and browser Mandarin TTS. See [audio sources](docs/audio.md).

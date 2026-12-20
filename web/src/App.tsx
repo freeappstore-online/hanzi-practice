@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useMemo, useState, type ReactNode } from 'react'
 import { initApp } from '@freeappstore/sdk'
 import { PageHeader, Shell, type NavItem } from '@freeappstore/sdk/ui'
 import { Profile } from './Profile'
@@ -74,6 +74,8 @@ function Screens({path,navigate}:{path:string;navigate:(href:string,replace?:boo
   useEffect(()=>{try{if(session)localStorage.setItem(SESSION_KEY,JSON.stringify(session));else localStorage.removeItem(SESSION_KEY)}catch{setWarning('Device storage is unavailable. The current queue will not survive a reload.')}},[session])
   useEffect(()=>{if(!savePreferences(preferences))setWarning('Device storage is unavailable. Preferences are kept only in this tab.')},[preferences])
   useEffect(()=>{if(path==='/practice')navigate('/',true)},[path,navigate])
+  // #21: each screen opens at the top-left of the content area, so a scroll left over from Progress can't shift Practice.
+  useLayoutEffect(()=>{const main=document.getElementById('main');if(main){main.scrollTop=0;main.scrollLeft=0}},[path])
   // Old links become filters in the same library.
   useEffect(()=>{
     if(!['/characters','/words','/review'].includes(path))return
