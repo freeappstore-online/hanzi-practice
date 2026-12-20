@@ -262,7 +262,7 @@ test('Settings saves the practice mode',async({page})=>{
   await page.setViewportSize({width:390,height:844});await page.goto('/profile')
   await page.getByRole('group',{name:'Practice mode'}).getByText('English to Chinese').click()
   await expect.poll(()=>page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:cards-options')??'{}').direction)).toBe('english')
-  await page.getByRole('link',{name:'Practice'}).click()
+  await page.getByRole('navigation',{name:'Main'}).getByRole('link',{name:'Practice'}).click()
   await expect(page.getByRole('img',{name:'Draw the character for one'})).toBeVisible()
 })
 
@@ -292,11 +292,11 @@ for(const size of [{width:360,height:640},{width:390,height:844},{width:1280,hei
 test('going Practice → Progress → Practice leaves nothing scrolled sideways and the card still fits',async({page})=>{
   await page.setViewportSize({width:360,height:640});await page.goto('/')
   await expect(page.getByTestId('practice-screen')).toBeVisible()
-  await page.getByRole('link',{name:'Progress'}).click()
+  await page.getByRole('navigation',{name:'Main'}).getByRole('link',{name:'Progress'}).click()
   await expect(page.getByTestId('character-stats')).toBeVisible()
   await page.evaluate(()=>{const m=document.getElementById('main')!;m.scrollTo(400,400);document.querySelector('[data-testid="character-stats"]')!.scrollTo(400,400)})
   await page.mouse.move(180,500);await page.mouse.wheel(300,300)
-  await page.getByRole('link',{name:'Practice'}).click()
+  await page.getByRole('navigation',{name:'Main'}).getByRole('link',{name:'Practice'}).click()
   await expect(page.getByTestId('practice-screen')).toBeVisible()
   await page.waitForTimeout(300)
   const a=await scrollAreas(page)
