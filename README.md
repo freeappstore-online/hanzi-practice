@@ -11,6 +11,7 @@ A free Chinese character stroke practice app: https://hanzi.freeappstore.online
 - Automatic advancement starts the next exercise 250 ms after completion, using preloaded character data, and stops at the end of the selected queue. The autoplay icon toggles this behavior.
 - Character, pinyin, English meaning, and SVG tone curves share the same size. Tap the tone curve for a four-tone guide.
 - The top bar holds Lookup, Practice and Progress; Packs and About open from Settings. Practice is the home screen.
+- Practice cards say the character once when they appear, and fit the window without scrolling, also when installed as a full-screen app. Settings > Appearance sets the answer text size and shows 2, 3 or 4 answers.
 - Tap the character, pinyin, or example word for Mandarin pronunciation. The gear at the top right opens Settings, where you can reorder or disable human recordings, Kokoro model clips, and browser Mandarin TTS. See [audio sources](docs/audio.md).
 - Compact icon controls, with modes beside the pad and a visible autoplay state. Skipping during practice starts the next exercise.
 - The library remembers filters, search, grouping, and sorting, and shows completed practice counts with a green check. Groups expand and load more items independently.
