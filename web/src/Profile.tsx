@@ -13,6 +13,7 @@ import { MODEL_CHARACTERS, mandarinVoices, playPronunciation, stopPlayback } fro
 import { CHARACTERS } from './characters'
 import { EXAMPLES } from './examples'
 import { exampleAudioPath } from './audio'
+import { OfflineStatus } from './OfflineStatus'
 const descriptions:Record<AudioSource,string>={
   recordings:`${CHARACTERS.length} characters · ${new Set(Object.values(EXAMPLES).filter(exampleAudioPath).map(example=>example.word)).size} words`,
   kokoro:`${MODEL_CHARACTERS.size} character clips · experimental; some readings may be inaccurate`,
@@ -112,6 +113,7 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
       <Choice legend="Answer text size" value={appearance.answerSize} options={ANSWER_SIZES} onChange={answerSize=>setAppearance({answerSize})}/>
       <Choice legend="Number of answers" value={String(appearance.answerCount)} options={ANSWER_COUNTS.map(n=>({value:String(n),label:String(n)}))} onChange={n=>setAppearance({answerCount:Number(n) as AnswerCount})}/>
     </section>
+    <OfflineStatus/>
     <AppUpdates/>
   </div>
 }
