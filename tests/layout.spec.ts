@@ -305,3 +305,17 @@ test('going Practice → Progress → Practice leaves nothing scrolled sideways 
   expect(await page.evaluate(()=>[document.getElementById('main')!.scrollLeft,document.getElementById('main')!.scrollTop])).toEqual([0,0])
   expect(await noVerticalScroll(page)).toBe(true)
 })
+
+// #22: how strictly strokes are checked is a setting, and the default is more forgiving than before.
+test('stroke checking defaults to Normal and can be set to Relaxed in Settings',async({page})=>{
+  await page.setViewportSize({width:390,height:844});await page.goto('/')
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-precision','normal')
+  await page.goto('/profile')
+  await page.getByRole('group',{name:'Stroke checking'}).getByText('Relaxed').click()
+  await expect.poll(()=>page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:cards-options')??'{}').precision)).toBe('relaxed')
+  await page.getByRole('navigation',{name:'Main'}).getByRole('link',{name:'Practice'}).click()
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-precision','relaxed')
+  const shown=(await page.getByTestId('practice-screen').getAttribute('data-character'))!
+  await drawOnCard(page,shown)
+  await expect(page.getByText(`${shown} ✓`)).toBeVisible()
+})

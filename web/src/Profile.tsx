@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Choice } from './Choice'
-import { MODES, RETIRE_CHOICES, usePracticeOptions, type RetireAfter } from './practice-options'
+import { MODES, PRECISIONS, RETIRE_CHOICES, usePracticeOptions, type RetireAfter } from './practice-options'
 import { ANSWER_COUNTS, ANSWER_SIZES, useAppearance, type AnswerCount } from './appearance'
 import { Avatar, PageHeader, ProfilePage, ThemeToggle, TextSizeToggle, useDocumentTitle } from '@freeappstore/sdk/ui'
 import { useAuth } from '@freeappstore/sdk/hooks'
@@ -103,6 +103,7 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
       <Choice legend="Ask first" value={practice.first} options={[{value:'meaning',label:'Meaning'},{value:'pinyin',label:'Pronunciation'}]} onChange={first=>setPractice({first})}/>
       <Choice legend="Say the word" value={practice.sound} options={[{value:'start',label:'When the card appears'},{value:'meaning',label:'Once the meaning is shown'}]} onChange={sound=>setPractice({sound})}/>
       <label className="flex min-h-9 items-center justify-between gap-3 text-sm"><span>Show outline while drawing</span><input type="checkbox" checked={practice.outline} onChange={()=>setPractice({outline:!practice.outline})}/></label>
+      <Choice legend="Stroke checking" value={practice.precision} options={PRECISIONS} onChange={precision=>setPractice({precision})}/>
       <Choice legend="Stop showing a character once it has been right" value={String(practice.retireAfter)} options={RETIRE_CHOICES.map(n=>({value:String(n),label:n?`${n} time${n>1?'s':''}`:'Never'}))} onChange={n=>setPractice({retireAfter:Number(n) as RetireAfter})}/>
       {practice.retireAfter>0&&<p className="text-xs text-muted">Right means drawn with no wrong strokes or hints, and every question right first time. Progress shows retired characters and can bring them back.</p>}
     </section>

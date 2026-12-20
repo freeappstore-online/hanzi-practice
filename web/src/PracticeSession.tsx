@@ -8,6 +8,7 @@ import { loadCharacterData } from './characterData'
 import type { StudyItem } from './catalog'
 import type { Attempt, Mode } from './progress'
 import type { ReviewEvent } from './review'
+import { PRECISION, readPracticeOptions } from './practice-options'
 import type { PracticeResult } from './practice-history'
 
 type Tile={strokes:number;correct:number;mistakes:number;hints:number;done:boolean}
@@ -38,7 +39,7 @@ export function PracticeSession({item,queue,index,mode,completed,autoplay,onMode
     const offset=previous?.mistakes??0
     attempt.current=previous??{id:crypto.randomUUID(),character:chars[i],mode,mistakes:0,hints:0,at:new Date().toISOString(),completed:false}
     setCurrent(i);setPhase('drawing');setMessage('');patch(i,{correct:0})
-    void writers.current[i].quiz({showHintAfterMisses:false,highlightOnComplete:true,
+    void writers.current[i].quiz({leniency:PRECISION[readPracticeOptions().precision].leniency,showHintAfterMisses:false,highlightOnComplete:true,
       onMistake:data=>{
         if(token!==generation.current || !attempt.current)return
         attempt.current={...attempt.current,mistakes:offset+data.totalMistakes,at:new Date().toISOString()}

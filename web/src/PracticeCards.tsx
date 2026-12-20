@@ -5,7 +5,7 @@ import { PracticeIcon } from './PracticeIcon'
 import { loadCharacterData } from './characterData'
 import { audioPath } from './audio'
 import { answerText, useAppearance } from './appearance'
-import { MODES, cardOptions, roundOrder, toneChoices, usePracticeOptions, type PracticeOptions } from './practice-options'
+import { MODES, PRECISION, cardOptions, roundOrder, toneChoices, usePracticeOptions, type PracticeOptions } from './practice-options'
 import { Choice } from './Choice'
 import { CATALOG, type StudyItem, type StudyStats } from './catalog'
 import type { Attempt } from './progress'
@@ -146,7 +146,8 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
     void w.setCharacter(item.text).then(()=>w.getCharacterData()).then(data=>{
       if(canceled)return
       setStrokes({done:0,total:data.strokes.length})
-      void w.quiz({showHintAfterMisses:3,highlightOnComplete:true,
+      const check=PRECISION[live.current.options.precision]
+      void w.quiz({leniency:check.leniency,showHintAfterMisses:check.hintAfter,highlightOnComplete:true,
         onMistake:d=>{
           if(canceled||!attempt.current)return
           missed.current=true
@@ -201,7 +202,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
     <p className="text-sm text-muted">Each one has been right {options.retireAfter} time{options.retireAfter>1?'s':''}. Bring them back, or change this in Settings.</p>
     <Button onClick={()=>{unretire(retired.map(i=>i.text));setItem(pick(stats,[],0));setRound(r=>r+1)}}>Bring them all back</Button>
   </div>
-  return <div ref={rootRef} data-testid="practice-screen" data-character={item.text} data-viewport={viewport} className="mx-auto flex max-w-md flex-col gap-2">
+  return <div ref={rootRef} data-testid="practice-screen" data-character={item.text} data-viewport={viewport} data-precision={options.precision} className="mx-auto flex max-w-md flex-col gap-2">
     <h1 className="sr-only">Practice</h1>
     <p className="sr-only" aria-live="polite">{score.cards} done, {score.clean} clean, streak {score.streak}</p>
     <div className={`flex flex-col items-center gap-1.5 rounded-[2rem] border p-3 text-center shadow-[var(--shadow-soft)] transition-colors duration-200 ${tone}`} style={{background:result?undefined:'var(--card-gradient)'}}>
