@@ -1,8 +1,5 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-// #7: the brand fonts ship with the app, so the first offline open never waits on Google Fonts.
-import '@fontsource-variable/manrope'
-import '@fontsource-variable/fraunces/opsz.css'
 import './index.css'
 import App from './App.tsx'
 import { startPwa } from '@freeappstore/sdk/pwa'
