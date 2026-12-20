@@ -4,6 +4,7 @@ import { RETIRE_CHOICES, usePracticeOptions, type RetireAfter } from './practice
 import { ANSWER_COUNTS, ANSWER_SIZES, useAppearance, type AnswerCount } from './appearance'
 import { Avatar, PageHeader, ProfilePage, ThemeToggle, TextSizeToggle, useDocumentTitle } from '@freeappstore/sdk/ui'
 import { useAuth } from '@freeappstore/sdk/hooks'
+import { mountPwaUpdates } from '@freeappstore/sdk/pwa'
 import type { FreeAppStore } from '@freeappstore/sdk'
 import { Button } from './Button'
 import { PracticeIcon } from './PracticeIcon'
@@ -108,5 +109,13 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
       <Choice legend="Answer text size" value={appearance.answerSize} options={ANSWER_SIZES} onChange={answerSize=>setAppearance({answerSize})}/>
       <Choice legend="Number of answers" value={String(appearance.answerCount)} options={ANSWER_COUNTS.map(n=>({value:String(n),label:String(n)}))} onChange={n=>setAppearance({answerCount:Number(n) as AnswerCount})}/>
     </section>
+    <AppUpdates/>
   </div>
+}
+
+// FreeAppStore update practice (#19): check for and activate updates here; the gear shows a dot when one is ready.
+function AppUpdates() {
+  const ref=useRef<HTMLDivElement>(null)
+  useEffect(()=>ref.current?mountPwaUpdates(ref.current):undefined,[])
+  return <div ref={ref} data-testid="app-updates" className="mt-4"/>
 }

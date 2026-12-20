@@ -1,6 +1,9 @@
 import {test,expect} from '@playwright/test'
 import {readFileSync} from 'node:fs'
 
+// Practice shuffles its picks (#20); a fixed random number keeps these tests predictable.
+test.beforeEach(async({page})=>{await page.addInitScript(()=>{Math.random=()=>0})})
+
 // #4, #5, #6: one slim top bar, nothing at the bottom, and the practice card fits the screen.
 for(const size of [{width:390,height:844},{width:360,height:640},{width:1280,height:800}]){
   test(`practice fits one screen under a slim top bar at ${size.width}x${size.height}`,async({page})=>{
@@ -142,8 +145,8 @@ test('retired characters are skipped in Practice and can be brought back',async(
   await page.goto('/progress')
   await page.getByRole('button',{name:'Bring back 一',exact:true}).click()
   await expect(page.getByRole('button',{name:'Bring back 一',exact:true})).toHaveCount(0)
-  await page.goto('/')
-  await expect(page.getByRole('button',{name:'Play yī',exact:true})).toBeVisible()
+  // Back in the learning set (#17): it needs to be right again before it retires.
+  expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:card-stats:v1')!)['一'].back)).toBe(1)
 })
 test('Settings saves when to retire a character',async({page})=>{
   await page.setViewportSize({width:390,height:844});await page.goto('/profile')
@@ -222,4 +225,14 @@ test('once a level is known, Practice moves on to the next HSK level by itself',
   expect(tags[shown!]?.hsk).toBe(2)
   await page.goto('/progress')
   await expect(page.getByTestId('current-level')).toContainText('Now learning: HSK 2 · 0 of')
+})
+
+// #20: recently shown characters are remembered across visits.
+test('reopening the app does not show the last character again',async({page})=>{
+  await page.setViewportSize({width:390,height:844});await page.goto('/')
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-character','一')
+  await drawOnCard(page,'一')
+  await expect.poll(()=>page.evaluate(()=>localStorage.getItem('hanzi-practice:recent:v1'))).toContain('一')
+  await page.reload()
+  await expect(page.getByTestId('practice-screen')).not.toHaveAttribute('data-character','一')
 })

@@ -40,12 +40,27 @@ export function currentLevel(items:StudyItem[],cards:CardStats,retireAfter:numbe
  * Chooses the next new or learning character. Due reviews are handled by the caller first.
  * `skip` leaves out recent and retired characters.
  */
-export function nextToLearn(ordered:StudyItem[],cards:CardStats,counts:Record<string,number>,retireAfter:number,skip:(i:StudyItem)=>boolean):StudyItem|undefined {
+export function nextToLearn(ordered:StudyItem[],cards:CardStats,counts:Record<string,number>,retireAfter:number,skip:(i:StudyItem)=>boolean,random:()=>number=Math.random):StudyItem|undefined {
   const learning=ordered.filter(i=>isSeen(cards,counts,i.text)&&!isKnown(cards,i.text,retireAfter))
   if(learning.length<LEARNING_LIMIT){
-    const fresh=ordered.find(i=>skip(i)&&!isSeen(cards,counts,i.text))
-    if(fresh)return fresh
+    // Next few unseen characters of the current HSK level, picked at random (#20).
+    const fresh=ordered.filter(i=>skip(i)&&!isSeen(cards,counts,i.text))
+    if(fresh.length){const level=hskOf(fresh[0].text);return pickFrom(fresh.filter(i=>hskOf(i.text)===level),3,random)}
   }
   const weakness=(i:StudyItem)=>{const s=cards[i.text];return s?s.correct-s.wrong:0}
-  return learning.filter(skip).sort((a,b)=>weakness(a)-weakness(b)||(cards[a.text]?.lastSeen??0)-(cards[b.text]?.lastSeen??0))[0]
+  return pickFrom(learning.filter(skip).sort((a,b)=>weakness(a)-weakness(b)||(cards[a.text]?.lastSeen??0)-(cards[b.text]?.lastSeen??0)),3,random)
 }
+
+/** One of the first `top` items at random, the earlier ones more likely (weights top..1). */
+export function pickFrom<T>(list:T[],top:number,random:()=>number=Math.random):T|undefined {
+  const n=Math.min(top,list.length)
+  if(!n)return undefined
+  let r=random()*(n*(n+1)/2)
+  for(let i=0;i<n;i++){r-=n-i;if(r<0)return list[i]}
+  return list[n-1]
+}
+
+/** Recently shown characters, kept on the device so reopening the app does not repeat them (#20). */
+const RECENT_KEY='hanzi-practice:recent:v1'
+export const readRecent=():string[]=>{try{const v=JSON.parse(localStorage.getItem(RECENT_KEY)??'[]');return Array.isArray(v)?v.filter(x=>typeof x==='string').slice(0,8):[]}catch{return []}}
+export const saveRecent=(recent:string[])=>{try{localStorage.setItem(RECENT_KEY,JSON.stringify(recent.slice(0,8)))}catch{/* Optional. */}}

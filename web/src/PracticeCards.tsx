@@ -10,7 +10,8 @@ import { CATALOG, type StudyItem, type StudyStats } from './catalog'
 import type { Attempt } from './progress'
 import type { ReviewEvent } from './review'
 import { isRetired, readCardStats, recordCardResult, unretire, useCardStats } from './card-stats'
-import { learningOrder, nextToLearn } from './progression'
+import { learningOrder, nextToLearn, pickFrom, readRecent, saveRecent } from './progression'
+import { setPracticeBusy } from './busy'
 
 /**
  * Card practice, as in the Language app: one card at a time, the character hidden, you draw it,
@@ -28,8 +29,9 @@ const shuffle=<T,>(list:T[])=>{const a=[...list];for(let i=a.length-1;i>0;i--){c
 function pick(stats:StudyStats,recent:string[],retireAfter=0):StudyItem {
   const cards=readCardStats()
   const now=Date.now(),skip=(i:StudyItem)=>!recent.includes(i.text)&&!isRetired(cards,i.text,retireAfter)
+  // Due cards in random order, the most overdue more likely (#20).
   const due=CHARS.filter(i=>skip(i)&&(stats.reviews[i.text]?.due??Infinity)<=now).sort((a,b)=>stats.reviews[a.text].due-stats.reviews[b.text].due)
-  if(due.length)return due[0]
+  if(due.length)return pickFrom(due,5)!
   const next=nextToLearn(CHARS,cards,stats.counts,retireAfter,skip)
   if(next)return next
   const rest=CHARS.filter(skip).sort((a,b)=>(stats.reviews[a.text]?.due??0)-(stats.reviews[b.text]?.due??0))
@@ -51,9 +53,9 @@ type Result=null|'correct'|'wrong'
 export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   stats:StudyStats;onCharacterComplete:(a:Attempt)=>void;onReviewEvent:(e:ReviewEvent)=>void
 }) {
-  const recent=useRef<string[]>([])
+  const recent=useRef<string[]>(readRecent())
   const [options,setOptions]=usePracticeOptions()
-  const [item,setItem]=useState<StudyItem>(()=>pick(stats,[],options.retireAfter))
+  const [item,setItem]=useState<StudyItem>(()=>pick(stats,recent.current,options.retireAfter))
   const cardStats=useCardStats()
   const retired=options.retireAfter?CHARS.filter(i=>isRetired(cardStats,i.text,options.retireAfter)):[]
   const allRetired=retired.length===CHARS.length
@@ -70,7 +72,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   const [score,setScore]=useState({cards:0,clean:0,streak:0})
   const [failed,setFailed]=useState(false)
   const node=useRef<HTMLDivElement>(null),writer=useRef<HanziWriter|null>(null)
-  const attempt=useRef<ReviewEvent|null>(null),hints=useRef(0),missed=useRef(false)
+  const attempt=useRef<ReviewEvent|null>(null),hints=useRef(0),missed=useRef(false),lastDraw=useRef<{clean:boolean;mode:ReviewEvent['mode']}|null>(null)
   const advanceTimer=useRef<ReturnType<typeof setTimeout>>(undefined),flashTimer=useRef<ReturnType<typeof setTimeout>>(undefined)
   const live=useRef<{onCharacterComplete:typeof onCharacterComplete;onReviewEvent:typeof onReviewEvent;stats:StudyStats;options:PracticeOptions;item:StudyItem;appearance:typeof appearance}>({onCharacterComplete,onReviewEvent,stats,options,item,appearance})
   live.current={onCharacterComplete,onReviewEvent,stats,options,item,appearance}
@@ -79,11 +81,13 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   const setOption=(key:'outline'|'meaning'|'pinyin')=>setOptions({[key]:!options[key]})
   const goNext=(delay:number)=>{
     clearTimeout(advanceTimer.current)
-    advanceTimer.current=setTimeout(()=>{const cur=live.current.item;recent.current=[cur.text,...recent.current].slice(0,8);setItem(pick(live.current.stats,recent.current,live.current.options.retireAfter))},delay)
+    advanceTimer.current=setTimeout(()=>{const cur=live.current.item;recent.current=[cur.text,...recent.current.filter(t=>t!==cur.text)].slice(0,8);saveRecent(recent.current);setItem(pick(live.current.stats,recent.current,live.current.options.retireAfter))},delay)
   }
   const finish=(delay:number)=>{
     const clean=!missed.current
     recordCardResult(live.current.item.text,clean)
+    // A missed meaning or tone question brings the card back as soon as a drawing mistake would (#20).
+    if(!clean&&lastDraw.current?.clean)live.current.onReviewEvent({id:crypto.randomUUID(),character:live.current.item.text,mode:lastDraw.current.mode,mistakes:1,hints:0,at:new Date().toISOString(),completed:true})
     setScore(s=>({cards:s.cards+1,clean:s.clean+Number(clean),streak:clean?s.streak+1:0}))
     setPhase('done');goNext(delay)
   }
@@ -115,6 +119,8 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
     const next=Math.max(96,Math.floor(Math.min(440,width,board.offsetHeight+room-root.offsetHeight)))
     if(Math.abs(next-boardSize)>1)setBoardSize(next)
   })
+  // A half-done card holds back an app update (#19).
+  useEffect(()=>{setPracticeBusy(phase!=='done'&&(strokes.done>0||phase!=='draw'));return ()=>setPracticeBusy(false)},[phase,strokes.done])
   // Pronounce each card once (#9, #12): as it appears, or, if asked, once the meaning is shown.
   useEffect(()=>{const o=live.current.options;if(o.sound==='start'||!o.meaning)play(item.text)},[item.id,round])
 
@@ -123,7 +129,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
     if(!target)return
     let canceled=false
     setPhase('draw');setResult(null);setMistakes(0);setStrokes({done:0,total:0});setFailed(false);setChoice({list:[],wrong:[],picked:null})
-    hints.current=0;missed.current=false
+    hints.current=0;missed.current=false;lastDraw.current=null
     attempt.current={id:crypto.randomUUID(),character:item.text,mode,mistakes:0,hints:0,at:new Date().toISOString(),completed:false}
     const css=getComputedStyle(document.documentElement)
     const size=target.clientWidth||280
@@ -149,7 +155,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
         onComplete:d=>{
           if(canceled||!attempt.current)return
           const done={...attempt.current,mistakes:d.totalMistakes,hints:hints.current,completed:true,at:new Date().toISOString()}
-          attempt.current=null
+          attempt.current=null;lastDraw.current={clean:!done.mistakes&&!done.hints,mode:done.mode}
           clearTimeout(flashTimer.current);setResult(missed.current?null:'correct')
           live.current.onReviewEvent(done)
           live.current.onCharacterComplete({character:done.character,mode:done.mode,mistakes:done.mistakes,hints:done.hints,at:done.at})
