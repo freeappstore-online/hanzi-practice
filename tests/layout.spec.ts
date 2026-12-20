@@ -348,7 +348,7 @@ for(const size of [{width:375,height:667},{width:390,height:844},{width:430,heig
         await nav.getByRole('link',{name:'Progress'}).click();await nav.getByRole('link',{name:'Practice'}).click()
         await expect(page.getByTestId('practice-screen')).toBeVisible()
         expect(await fitsWidth(page),`${answerSize} ${answerCount} before drawing`).toEqual([])
-        await drawOnCard(page,'一')
+        await drawOnCard(page,(await page.getByTestId('practice-screen').getAttribute('data-character'))!)
         await expect(page.getByRole('group',{name:direction==='english'?'Which tone?':'What does it mean?'})).toBeVisible()
         expect(await fitsWidth(page),`${answerSize} ${answerCount} answers`).toEqual([])
         expect(await noVerticalScroll(page)).toBe(true)
