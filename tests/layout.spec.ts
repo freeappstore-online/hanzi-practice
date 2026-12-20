@@ -127,3 +127,62 @@ test('Practice settings are saved from Settings',async({page})=>{
   await section.getByRole('group',{name:'Say the word'}).getByText('Once the meaning is shown').click()
   expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:cards-options')!))).toMatchObject({meaning:true,first:'pinyin',sound:'meaning'})
 })
+
+// #13: a character that has been right often enough is left out of Practice and can be brought back from Progress.
+test('retired characters are skipped in Practice and can be brought back',async({page})=>{
+  await page.addInitScript(()=>{
+    if(localStorage.getItem('retire-seeded'))return
+    localStorage.setItem('retire-seeded','yes')
+    localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({retireAfter:1}))
+    localStorage.setItem('hanzi-practice:card-stats:v1',JSON.stringify({'一':{correct:1,wrong:0,lastSeen:1}}))
+  })
+  await page.setViewportSize({width:390,height:844});await page.goto('/')
+  await expect(page.getByRole('button',{name:/^Play /})).toBeVisible()
+  await expect(page.getByRole('button',{name:'Play yī',exact:true})).toHaveCount(0)
+  await page.goto('/progress')
+  await page.getByRole('button',{name:'Bring back 一',exact:true}).click()
+  await expect(page.getByRole('button',{name:'Bring back 一',exact:true})).toHaveCount(0)
+  await page.goto('/')
+  await expect(page.getByRole('button',{name:'Play yī',exact:true})).toBeVisible()
+})
+test('Settings saves when to retire a character',async({page})=>{
+  await page.setViewportSize({width:390,height:844});await page.goto('/profile')
+  await page.getByRole('group',{name:'Stop showing a character once it has been right'}).getByText('3 times',{exact:true}).click()
+  expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:cards-options')!).retireAfter)).toBe(3)
+})
+
+// #14: per-character stats like the Language app, seeded from past attempts and counted from every card.
+test('Progress shows per-character stats from past attempts and new cards',async({page})=>{
+  await page.addInitScript(()=>{
+    if(localStorage.getItem('stats-seeded'))return
+    localStorage.setItem('stats-seeded','yes')
+    localStorage.setItem('hanzi-practice:progress:v1',JSON.stringify([
+      {character:'二',mode:'recall',mistakes:0,hints:0,at:new Date().toISOString()},
+      {character:'三',mode:'guided',mistakes:2,hints:0,at:new Date().toISOString()},
+    ]))
+  })
+  await page.setViewportSize({width:390,height:844});await page.goto('/')
+  await drawOnCard(page,'一')
+  await expect.poll(()=>page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:card-stats:v1')||'{}')['一']?.correct)).toBe(1)
+  await page.getByRole('link',{name:'Progress',exact:true}).click()
+  await expect(page.getByTestId('stats-一')).toContainText('1/1')
+  await expect(page.getByTestId('stats-二')).toContainText('100%')
+  await expect(page.getByTestId('stats-三')).toContainText('0/1')
+  await expect(page.getByText(/^Focus on:/)).toContainText('三')
+  await page.getByRole('button',{name:'Strongest',exact:true}).click()
+  await expect(page.getByRole('button',{name:'Strongest',exact:true})).toHaveAttribute('aria-pressed','true')
+  expect(await noVerticalScroll(page)).toBe(true)
+})
+
+// #15: no screen scrolls the page; long content scrolls under a fixed top bar.
+for(const size of [{width:360,height:640},{width:1280,height:800}])for(const path of ['/lookup','/progress','/profile','/about','/packs']){
+  test(`${path} never scrolls the page at ${size.width}x${size.height}`,async({page})=>{
+    await page.setViewportSize(size);await page.goto(path)
+    await expect(page.getByRole('navigation').first()).toBeVisible()
+    expect(await noVerticalScroll(page)).toBe(true)
+    await page.evaluate(()=>{document.querySelector('main')?.scrollTo(0,1e6);document.querySelector('[data-testid="character-stats"]')?.scrollTo(0,1e6);scrollTo(0,1e6)})
+    expect(await page.evaluate(()=>scrollY)).toBe(0)
+    expect(await page.evaluate(()=>document.querySelector('header')!.getBoundingClientRect().top)).toBeGreaterThanOrEqual(0)
+    expect(await noVerticalScroll(page)).toBe(true)
+  })
+}

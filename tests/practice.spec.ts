@@ -31,7 +31,7 @@ test('real character strokes save exactly once, advance quickly, and retain the 
   await page.reload()
   await expect(page.getByRole('combobox',{name:'Practice item'})).toHaveValue('char:二')
   await page.getByRole('link',{name:'Progress',exact:true}).click()
-  await expect(page.getByText('Guided · 0 retries · 0 hints')).toBeVisible()
+  await expect(page.getByTestId('stats-一')).toContainText('1/1')
   await page.getByRole('link',{name:'Settings',exact:true}).click()
   await page.getByRole('link',{name:/^Packs/}).click()
   await openLibrary(page)

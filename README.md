@@ -12,6 +12,9 @@ A free Chinese character stroke practice app: https://hanzi.freeappstore.online
 - Character, pinyin, English meaning, and SVG tone curves share the same size. Tap the tone curve for a four-tone guide.
 - The top bar holds Lookup, Practice and Progress; Packs and About open from Settings. Practice is the home screen.
 - Practice cards say the character once when they appear (or once the meaning is shown; Settings > Practice also picks which questions follow drawing and in what order), and fit the window without scrolling, also when installed as a full-screen app. Settings > Appearance sets the answer text size and shows 2, 3 or 4 answers.
+- Settings > Practice can stop showing a character once it has been right 1 to 10 times; Progress marks retired characters and brings them back.
+- Progress shows per-character stats like the Language app: overall, mastered, learning and struggling, what to focus on, and every character sortable by weakest, strongest, most or least seen, or new.
+- No screen scrolls the page: the top bar stays put and long content scrolls in the area below it.
 - Tap the character, pinyin, or example word for Mandarin pronunciation. The gear at the top right opens Settings, where you can reorder or disable human recordings, Kokoro model clips, and browser Mandarin TTS. See [audio sources](docs/audio.md).
 - Compact icon controls, with modes beside the pad and a visible autoplay state. Skipping during practice starts the next exercise.
 - The library remembers filters, search, grouping, and sorting, and shows completed practice counts with a green check. Groups expand and load more items independently.
@@ -21,7 +24,7 @@ A free Chinese character stroke practice app: https://hanzi.freeappstore.online
 - Character data, human recordings and Kokoro clips are precached for offline use after the first online load. Browser voices depend on the device and may need internet.
 - Responsive SDK Shell, light/dark themes, and character search by glyph, pinyin, or meaning.
 
-This is a curated study collection, not a full dictionary or calligraphy evaluator. Characters use one selected reading; connected speech and other readings may differ. Progress remains in the browser and does not sync through the optional platform account. The newest 2,000 completed character attempts are retained; the Progress screen displays the newest 30. Character completion and recall totals are stored separately, so trimming recent history does not remove practice ticks.
+This is a curated study collection, not a full dictionary or calligraphy evaluator. Characters use one selected reading; connected speech and other readings may differ. Progress remains in the browser and does not sync through the optional platform account. The newest 2,000 completed character attempts are retained; per-character right/wrong counts are kept separately and seeded once from that history. Character completion and recall totals are stored separately, so trimming recent history does not remove practice ticks.
 
 ## Development
 

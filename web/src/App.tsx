@@ -10,6 +10,7 @@ import { StudyLibrary } from './StudyLibrary'
 import { StudyProgress } from './StudyProgress'
 import { PracticeSession } from './PracticeSession'
 import { PracticeCards } from './PracticeCards'
+import { readCardStats, recordCardResult } from './card-stats'
 import { useStudyProgress } from './useStudyProgress'
 import { CATALOG, EMPTY_FILTERS, ITEM_BY_ID, filterCatalog, studyStats, type StudyItem } from './catalog'
 import { DEFAULT_SELECTION, SESSION_KEY, STUDY_KEY, createSession, parseSession, readStudyPreferences, type Session, type Selection, type StudyPreferences } from './study-state'
@@ -36,6 +37,8 @@ export default function App() {
 }
 function Screens({path,navigate}:{path:string;navigate:(href:string,replace?:boolean)=>void}) {
   const data=useStudyProgress()
+  // Seed per-character stats from past attempts before any new result is counted (#14).
+  useState(readCardStats)
   const [study,setStudy]=useState(readStudyPreferences)
   const [preferences,setPreferences]=useState(readPreferences)
   const [warning,setWarning]=useState('')
@@ -97,11 +100,11 @@ function Screens({path,navigate}:{path:string;navigate:(href:string,replace?:boo
   const openSelection=(selection:Selection)=>{setStudy({...selection,saved:study.saved});navigate('/pack')}
   const due=filterCatalog({...EMPTY_FILTERS,status:['status:due']},'',stats,now).length
   const updateStudy=(value:StudyPreferences)=>setStudy(value)
-  return <div className="mx-auto w-full max-w-5xl px-3 py-2 sm:px-6 sm:py-4">
+  return <div className="mx-auto flex w-full min-h-0 max-w-5xl flex-1 flex-col px-3 py-2 sm:px-6 sm:py-4">
     {(warning||data.warning)&&<p role="alert" className="mb-4 rounded border border-warning bg-warning-soft p-3 text-sm">{warning||data.warning}</p>}
     {path==='/session' ? (session&&item ? <>
       <div className="sr-only"><PageHeader title="Practice session"/></div>
-      <PracticeSession key={`${activeRun!.id}:${item.id}`} item={item} queue={queue} index={session.index} mode={session.mode} completed={session.completed} autoplay={preferences.autoplay} onAutoplay={autoplay} onMode={mode=>setSession(s=>({...s,mode,completed:false}))} onCharacterComplete={data.complete} onReviewEvent={data.reviewEvent} onCompleted={result=>{
+      <PracticeSession key={`${activeRun!.id}:${item.id}`} item={item} queue={queue} index={session.index} mode={session.mode} completed={session.completed} autoplay={preferences.autoplay} onAutoplay={autoplay} onMode={mode=>setSession(s=>({...s,mode,completed:false}))} onCharacterComplete={a=>{data.complete(a);recordCardResult(a.character,!a.mistakes&&!a.hints,Date.parse(a.at))}} onReviewEvent={data.reviewEvent} onCompleted={result=>{
         if(item.kind==='word')data.completeWord(item.text)
         else setPreferences(p=>({...p,character:item.text}))
         setPracticeHistory(h=>({...h,runs:h.runs.map(r=>r.id===h.activeId?{...r,updatedAt:result.at,session:{...r.session,completed:true},results:{...r.results,[item.id]:result}}:r)}))

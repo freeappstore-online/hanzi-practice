@@ -261,3 +261,14 @@ a:focus-visible {
     #root :is(input, select, textarea) { font-size: max(16px, 1rem); }
   }
 }
+
+/*
+ * No page-level vertical scroll on any screen (#11, #15), in a browser tab or the installed full-screen app.
+ * The page is exactly the visible height: the top bar stays put and the content area below it scrolls on its own.
+ * Safe areas are padded once, on #root (the Shell frame's own bottom padding would count them twice).
+ * Unlayered so it wins over the Shell's utility classes.
+ */
+html, body { height: 100%; overflow: hidden; }
+#root { height: 100dvh; min-height: 0; box-sizing: border-box; display: flex; flex-direction: column; }
+#root > div { flex: 1 1 auto; min-height: 0; padding-bottom: 0; overflow: hidden; }
+#root .fas-main { min-height: 0; overflow-y: auto; overscroll-behavior: contain; }

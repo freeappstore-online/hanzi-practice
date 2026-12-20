@@ -9,6 +9,7 @@ import { roundOrder, usePracticeOptions, type PracticeOptions } from './practice
 import { CATALOG, type StudyItem, type StudyStats } from './catalog'
 import type { Attempt } from './progress'
 import type { ReviewEvent } from './review'
+import { isRetired, readCardStats, recordCardResult, unretire, useCardStats } from './card-stats'
 
 /**
  * Card practice, as in the Language app: one card at a time, the character hidden, you draw it,
@@ -21,14 +22,17 @@ const plain=(s:string)=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowe
 const shuffle=<T,>(list:T[])=>{const a=[...list];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 
 // Reviews that are due first, then new characters in course order, then the longest-waiting ones.
-function pick(stats:StudyStats,recent:string[]):StudyItem {
-  const now=Date.now(),skip=(i:StudyItem)=>!recent.includes(i.text)
+// Characters that have been right often enough are left out (Settings > Practice, #13).
+function pick(stats:StudyStats,recent:string[],retireAfter=0):StudyItem {
+  const cards=retireAfter?readCardStats():{}
+  const now=Date.now(),skip=(i:StudyItem)=>!recent.includes(i.text)&&!isRetired(cards,i.text,retireAfter)
   const due=CHARS.filter(i=>skip(i)&&(stats.reviews[i.text]?.due??Infinity)<=now).sort((a,b)=>stats.reviews[a.text].due-stats.reviews[b.text].due)
   if(due.length)return due[0]
   const fresh=CHARS.find(i=>skip(i)&&!stats.counts[i.text])
   if(fresh)return fresh
   const rest=CHARS.filter(skip).sort((a,b)=>(stats.reviews[a.text]?.due??0)-(stats.reviews[b.text]?.due??0))
-  return rest[0]??CHARS[0]
+  // Few characters left: allow a recent one again rather than a retired one.
+  return rest[0]??(recent.length?pick(stats,[],retireAfter):CHARS[0])
 }
 
 // The right answer and count-1 others; for pinyin, same-sounding syllables with other tones first.
@@ -46,8 +50,11 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   stats:StudyStats;onCharacterComplete:(a:Attempt)=>void;onReviewEvent:(e:ReviewEvent)=>void
 }) {
   const recent=useRef<string[]>([])
-  const [item,setItem]=useState<StudyItem>(()=>pick(stats,[]))
   const [options,setOptions]=usePracticeOptions()
+  const [item,setItem]=useState<StudyItem>(()=>pick(stats,[],options.retireAfter))
+  const cardStats=useCardStats()
+  const retired=options.retireAfter?CHARS.filter(i=>isRetired(cardStats,i.text,options.retireAfter)):[]
+  const allRetired=retired.length===CHARS.length
   const [appearance]=useAppearance()
   const rootRef=useRef<HTMLDivElement>(null),boardRef=useRef<HTMLDivElement>(null)
   const [boardSize,setBoardSize]=useState(320),[viewport,setViewport]=useState(0)
@@ -70,10 +77,11 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   const setOption=(key:'outline'|'meaning'|'pinyin')=>setOptions({[key]:!options[key]})
   const goNext=(delay:number)=>{
     clearTimeout(advanceTimer.current)
-    advanceTimer.current=setTimeout(()=>{const cur=live.current.item;recent.current=[cur.text,...recent.current].slice(0,8);setItem(pick(live.current.stats,recent.current))},delay)
+    advanceTimer.current=setTimeout(()=>{const cur=live.current.item;recent.current=[cur.text,...recent.current].slice(0,8);setItem(pick(live.current.stats,recent.current,live.current.options.retireAfter))},delay)
   }
   const finish=(delay:number)=>{
     const clean=!missed.current
+    recordCardResult(live.current.item.text,clean)
     setScore(s=>({cards:s.cards+1,clean:s.clean+Number(clean),streak:clean?s.streak+1:0}))
     setPhase('done');goNext(delay)
   }
@@ -148,7 +156,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
       })
     }).catch(()=>{if(!canceled)setFailed(true)})
     // Warm the next likely card so it opens instantly.
-    void loadCharacterData(pick(live.current.stats,[item.text,...recent.current]).text).catch(()=>{})
+    void loadCharacterData(pick(live.current.stats,[item.text,...recent.current],live.current.options.retireAfter).text).catch(()=>{})
     return ()=>{canceled=true;clearTimeout(advanceTimer.current);clearTimeout(flashTimer.current);resize.disconnect();w.cancelQuiz();target.replaceChildren();writer.current=null}
   },[item.id,options.outline,round])
 
@@ -177,6 +185,11 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   const question=phase==='meaning'?'What does it mean?':phase==='pinyin'?'How is it pronounced?':''
   // Everything fits one screen under the top bar: the board shrinks with the window height.
   const text=answerText[appearance.answerSize]
+  if(allRetired)return <div data-testid="practice-screen" className="mx-auto flex max-w-md flex-col items-center gap-3 py-10 text-center">
+    <h1 className="text-xl font-bold">Every character is retired</h1>
+    <p className="text-sm text-muted">Each one has been right {options.retireAfter} time{options.retireAfter>1?'s':''}. Bring them back, or change this in Settings.</p>
+    <Button onClick={()=>{unretire(retired.map(i=>i.text));setItem(pick(stats,[],0));setRound(r=>r+1)}}>Bring them all back</Button>
+  </div>
   return <div ref={rootRef} data-testid="practice-screen" data-viewport={viewport} className="mx-auto flex max-w-md flex-col gap-2">
     <h1 className="sr-only">Practice</h1>
     <p className="sr-only" aria-live="polite">{score.cards} done, {score.clean} clean, streak {score.streak}</p>

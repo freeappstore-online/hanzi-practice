@@ -7,9 +7,12 @@ import { useEffect, useState } from 'react'
  */
 export type Guess='meaning'|'pinyin'
 export type SoundTiming='start'|'meaning'
-export type PracticeOptions={outline:boolean;meaning:boolean;pinyin:boolean;first:Guess;sound:SoundTiming}
+export type PracticeOptions={outline:boolean;meaning:boolean;pinyin:boolean;first:Guess;sound:SoundTiming;retireAfter:RetireAfter}
+/** Stop showing a character once it has been right this many times (#13). 0 means never. */
+export type RetireAfter=0|1|2|3|5|10
+export const RETIRE_CHOICES:RetireAfter[]=[0,1,2,3,5,10]
 const KEY='hanzi-practice:cards-options',EVENT='hanzi-practice:cards-options'
-export const PRACTICE_DEFAULTS:PracticeOptions={outline:false,meaning:false,pinyin:false,first:'meaning',sound:'start'}
+export const PRACTICE_DEFAULTS:PracticeOptions={outline:false,meaning:false,pinyin:false,first:'meaning',sound:'start',retireAfter:0}
 
 export function readPracticeOptions():PracticeOptions {
   try{
@@ -18,6 +21,7 @@ export function readPracticeOptions():PracticeOptions {
       outline:s.outline===true,meaning:s.meaning===true,pinyin:s.pinyin===true,
       first:s.first==='pinyin'?'pinyin':'meaning',
       sound:s.sound==='meaning'?'meaning':'start',
+      retireAfter:RETIRE_CHOICES.includes(s.retireAfter)?s.retireAfter:0,
     }
   }catch{return PRACTICE_DEFAULTS}
 }
