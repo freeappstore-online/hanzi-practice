@@ -9,6 +9,7 @@ type Offline =
   | {state:'unsupported'}
   | {state:'downloading';saved:number;total:number|null}
   | {state:'ready';bytes:number|null}
+  | {state:'stopped'}
 
 const TOTAL_KEY='hanzi-practice:offline-total:v1'
 
@@ -39,6 +40,8 @@ async function check(total:number|null):Promise<Offline> {
     try{bytes=(await navigator.storage?.estimate?.())?.usage ?? null}catch{/* Size is optional. */}
     return {state:'ready',bytes}
   }
+  // The download failed part way (for example the connection dropped): nothing is installing any more.
+  if(registration&&!registration.installing&&!registration.waiting)return {state:'stopped'}
   return {state:'downloading',saved:total?Math.min(await savedFiles(),total):await savedFiles(),total}
 }
 
@@ -50,7 +53,7 @@ export function useOfflineStatus():Offline {
       const next=await check(total)
       if(stopped)return
       setStatus(next)
-      if(next.state==='downloading'||next.state==='checking')timer=window.setTimeout(tick,1000)
+      if(next.state!=='ready'&&next.state!=='unsupported')timer=window.setTimeout(tick,1000)
     }
     void precacheTotal().then(t=>{total=t;return tick()})
     return ()=>{stopped=true;clearTimeout(timer)}
@@ -67,9 +70,10 @@ export function OfflineStatus() {
     {status.state==='checking'&&<p role="status" className="text-sm text-muted">Checking what is saved on this device…</p>}
     {status.state==='unsupported'&&<p role="status" className="text-sm text-muted">This browser can't save the app for offline use. Open it in Safari or Chrome and add it to your home screen.</p>}
     {status.state==='downloading'&&<>
-      <p role="status" className="text-sm">Saving for offline use{status.total?`: ${status.saved} of ${status.total} files`:'…'} Keep the app open and online until this says ready.</p>
+      <p role="status" className="text-sm">Saving for offline use{status.total?`: ${status.saved} of ${status.total} files.`:'…'} Keep the app open and online until this says ready.</p>
       {status.total&&<progress className="h-2 w-full accent-accent" max={status.total} value={status.saved} aria-label="Offline download"/>}
     </>}
+    {status.state==='stopped'&&<p role="status" className="text-sm">The offline download stopped before it finished. Close the app and open it again while online to carry on.</p>}
     {status.state==='ready'&&<p role="status" className="text-sm"><span className="font-bold text-success">Ready to use offline.</span> All {CHARACTERS.length} characters, {WORDS.length} words, their recordings and the fonts are saved on this device{status.bytes?` (about ${mb(status.bytes)})`:''}. Practice, Lookup, Progress and Settings all work with no internet.</p>}
   </section>
 }
