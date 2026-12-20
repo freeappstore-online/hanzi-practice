@@ -24,3 +24,31 @@ test('the pinyin font draws tone-1 vowels with the mark on the letter',async({pa
   expect(result.loaded).toBe(true)
   expect(result.out,result.out.join('\n')).toEqual([])
 })
+
+// #25: the rendering bug shows in some Chrome builds and not in the one these tests run, so this
+// guards its cause. A self-hosted face that covers a combining mark (U+0300 to U+036F) lets Chrome
+// build a toned vowel from a plain letter and a loose mark instead of using the toned glyph.
+test('no self-hosted font face claims the combining tone marks',async({page})=>{
+  await page.goto('/')
+  await expect(page.getByRole('navigation',{name:'Main'})).toBeVisible()
+  const {faces,found}=await page.evaluate(()=>{
+    const out:string[]=[];let faces=0
+    const all:CSSRule[]=[]
+    const walk=(list:CSSRuleList)=>{for(const r of Array.from(list)){all.push(r);if('cssRules' in r)walk((r as CSSGroupingRule).cssRules)}}
+    for(const sheet of Array.from(document.styleSheets)){try{walk(sheet.cssRules)}catch{}}
+    for(const rule of all){
+        if(!(rule instanceof CSSFontFaceRule))continue
+        const family=rule.style.getPropertyValue('font-family')
+        const range=rule.style.getPropertyValue('unicode-range')
+        if(range)faces++
+        for(const part of range.split(',')){
+          const [a,b]=part.trim().replace(/^U\+/i,'').split('-').map(h=>parseInt(h.replace(/^U\+/i,''),16))
+          const lo=a,hi=Number.isNaN(b)||b===undefined?a:b
+          if(lo<=0x36f&&hi>=0x300)out.push(`${family}: ${part.trim()}`)
+        }
+    }
+    return {faces,found:out}
+  })
+  expect(faces).toBeGreaterThanOrEqual(4)
+  expect(found,found.join('\n')).toEqual([])
+})
