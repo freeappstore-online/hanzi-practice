@@ -157,7 +157,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
     <h1 className="sr-only">Practice</h1>
     <p className="sr-only" aria-live="polite">{score.cards} done, {score.clean} clean, streak {score.streak}</p>
     <div className={`flex flex-col items-center gap-1.5 rounded-[2rem] border p-3 text-center shadow-[var(--shadow-soft)] transition-colors duration-200 ${tone}`} style={{background:result?undefined:'var(--card-gradient)'}}>
-      <button type="button" className="display-font min-h-10 text-4xl leading-none text-ink" onClick={()=>play()} aria-label={hidePinyin?'Play sound':`Play ${item.pinyin}`} title="Play sound">{hidePinyin?(hideMeaning?'🔊 Listen':'🔊'):`${item.pinyin} 🔊`}</button>
+      <button type="button" className="inline-flex min-h-10 min-w-10 items-center justify-center gap-1.5 rounded-full px-2 text-ink hover:text-accent-deep" onClick={()=>play()} aria-label={hidePinyin?'Play sound':`Play ${item.pinyin}`} title="Play sound">{hidePinyin?null:<span className="display-font text-2xl leading-none">{item.pinyin}</span>}<span className="text-muted"><PracticeIcon name="speaker" size={18}/></span></button>
       <p className="min-h-5 text-sm text-muted">{hideMeaning?' ':item.meaning}</p>
       <div className={`relative aspect-square w-full ${board} min-w-[180px] overflow-hidden rounded-2xl bg-paper`}>
         <svg aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full text-line-strong" viewBox="0 0 100 100"><path d="M50 0V100 M0 50H100 M0 0L100 100 M100 0L0 100" stroke="currentColor" strokeWidth=".4" strokeDasharray="2 2"/></svg>
