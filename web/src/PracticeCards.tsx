@@ -117,7 +117,9 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
     if(!root||!board)return
     const px=(el:Element|null,prop:'paddingBottom')=>el?parseFloat(getComputedStyle(el)[prop])||0:0
     const height=visualViewport?.height??innerHeight
-    const main=document.getElementById('main'),room=height-(root.getBoundingClientRect().top+scrollY+(main?.scrollTop??0))-px(root.parentElement,'paddingBottom')-px(document.getElementById('root'),'paddingBottom')
+    // The content area ends above the installed app's status bar, so measure to its bottom edge.
+    const main=document.getElementById('main'),bottom=main?Math.min(height,main.getBoundingClientRect().bottom):height
+    const room=bottom-(root.getBoundingClientRect().top+scrollY+(main?.scrollTop??0))-px(root.parentElement,'paddingBottom')
     const card=board.parentElement,cs=card?getComputedStyle(card):null,inset=cs?parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight)+parseFloat(cs.borderLeftWidth)+parseFloat(cs.borderRightWidth):0,width=root.clientWidth-inset
     const next=Math.max(96,Math.floor(Math.min(440,width,board.offsetHeight+room-root.offsetHeight)))
     if(Math.abs(next-boardSize)>1)setBoardSize(next)
@@ -208,20 +210,20 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   return <div ref={rootRef} data-testid="practice-screen" data-character={item.text} data-viewport={viewport} data-precision={options.precision} className="mx-auto flex w-full min-w-0 max-w-md flex-col gap-2">
     <h1 className="sr-only">Practice</h1>
     <p className="sr-only" aria-live="polite">{score.cards} done, {score.clean} clean, streak {score.streak}</p>
-    <div className={`flex w-full min-w-0 flex-col items-center gap-1.5 overflow-hidden rounded-[2rem] border p-3 text-center shadow-[var(--shadow-soft)] transition-colors duration-200 ${tone}`} style={{background:result?undefined:'var(--card-gradient)'}}>
+    <div className={`flex w-full min-w-0 flex-col items-center gap-1 overflow-hidden rounded-2xl border px-1.5 py-2 text-center sm:gap-1.5 sm:rounded-[2rem] sm:p-3 shadow-[var(--shadow-soft)] transition-colors duration-200 ${tone}`} style={{background:result?undefined:'var(--card-gradient)'}}>
       {english&&phase!=='done'&&!choice.picked?<span className="min-h-10" aria-hidden="true"/>:<button type="button" className="inline-flex min-h-10 min-w-10 max-w-full items-center justify-center gap-1.5 rounded-full px-2 text-ink hover:text-accent-deep" onClick={()=>play()} aria-label={hidePinyin?'Play sound':`Play ${item.pinyin}`} title="Play sound">{hidePinyin?null:<span className="display-font text-2xl leading-none">{item.pinyin}</span>}<span className="text-muted"><PracticeIcon name="speaker" size={18}/></span></button>}
-      <p className={`max-w-full break-words ${english?'min-h-5 text-lg font-semibold text-ink':'min-h-5 text-sm text-muted'}`}>{hideMeaning?' ':item.meaning}</p>
+      <p className={`max-w-full break-words ${english?'min-h-5 text-lg font-semibold text-ink':'min-h-5 text-sm text-muted'}`}>{hideMeaning?' ':item.meaning}</p>
       <div ref={boardRef} style={{width:`min(${boardSize}px, 100%)`}} className="relative aspect-square max-w-full shrink-0 overflow-hidden rounded-2xl bg-paper">
         <svg aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full text-line-strong" viewBox="0 0 100 100"><path d="M50 0V100 M0 50H100 M0 0L100 100 M100 0L0 100" stroke="currentColor" strokeWidth=".4" strokeDasharray="2 2"/></svg>
         <div key={`${item.id}:${options.outline}:${options.direction}:${round}`} ref={node} role="img" aria-label={`Draw the character for ${english?item.meaning:hidePinyin?'this sound':item.pinyin}`} className={`relative aspect-square w-full touch-none select-none ${drawing?'':'pointer-events-none'}`}/>
       </div>
       {question?<div className="w-full" role="group" aria-label={question}>
-        <p className="mb-2 text-sm font-bold">{question}</p>
-        <div ref={answersRef} data-testid="answer-choices" className={`grid gap-2 ${appearance.answerCount===3?'grid-cols-3':'grid-cols-2'}`}>
+        <p className="mb-1 text-sm font-bold sm:mb-2">{question}</p>
+        <div ref={answersRef} data-testid="answer-choices" className={`grid gap-1.5 sm:gap-2 ${appearance.answerCount===3?'grid-cols-3':'grid-cols-2'}`}>
           {choice.list.map(value=>{
             const right=choice.picked===value,wrong=choice.wrong.includes(value)
             const look=right?'border-success bg-success-soft text-success':wrong?'border-danger bg-danger-soft text-danger':choice.picked?'border-line opacity-60':'border-line-strong bg-panel hover:bg-paper-deep'
-            return <button key={value} type="button" disabled={!!choice.picked||wrong} aria-label={right?`${value}, right`:wrong?`${value}, wrong`:undefined} onClick={()=>answer(value)} className={`relative min-h-12 min-w-0 break-normal [hyphens:manual] rounded-2xl border px-2 py-2 font-semibold leading-tight ${phase==='pinyin'?`display-font ${text.pinyin}`:text.meaning} ${look}`}>{value}{right||wrong?<span aria-hidden="true" className="absolute right-2 top-1 text-sm">{right?'✓':'✗'}</span>:null}</button>
+            return <button key={value} type="button" disabled={!!choice.picked||wrong} aria-label={right?`${value}, right`:wrong?`${value}, wrong`:undefined} onClick={()=>answer(value)} className={`relative min-h-12 min-w-0 break-normal [hyphens:manual] rounded-xl border px-1 py-1.5 font-semibold leading-tight sm:rounded-2xl sm:px-2 sm:py-2 ${phase==='pinyin'?`display-font ${text.pinyin}`:text.meaning} ${look}`}>{value}{right||wrong?<span aria-hidden="true" className="absolute right-1 top-0.5 text-xs sm:right-2 sm:top-1 sm:text-sm">{right?'✓':'✗'}</span>:null}</button>
           })}
         </div>
       </div>

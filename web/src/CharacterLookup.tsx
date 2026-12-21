@@ -12,7 +12,7 @@ export function CharacterLookup({stats,practice}:{stats:StudyStats;practice:(ite
   const results=useMemo(()=>lookupCatalog(query,stats),[query,stats])
   const search=(value:string)=>{setQuery(value);setLimit(12);try{sessionStorage.setItem('hanzi-practice:lookup',value)}catch{/* Search works without storage. */}}
   return <>
-    <PageHeader title="Lookup"/>
+    <div className="sr-only"><PageHeader title="Lookup"/></div>
     <SearchInput value={query} onChange={search} placeholder="Character, pinyin, or English" />
     {!query.trim()?<p className="mt-4 text-sm text-muted">Search for a character or word, e.g. 水, shuǐ, or water.</p>:<>
       <p role="status" className="my-3 text-sm text-muted">{results.length} results</p>

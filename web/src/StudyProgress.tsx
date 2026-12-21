@@ -8,7 +8,7 @@ import { currentLevel } from './progression'
 
 /**
  * Per-character stats, laid out like the Language app's stats (#14): summary tiles, what to focus on,
- * sort chips and one row per character. The list scrolls in its own panel; the page does not (#15).
+ * sort chips and one row per character. The summary is its own Stats tab, so the list has the room. The list scrolls in its own panel; the page does not (#15).
  */
 type SortKey='worst'|'best'|'most'|'least'|'new'
 const SORTS:{key:SortKey;label:string}[]=[{key:'worst',label:'Weakest'},{key:'best',label:'Strongest'},{key:'most',label:'Most seen'},{key:'least',label:'Least seen'},{key:'new',label:'New'}]
@@ -24,7 +24,7 @@ function MiniStat({label,value,color,detail}:{label:string;value:string;color:st
 }
 
 export function StudyProgress({progress,stats,practice,selectStatus}:{progress:Progress;stats:StudyStats;practice:(items:StudyItem[],mode:Mode)=>void;selectStatus:(status:string)=>void}) {
-  const [sort,setSort]=useState<SortKey>('worst')
+  const [view,setView]=useState<SortKey|'stats'>('worst'),sort=view==='stats'?'worst':view
   const cards=useCardStats()
   const [{retireAfter}]=usePracticeOptions()
   const today=localDay(new Date().toISOString())
@@ -50,8 +50,13 @@ export function StudyProgress({progress,stats,practice,selectStatus}:{progress:P
   else if(sort==='least')sorted.sort((a,b)=>tried(a,b)||a.total-b.total)
   else sorted.sort((a,b)=>Number(a.seen)-Number(b.seen))
 
+  // The overall stats are one tab beside the list's sort tabs, so on a phone the list gets the screen.
   return <div className="flex min-h-0 flex-1 flex-col gap-2">
-    <PageHeader title="Progress"/>
+    <div className="sr-only"><PageHeader title="Progress"/></div>
+    <div role="group" aria-label="Progress view" className="flex shrink-0 flex-wrap gap-1">
+      {[{key:'stats' as const,label:'Stats'},...SORTS].map(({key,label})=><button key={key} type="button" aria-pressed={view===key} className={`shrink-0 rounded-full px-2.5 py-1 text-xs font-semibold ${view===key?'bg-ink text-paper':'text-muted'}`} onClick={()=>setView(key)}>{label}</button>)}
+    </div>
+    {view==='stats'?<div data-testid="progress-stats" className="flex min-h-0 flex-1 flex-col gap-2 overflow-y-auto">
     <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
       <MiniStat label="Overall" value={`${overall}%`} color={tone(overall)} detail={`${right}/${answers} right · ${todayCount} today`}/>
       <MiniStat label="Mastered" value={String(mastered.length)} color="var(--success)" detail="90%+ and 3+ tries"/>
@@ -66,11 +71,9 @@ export function StudyProgress({progress,stats,practice,selectStatus}:{progress:P
       <span>{seen.length} practised · {unseen.length} not yet</span>
       {retireAfter>0&&<span>{retired.length} retired</span>}
       {retired.length>0&&<button type="button" className="font-semibold text-accent-deep underline" onClick={()=>unretire(retired.map(r=>r.item.text))}>Bring all back</button>}
-      <span className="ml-auto flex gap-1">{[['due','Review'],['weak','Needs work']].map(([id,label])=><button key={id} type="button" className="rounded-full border border-line px-2 py-0.5 font-semibold text-ink" onClick={()=>selectStatus(id)}>{label}</button>)}</span>
     </div>
-    <div role="group" aria-label="Sort characters" className="flex shrink-0 flex-wrap gap-1">
-      {SORTS.map(({key,label})=><button key={key} type="button" aria-pressed={sort===key} className={`shrink-0 rounded-full px-2.5 py-1 text-xs font-semibold ${sort===key?'bg-ink text-paper':'text-muted'}`} onClick={()=>setSort(key)}>{label}</button>)}
-    </div>
+    <div className="flex gap-2">{[['due','Review'],['weak','Needs work']].map(([id,label])=><button key={id} type="button" className="rounded-full border border-line px-3 py-1 text-xs font-semibold text-ink" onClick={()=>selectStatus(id)}>{label}</button>)}</div>
+    </div>:
     <ul aria-label="Characters" data-testid="character-stats" className="min-h-0 flex-1 overflow-y-auto overflow-x-hidden overscroll-contain rounded border border-line bg-panel">
       {sorted.map(r=><li key={r.item.id} data-testid={`stats-${r.item.text}`} className="flex items-center gap-2 border-b border-line pr-2 last:border-b-0">
         <button type="button" aria-label={`Practice ${r.item.text}`} className="flex min-w-0 flex-1 items-center gap-3 px-3 py-1.5 text-left hover:bg-paper-deep" onClick={()=>practice([r.item],lastMode.get(r.item.text)??'guided')}>
@@ -84,6 +87,6 @@ export function StudyProgress({progress,stats,practice,selectStatus}:{progress:P
         </button>
         {r.retired&&<button type="button" aria-label={`Bring back ${r.item.text}`} title="Retired: bring back into Practice" className="shrink-0 rounded-full border border-success px-2 py-0.5 text-[0.65rem] font-semibold text-success" onClick={()=>unretire([r.item.text])}>Retired ↺</button>}
       </li>)}
-    </ul>
+    </ul>}
   </div>
 }

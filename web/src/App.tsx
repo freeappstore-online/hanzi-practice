@@ -33,7 +33,7 @@ export default function App() {
     setPath(href);dispatchEvent(new PopStateEvent('popstate'))
   },[])
   useEffect(()=>{const sync=()=>setPath(location.pathname);addEventListener('popstate',sync);return()=>removeEventListener('popstate',sync)},[])
-  return <Shell app={fas} appName="Hanzi" nav={NAV} navPlacement="top" headerAppearance={false} statusBar={false} onNavigate={navigate} profileHref="/profile"><Screens path={path} navigate={navigate}/></Shell>
+  return <Shell app={fas} appName="Hanzi" nav={NAV} navPlacement="top" headerAppearance={false} onNavigate={navigate} profileHref="/profile"><Screens path={path} navigate={navigate}/></Shell>
 }
 function Screens({path,navigate}:{path:string;navigate:(href:string,replace?:boolean)=>void}) {
   const data=useStudyProgress()
@@ -102,7 +102,7 @@ function Screens({path,navigate}:{path:string;navigate:(href:string,replace?:boo
   const openSelection=(selection:Selection)=>{setStudy({...selection,saved:study.saved});navigate('/pack')}
   const due=filterCatalog({...EMPTY_FILTERS,status:['status:due']},'',stats,now).length
   const updateStudy=(value:StudyPreferences)=>setStudy(value)
-  return <div className="mx-auto flex w-full min-h-0 max-w-5xl flex-1 flex-col px-3 py-2 sm:px-6 sm:py-4">
+  return <div className="mx-auto flex w-full min-h-0 max-w-5xl flex-1 flex-col px-2 py-2 sm:px-6 sm:py-4">
     {(warning||data.warning)&&<p role="alert" className="mb-4 rounded border border-warning bg-warning-soft p-3 text-sm">{warning||data.warning}</p>}
     {path==='/session' ? (session&&item ? <>
       <div className="sr-only"><PageHeader title="Practice session"/></div>

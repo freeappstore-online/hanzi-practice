@@ -75,6 +75,26 @@ for(const size of [{width:390,height:844},{width:360,height:640},{width:1280,hei
     })
   }
 }
+// On a phone the card and its answers keep their padding small, so the meanings get the width.
+for(const width of [375,390,430]){
+  test(`meaning answers get nearly the whole screen width at ${width} wide`,async({page})=>{
+    await page.addInitScript(()=>{
+      localStorage.setItem('hanzi-practice:appearance',JSON.stringify({answerSize:'xl',answerCount:3}))
+      localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({outline:true,meaning:true,pinyin:false}))
+    })
+    await page.setViewportSize({width,height:844});await page.goto('/')
+    await drawOnCard(page,'一')
+    const group=page.getByRole('group',{name:'What does it mean?'})
+    await expect(group).toBeVisible()
+    const box=(await group.boundingBox())!
+    expect(box.width).toBeGreaterThanOrEqual(width-32)
+    for(const button of await group.getByRole('button').all()){
+      const inset=await button.evaluate(el=>{const s=getComputedStyle(el);return parseFloat(s.paddingLeft)+parseFloat(s.paddingRight)})
+      expect(inset).toBeLessThanOrEqual(8)
+    }
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+  })
+}
 test('answer size and count are set in Settings and the card options float without pushing the page',async({page})=>{
   await page.setViewportSize({width:360,height:640});await page.goto('/')
   await page.getByRole('link',{name:'Settings',exact:true}).click()
@@ -171,6 +191,9 @@ test('Progress shows per-character stats from past attempts and new cards',async
   await expect(page.getByTestId('stats-一')).toContainText('1/1')
   await expect(page.getByTestId('stats-二')).toContainText('100%')
   await expect(page.getByTestId('stats-三')).toContainText('0/1')
+  // The overall stats are their own tab; the list is shown first.
+  await expect(page.getByTestId('progress-stats')).toHaveCount(0)
+  await page.getByRole('button',{name:'Stats',exact:true}).click()
   await expect(page.getByText(/^Focus on:/)).toContainText('三')
   await page.getByRole('button',{name:'Strongest',exact:true}).click()
   await expect(page.getByRole('button',{name:'Strongest',exact:true})).toHaveAttribute('aria-pressed','true')
@@ -224,6 +247,7 @@ test('once a level is known, Practice moves on to the next HSK level by itself',
   const shown=await page.getByTestId('practice-screen').getAttribute('data-character')
   expect(tags[shown!]?.hsk).toBe(2)
   await page.goto('/progress')
+  await page.getByRole('button',{name:'Stats',exact:true}).click()
   await expect(page.getByTestId('current-level')).toContainText('Now learning: HSK 2 · 0 of')
 })
 
@@ -356,3 +380,40 @@ for(const size of [{width:375,height:667},{width:390,height:844},{width:430,heig
     })
   }
 }
+
+// The installed app reaches the bottom of the screen on every tab: the content area ends at the
+// small status bar (name and address), which sits at the very bottom, with no empty band and no page scroll.
+const STANDALONE=`(()=>{const orig=window.matchMedia.bind(window);window.matchMedia=q=>{const m=orig(q);if(!/display-mode:\\s*standalone/.test(q))return m;return new Proxy(m,{get(t,p){if(p==='matches')return true;const v=t[p];return typeof v==='function'?v.bind(t):v}})};Object.defineProperty(navigator,'standalone',{value:true,configurable:true})})()`
+for(const width of [375,390,430])for(const path of ['/','/lookup','/progress','/profile']){
+  test(`installed app fills the screen down to the status bar on ${path} at ${width} wide`,async({page})=>{
+    await page.addInitScript(STANDALONE)
+    await page.setViewportSize({width,height:844});await page.goto(path)
+    await expect(page.getByRole('navigation',{name:'Main'})).toBeVisible()
+    const bar=page.locator('[data-fas-status-bar]')
+    await expect(bar).toBeVisible()
+    const [barBox,mainBox]=[(await bar.boundingBox())!,(await page.locator('#main').boundingBox())!]
+    expect(Math.abs(barBox.y+barBox.height-844)).toBeLessThanOrEqual(1)
+    expect(Math.abs(mainBox.y+mainBox.height-barBox.y)).toBeLessThanOrEqual(1)
+    expect(await page.evaluate(()=>document.documentElement.scrollHeight<=innerHeight+1&&document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+    // Practice fits above the status bar without scrolling its content area.
+    if(path==='/')expect(await page.evaluate(()=>{const m=document.getElementById('main')!;return m.scrollHeight<=m.clientHeight+1})).toBe(true)
+  })
+}
+
+// The Progress list gets most of a phone screen: no visible heading, the summary sits behind its own Stats tab.
+for(const width of [375,390,430])test(`the Progress list takes most of the screen at ${width} wide`,async({page})=>{
+  await page.setViewportSize({width,height:844});await page.goto('/progress')
+  const list=page.getByTestId('character-stats')
+  await expect(list).toBeVisible()
+  expect((await list.boundingBox())!.height).toBeGreaterThanOrEqual(844*0.75)
+  expect((await page.getByRole('heading',{name:'Progress',exact:true}).boundingBox())!.height).toBeLessThanOrEqual(1)
+  await page.getByRole('button',{name:'Stats',exact:true}).click()
+  await expect(page.getByTestId('progress-stats')).toBeVisible()
+  await expect(list).toHaveCount(0)
+  expect(await page.evaluate(()=>document.documentElement.scrollHeight<=innerHeight+1&&document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+})
+test('Lookup has no visible heading on a phone, so the search sits right under the top bar',async({page})=>{
+  await page.setViewportSize({width:390,height:844});await page.goto('/lookup')
+  expect((await page.getByRole('heading',{name:'Lookup',exact:true}).boundingBox())!.height).toBeLessThanOrEqual(1)
+  expect((await page.getByRole('searchbox').or(page.getByRole('textbox')).first().boundingBox())!.y).toBeLessThan(120)
+})

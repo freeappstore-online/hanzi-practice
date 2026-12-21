@@ -236,7 +236,6 @@ body::after {
 #root {
   min-height: 100dvh;
   padding-top: env(safe-area-inset-top);
-  padding-bottom: env(safe-area-inset-bottom);
   isolation: isolate;
 }
 
@@ -302,13 +301,14 @@ a:focus-visible {
 /*
  * No page-level vertical scroll on any screen (#11, #15), in a browser tab or the installed full-screen app.
  * The page is exactly the visible height: the top bar stays put and the content area below it scrolls on its own.
- * Safe areas are padded once, on #root (the Shell frame's own bottom padding would count them twice).
+ * The top safe area is padded on #root. The bottom one is the Shell's: in the installed app its status bar
+ * (name and address) fills the home-indicator strip, so the content reaches the bottom with no empty band.
  * The content area is positioned so hidden controls (sr-only radios) stay inside it and cannot stretch the page.
  * Unlayered so it wins over the Shell's utility classes.
  */
 html, body { height: 100%; overflow: hidden; }
 #root { height: 100dvh; min-height: 0; box-sizing: border-box; display: flex; flex-direction: column; }
-#root > div { flex: 1 1 auto; min-height: 0; padding-bottom: 0; overflow: hidden; }
+#root > div { flex: 1 1 auto; min-height: 0; overflow: hidden; }
 #root > div { position: relative; }
 #root .fas-main { position: relative; min-height: 0; min-width: 0; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; }
 /* #21: nothing scrolls sideways; the one screen-level scroll area is the content area (or, on Progress, its character list). */
