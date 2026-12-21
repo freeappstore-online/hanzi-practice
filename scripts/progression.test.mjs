@@ -59,5 +59,8 @@ test('a character right on its last card waits for its review, a missed one come
 })
 test('with fewer characters than the window, a recent one is shown rather than nothing',()=>{
   const few=CHARS.slice(0,3)
-  assert.ok(few.some(c=>c.text===pickCard(few,{},{},{},few.map(c=>c.text),0).text))
+  for(const r of [0,0.5,0.999]){
+    const shown=pickCard(few,{},{},{},few.map(c=>c.text),0,Date.parse('2026-12-21T10:00:00Z'),()=>r).text
+    assert.ok(few.some(c=>c.text===shown),`${shown} is not one of ${few.map(c=>c.text)}`)
+  }
 })
