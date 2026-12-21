@@ -13,6 +13,7 @@ import type { ReviewEvent } from './review'
 import { isRetired, readCardStats, recordCardResult, unretire, useCardStats } from './card-stats'
 import { learningOrder, nextToLearn, pickFrom, readRecent, saveRecent } from './progression'
 import { setPracticeBusy } from './busy'
+import { useFitAnswers } from './fit-answers'
 
 /**
  * Card practice, as in the Language app: one card at a time, the character hidden, you draw it,
@@ -197,6 +198,8 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   const question=phase==='meaning'?'What does it mean?':phase==='pinyin'?(english?'Which tone?':'How is it pronounced?'):''
   // Everything fits one screen under the top bar: the board shrinks with the window height.
   const text=answerText[appearance.answerSize]
+  const answersRef=useRef<HTMLDivElement>(null)
+  useFitAnswers(answersRef,[choice.list,choice.picked,choice.wrong.length,phase,appearance.answerSize,appearance.answerCount])
   if(allRetired)return <div data-testid="practice-screen" className="mx-auto flex w-full min-w-0 max-w-md flex-col items-center gap-3 py-10 text-center">
     <h1 className="text-xl font-bold">Every character is retired</h1>
     <p className="text-sm text-muted">Each one has been right {options.retireAfter} time{options.retireAfter>1?'s':''}. Bring them back, or change this in Settings.</p>
@@ -207,18 +210,18 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
     <p className="sr-only" aria-live="polite">{score.cards} done, {score.clean} clean, streak {score.streak}</p>
     <div className={`flex w-full min-w-0 flex-col items-center gap-1.5 overflow-hidden rounded-[2rem] border p-3 text-center shadow-[var(--shadow-soft)] transition-colors duration-200 ${tone}`} style={{background:result?undefined:'var(--card-gradient)'}}>
       {english&&phase!=='done'&&!choice.picked?<span className="min-h-10" aria-hidden="true"/>:<button type="button" className="inline-flex min-h-10 min-w-10 max-w-full items-center justify-center gap-1.5 rounded-full px-2 text-ink hover:text-accent-deep" onClick={()=>play()} aria-label={hidePinyin?'Play sound':`Play ${item.pinyin}`} title="Play sound">{hidePinyin?null:<span className="display-font text-2xl leading-none">{item.pinyin}</span>}<span className="text-muted"><PracticeIcon name="speaker" size={18}/></span></button>}
-      <p className={`max-w-full [overflow-wrap:anywhere] ${english?'min-h-5 text-lg font-semibold text-ink':'min-h-5 text-sm text-muted'}`}>{hideMeaning?' ':item.meaning}</p>
+      <p className={`max-w-full break-words ${english?'min-h-5 text-lg font-semibold text-ink':'min-h-5 text-sm text-muted'}`}>{hideMeaning?' ':item.meaning}</p>
       <div ref={boardRef} style={{width:`min(${boardSize}px, 100%)`}} className="relative aspect-square max-w-full shrink-0 overflow-hidden rounded-2xl bg-paper">
         <svg aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full text-line-strong" viewBox="0 0 100 100"><path d="M50 0V100 M0 50H100 M0 0L100 100 M100 0L0 100" stroke="currentColor" strokeWidth=".4" strokeDasharray="2 2"/></svg>
         <div key={`${item.id}:${options.outline}:${options.direction}:${round}`} ref={node} role="img" aria-label={`Draw the character for ${english?item.meaning:hidePinyin?'this sound':item.pinyin}`} className={`relative aspect-square w-full touch-none select-none ${drawing?'':'pointer-events-none'}`}/>
       </div>
       {question?<div className="w-full" role="group" aria-label={question}>
         <p className="mb-2 text-sm font-bold">{question}</p>
-        <div className={`grid gap-2 ${appearance.answerCount===3?'grid-cols-3':'grid-cols-2'}`}>
+        <div ref={answersRef} data-testid="answer-choices" className={`grid gap-2 ${appearance.answerCount===3?'grid-cols-3':'grid-cols-2'}`}>
           {choice.list.map(value=>{
             const right=choice.picked===value,wrong=choice.wrong.includes(value)
             const look=right?'border-success bg-success-soft text-success':wrong?'border-danger bg-danger-soft text-danger':choice.picked?'border-line opacity-60':'border-line-strong bg-panel hover:bg-paper-deep'
-            return <button key={value} type="button" disabled={!!choice.picked||wrong} aria-label={right?`${value}, right`:wrong?`${value}, wrong`:undefined} onClick={()=>answer(value)} className={`relative min-h-12 min-w-0 [overflow-wrap:anywhere] rounded-2xl border px-2 py-2 font-semibold leading-tight ${phase==='pinyin'?`display-font ${text.pinyin}`:text.meaning} ${look}`}>{value}{right||wrong?<span aria-hidden="true" className="absolute right-2 top-1 text-sm">{right?'✓':'✗'}</span>:null}</button>
+            return <button key={value} type="button" disabled={!!choice.picked||wrong} aria-label={right?`${value}, right`:wrong?`${value}, wrong`:undefined} onClick={()=>answer(value)} className={`relative min-h-12 min-w-0 break-normal [hyphens:manual] rounded-2xl border px-2 py-2 font-semibold leading-tight ${phase==='pinyin'?`display-font ${text.pinyin}`:text.meaning} ${look}`}>{value}{right||wrong?<span aria-hidden="true" className="absolute right-2 top-1 text-sm">{right?'✓':'✗'}</span>:null}</button>
           })}
         </div>
       </div>
