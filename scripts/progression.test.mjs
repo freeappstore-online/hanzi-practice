@@ -17,3 +17,47 @@ test('learningOrder puts HSK 1 before higher levels and unlisted last',()=>{
 test('known means right as often as the retire setting, else twice',()=>{
   assert.equal(knownAt(0),2);assert.equal(knownAt(5),5)
 })
+
+import {pickCard, RECENT_LIMIT, waiting} from '../web/src/progression.ts'
+import {recordReview} from '../web/src/review.ts'
+import {CATALOG} from '../web/src/catalog.ts'
+
+const CHARS=learningOrder(CATALOG.filter(i=>i.kind==='character'))
+// Plays a learner for a set number of cards and returns the characters shown (#20 repeats).
+function practise(cardsN,skill,seed){
+  let x=seed;const rnd=()=>{x=(x*1103515245+12345)%2147483648;return x/2147483648}
+  let reviews={},cards={},counts={},recent=[],now=Date.parse('2026-12-21T10:00:00Z');const shown=[]
+  for(let n=0;n<cardsN;n++){
+    const it=pickCard(CHARS,reviews,cards,counts,recent,0,now,rnd);shown.push(it.text)
+    const c=cards[it.text]??{correct:0,wrong:0,lastSeen:0},ok=rnd()<Math.min(0.95,skill+0.15*c.correct)
+    reviews=recordReview(reviews,{id:String(n),character:it.text,mode:'recall',mistakes:ok?0:1,hints:0,at:new Date(now).toISOString(),completed:true})
+    cards[it.text]={correct:c.correct+Number(ok),wrong:c.wrong+Number(!ok),lastSeen:now}
+    counts[it.text]=(counts[it.text]??0)+1
+    recent=[it.text,...recent.filter(t=>t!==it.text)].slice(0,RECENT_LIMIT);now+=20_000
+  }
+  return shown
+}
+test('no character comes back within the recent window, and a session uses a wide pool',()=>{
+  for(const seed of [1,2,3]){
+    const shown=practise(90,0.7,seed),last={}
+    shown.forEach((t,i)=>{if(t in last)assert.ok(i-last[t]>RECENT_LIMIT,`${t} came back after ${i-last[t]} cards`);last[t]=i})
+    assert.ok(new Set(shown).size>=45,`only ${new Set(shown).size} different characters in 90 cards`)
+  }
+})
+test('a character right on its last card waits for its review, a missed one comes back the same session',()=>{
+  const now=Date.parse('2026-12-21T10:00:00Z'),at=new Date(now).toISOString()
+  let reviews=recordReview({},{id:'a',character:'一',mode:'recall',mistakes:0,hints:0,at,completed:true})
+  reviews=recordReview(reviews,{id:'b',character:'二',mode:'recall',mistakes:1,hints:0,at,completed:true})
+  assert.equal(waiting(reviews,'一',now+60_000),true)
+  assert.equal(waiting(reviews,'二',now+60_000),false)
+  const cards={'一':{correct:1,wrong:0,lastSeen:now},'二':{correct:0,wrong:1,lastSeen:now}}
+  const counts={'一':1,'二':1}
+  const later=now+11*60_000
+  // 二 is due again after its 10 minute relearn step; 一 is not shown until tomorrow.
+  assert.equal(pickCard(CHARS,reviews,cards,counts,[],0,later,()=>0).text,'二')
+  for(let i=0;i<50;i++)assert.notEqual(pickCard(CHARS,reviews,cards,counts,['二'],0,later).text,'一')
+})
+test('with fewer characters than the window, a recent one is shown rather than nothing',()=>{
+  const few=CHARS.slice(0,3)
+  assert.ok(few.some(c=>c.text===pickCard(few,{},{},{},few.map(c=>c.text),0).text))
+})

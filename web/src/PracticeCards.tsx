@@ -11,7 +11,7 @@ import { CATALOG, type StudyItem, type StudyStats } from './catalog'
 import type { Attempt } from './progress'
 import type { ReviewEvent } from './review'
 import { isRetired, readCardStats, recordCardResult, unretire, useCardStats } from './card-stats'
-import { learningOrder, nextToLearn, pickFrom, readRecent, saveRecent } from './progression'
+import { RECENT_LIMIT, learningOrder, pickCard, readRecent, saveRecent } from './progression'
 import { setPracticeBusy } from './busy'
 import { useFitAnswers } from './fit-answers'
 
@@ -25,21 +25,8 @@ const CHARS=learningOrder(CATALOG.filter(i=>i.kind==='character'))
 const plain=(s:string)=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
 const shuffle=<T,>(list:T[])=>{const a=[...list];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 
-// Reviews that are due first, then a new character in HSK order while the learning set has room,
-// then the weakest learning one, then the longest-waiting ones (#17).
-// Characters that have been right often enough are left out (Settings > Practice, #13).
-function pick(stats:StudyStats,recent:string[],retireAfter=0):StudyItem {
-  const cards=readCardStats()
-  const now=Date.now(),skip=(i:StudyItem)=>!recent.includes(i.text)&&!isRetired(cards,i.text,retireAfter)
-  // Due cards in random order, the most overdue more likely (#20).
-  const due=CHARS.filter(i=>skip(i)&&(stats.reviews[i.text]?.due??Infinity)<=now).sort((a,b)=>stats.reviews[a.text].due-stats.reviews[b.text].due)
-  if(due.length)return pickFrom(due,5)!
-  const next=nextToLearn(CHARS,cards,stats.counts,retireAfter,skip)
-  if(next)return next
-  const rest=CHARS.filter(skip).sort((a,b)=>(stats.reviews[a.text]?.due??0)-(stats.reviews[b.text]?.due??0))
-  // Few characters left: allow a recent one again rather than a retired one.
-  return rest[0]??(recent.length?pick(stats,[],retireAfter):CHARS[0])
-}
+// Due reviews, then new characters in HSK order, then the learning ones; see pickCard (#17, #20).
+const pick=(stats:StudyStats,recent:string[],retireAfter=0):StudyItem=>pickCard(CHARS,stats.reviews,readCardStats(),stats.counts,recent,retireAfter)
 
 // The right answer and count-1 others; for pinyin, same-sounding syllables with other tones first.
 function choices(item:StudyItem,field:'meaning'|'pinyin',count:number):string[] {
@@ -84,7 +71,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   const setOption=(key:'outline'|'meaning'|'pinyin')=>setOptions({[key]:!saved[key]})
   const goNext=(delay:number)=>{
     clearTimeout(advanceTimer.current)
-    advanceTimer.current=setTimeout(()=>{const cur=live.current.item;recent.current=[cur.text,...recent.current.filter(t=>t!==cur.text)].slice(0,8);saveRecent(recent.current);setItem(pick(live.current.stats,recent.current,live.current.options.retireAfter))},delay)
+    advanceTimer.current=setTimeout(()=>{const cur=live.current.item;recent.current=[cur.text,...recent.current.filter(t=>t!==cur.text)].slice(0,RECENT_LIMIT);saveRecent(recent.current);setItem(pick(live.current.stats,recent.current,live.current.options.retireAfter))},delay)
   }
   const finish=(delay:number)=>{
     const clean=!missed.current

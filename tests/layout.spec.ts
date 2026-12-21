@@ -235,7 +235,7 @@ test('a wrong pronunciation pick stays on screen until the right answer is tappe
 const seedCards=(page:import('@playwright/test').Page,cards:Record<string,{correct:number;wrong:number;lastSeen:number}>)=>page.addInitScript(c=>localStorage.setItem('hanzi-practice:card-stats:v1',JSON.stringify(c)),cards)
 test('a full learning set keeps Practice on those characters instead of a new one',async({page})=>{
   const old=Date.now()-86400000
-  await seedCards(page,Object.fromEntries(['一','二','三','四','五'].map((c,i)=>[c,{correct:1,wrong:i===2?2:0,lastSeen:old}])))
+  await seedCards(page,Object.fromEntries(['一','二','三','四','五','六','七','八'].map((c,i)=>[c,{correct:1,wrong:i===2?2:0,lastSeen:old}])))
   await page.setViewportSize({width:390,height:844});await page.goto('/')
   await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-character','三')
 })
@@ -418,4 +418,16 @@ test('Lookup has no visible heading on a phone, so the search sits right under t
   await page.setViewportSize({width:390,height:844});await page.goto('/lookup')
   expect(await page.getByRole('heading',{name:'Lookup',exact:true}).evaluate(onScreenHeight)).toBeLessThanOrEqual(1)
   expect((await page.getByRole('searchbox').or(page.getByRole('textbox')).first().boundingBox())!.y).toBeLessThan(120)
+})
+
+// Repeats felt too frequent: a character right on its last card waits for its review instead of coming straight back.
+test('a character right on its last card is not shown again in the same session',async({page})=>{
+  await page.setViewportSize({width:390,height:844});await page.goto('/')
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-character','一')
+  await drawOnCard(page,'一')
+  await expect(page.getByTestId('practice-screen')).not.toHaveAttribute('data-character','一',{timeout:10_000})
+  // Forget the recent list: only the review schedule keeps it away now.
+  await page.evaluate(()=>localStorage.removeItem('hanzi-practice:recent:v1'))
+  await page.reload()
+  await expect(page.getByTestId('practice-screen')).not.toHaveAttribute('data-character','一')
 })
