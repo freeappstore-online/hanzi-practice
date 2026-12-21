@@ -20,34 +20,37 @@ async function drawOnCard(page:Page) {
 
 const run=(page:Page,c:string)=>page.evaluate(ch=>JSON.parse(localStorage.getItem('hanzi-practice:card-stats:v1')??'{}')[ch]?.run??0,c)
 
-test('a character drawn right three times in a row has fainter hints, and one more right drawing fades them further',async({page})=>{
-  await page.addInitScript(()=>{if(!localStorage.getItem('hanzi-practice:card-stats:v1'))localStorage.setItem('hanzi-practice:card-stats:v1',JSON.stringify({'一':{correct:3,wrong:0,lastSeen:1,run:3}}))})
+/** Give the card on screen a right-in-a-row count of 3, then start it again so it reads the count. */
+async function seedRun(page:Page) {
   await page.goto('/')
   const screen=page.getByTestId('practice-screen')
-  await expect(screen).toHaveAttribute('data-character','一')
-  await expect(screen).toHaveAttribute('data-hint-fade','3')
-  await expect(page.getByText('hints ●○○○')).toBeVisible()
+  await expect(page.getByText(/^0\/\d+ strokes/)).toBeVisible()
+  const c=(await screen.getAttribute('data-character'))!
+  await page.evaluate(ch=>localStorage.setItem('hanzi-practice:card-stats:v1',JSON.stringify({[ch]:{correct:0,wrong:0,lastSeen:1,run:3}})),c)
+  await page.getByRole('button',{name:'Start this card again'}).click()
+  await expect(screen).toHaveAttribute('data-character',c)
+  return c
+}
+
+test('a character drawn right three times in a row has fainter hints, and one more right drawing fades them further',async({page})=>{
+  const c=await seedRun(page)
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-hint-fade','3')
+  await expect(page.getByText(/hints ●○○○/)).toBeVisible()
   await drawOnCard(page)
-  await expect.poll(()=>run(page,'一')).toBe(4)
+  await expect.poll(()=>run(page,c)).toBe(4)
 })
 
 test('turning off fading hints shows them at full strength',async({page})=>{
-  await page.addInitScript(()=>{
-    localStorage.setItem('hanzi-practice:card-stats:v1',JSON.stringify({'一':{correct:3,wrong:0,lastSeen:1,run:3}}))
-    localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({fadeHints:false}))
-  })
-  await page.goto('/')
-  const screen=page.getByTestId('practice-screen')
-  await expect(screen).toHaveAttribute('data-character','一')
-  await expect(screen).toHaveAttribute('data-hint-fade','0')
+  await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({fadeHints:false})))
+  await seedRun(page)
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-hint-fade','0')
   await expect(page.getByText(/hints [●○]/)).toHaveCount(0)
 })
 
-test('a hint or a wrong stroke sets the right-in-a-row count back to 0',async({page})=>{
-  await page.addInitScript(()=>{if(!localStorage.getItem('hanzi-practice:card-stats:v1'))localStorage.setItem('hanzi-practice:card-stats:v1',JSON.stringify({'一':{correct:3,wrong:0,lastSeen:1,run:3}}))})
-  await page.goto('/')
-  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-character','一')
+test('a hint sets the right-in-a-row count back to 0',async({page})=>{
+  const c=await seedRun(page)
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-hint-fade','3')
   await page.getByRole('button',{name:'Show next stroke'}).click()
   await drawOnCard(page)
-  await expect.poll(()=>run(page,'一')).toBe(0)
+  await expect.poll(()=>run(page,c)).toBe(0)
 })
