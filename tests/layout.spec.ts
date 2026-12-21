@@ -400,13 +400,15 @@ for(const width of [375,390,430])for(const path of ['/','/lookup','/progress','/
   })
 }
 
+// A heading kept for screen readers sits in a 1px clipped box, so its box on screen is that wrapper's.
+const onScreenHeight=(el:Element)=>(el.closest('.sr-only')??el).getBoundingClientRect().height
 // The Progress list gets most of a phone screen: no visible heading, the summary sits behind its own Stats tab.
 for(const width of [375,390,430])test(`the Progress list takes most of the screen at ${width} wide`,async({page})=>{
   await page.setViewportSize({width,height:844});await page.goto('/progress')
   const list=page.getByTestId('character-stats')
   await expect(list).toBeVisible()
   expect((await list.boundingBox())!.height).toBeGreaterThanOrEqual(844*0.75)
-  expect((await page.getByRole('heading',{name:'Progress',exact:true}).boundingBox())!.height).toBeLessThanOrEqual(1)
+  expect(await page.getByRole('heading',{name:'Progress',exact:true}).evaluate(onScreenHeight)).toBeLessThanOrEqual(1)
   await page.getByRole('button',{name:'Stats',exact:true}).click()
   await expect(page.getByTestId('progress-stats')).toBeVisible()
   await expect(list).toHaveCount(0)
@@ -414,6 +416,6 @@ for(const width of [375,390,430])test(`the Progress list takes most of the scree
 })
 test('Lookup has no visible heading on a phone, so the search sits right under the top bar',async({page})=>{
   await page.setViewportSize({width:390,height:844});await page.goto('/lookup')
-  expect((await page.getByRole('heading',{name:'Lookup',exact:true}).boundingBox())!.height).toBeLessThanOrEqual(1)
+  expect(await page.getByRole('heading',{name:'Lookup',exact:true}).evaluate(onScreenHeight)).toBeLessThanOrEqual(1)
   expect((await page.getByRole('searchbox').or(page.getByRole('textbox')).first().boundingBox())!.y).toBeLessThan(120)
 })
