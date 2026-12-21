@@ -304,14 +304,15 @@ a:focus-visible {
  * The top safe area is padded on #root. The bottom one is the Shell's: in the installed app its status bar
  * (name and address) fills the home-indicator strip, so the content reaches the bottom with no empty band.
  * The content area is positioned so hidden controls (sr-only radios) stay inside it and cannot stretch the page.
- * Unlayered so it wins over the Shell's utility classes.
+ * Unlayered so it wins over the Shell's utility classes. Only the Shell frame (the first child) is sized here:
+ * the toast region beside it must stay position: fixed, or it becomes a flex item and leaves a gap at the bottom.
  */
 html, body { height: 100%; overflow: hidden; }
 #root { height: 100dvh; min-height: 0; box-sizing: border-box; display: flex; flex-direction: column; }
-#root > div { flex: 1 1 auto; min-height: 0; overflow: hidden; }
-#root > div { position: relative; }
+#root > div:first-child { flex: 1 1 auto; min-height: 0; overflow: hidden; }
+#root > div:first-child { position: relative; }
 #root .fas-main { position: relative; min-height: 0; min-width: 0; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; }
 /* #21: nothing scrolls sideways; the one screen-level scroll area is the content area (or, on Progress, its character list). */
 #root .fas-main > * { min-width: 0; }
 /* #23: the app is never wider than the screen. */
-#root, #root > div { width: 100%; max-width: 100vw; min-width: 0; }
+#root, #root > div:first-child { width: 100%; max-width: 100vw; min-width: 0; }
