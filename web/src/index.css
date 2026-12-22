@@ -309,9 +309,17 @@ a:focus-visible {
  */
 html, body { height: 100%; overflow: hidden; }
 /* Pinned to the window's edges rather than sized with 100dvh, which can stop short in an installed iPhone app.
- * Not the screen's height: an installed app's window can be shorter than the screen, and sizing to the screen
- * pushed the Shell's status bar off the bottom edge. */
+ * Not the screen's height either: sizing to the screen pushed the Shell's status bar off the bottom edge. */
 #root { position: fixed; inset: 0; height: auto; min-height: 0; box-sizing: border-box; display: flex; flex-direction: column; }
+/* Installed app on iPhone, opened upright: with a black-translucent status bar the app window starts one
+ * status bar short (innerHeight and 100dvh), and iOS leaves a black band under the page. A page as tall as
+ * 100vh (the full screen in an installed app) makes iOS grow the window to the screen, and the fixed #root
+ * and its status bar follow it to the bottom edge. Any band left takes the status bar's colour. Not in a
+ * browser tab, where 100vh can be taller than what shows. */
+@media (display-mode: standalone), (display-mode: fullscreen) {
+  html, body { height: 100vh; }
+  html { background-color: var(--panel); }
+}
 #root > div:first-child { flex: 1 1 auto; min-height: 0; overflow: hidden; }
 #root > div:first-child { position: relative; }
 #root .fas-main { position: relative; min-height: 0; min-width: 0; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; }

@@ -159,7 +159,7 @@ test('the meaning above the board stays hidden during the pronunciation question
 test('Practice settings are saved from Settings',async({page})=>{
   await page.setViewportSize({width:390,height:844});await page.goto('/profile')
   const section=page.getByRole('region',{name:'Practice'})
-  await section.getByRole('checkbox',{name:'Meaning'}).check()
+  await section.getByRole('checkbox',{name:'Meaning',exact:true}).check()
   await section.getByRole('group',{name:'Ask first'}).getByText('Pronunciation',{exact:true}).click()
   await section.getByRole('group',{name:'Say the word'}).getByText('Once the meaning is shown').click()
   expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:cards-options')!))).toMatchObject({meaning:true,first:'pinyin',sound:'meaning'})
