@@ -16,16 +16,34 @@ export const RECENT_LIMIT=20
 export const knownAt=(retireAfter:number)=>retireAfter>0?retireAfter:2
 
 const meta=characterMetadata as Record<string,{hsk:number|null}>
-export const hskOf=(text:string)=>meta[text]?.hsk??99
+/** A word's level is its hardest character's. */
+export const hskOf=(text:string)=>Math.max(...[...text].map(c=>meta[c]?.hsk??99))
 
 /** HSK level first (unlisted last), course order inside a level. Stable. */
 export function learningOrder<T extends {text:string}>(items:T[]):T[] {
   return items.map((item,index)=>({item,index})).sort((a,b)=>hskOf(a.item.text)-hskOf(b.item.text)||a.index-b.index).map(x=>x.item)
 }
 
+/**
+ * Characters in learning order, each two-character word right after the later of its characters:
+ * a word comes in once both of its characters have been learned (see `unlocked`).
+ */
+export function practiceOrder<T extends {text:string;kind:'character'|'word'}>(items:T[]):T[] {
+  const chars=learningOrder(items.filter(i=>i.kind==='character')),at=new Map(chars.map((c,i)=>[c.text,i]))
+  const after=new Map<number,T[]>()
+  for(const w of items.filter(i=>i.kind==='word')){
+    const pos=[...w.text].map(c=>at.get(c))
+    if(pos.some(p=>p===undefined))continue
+    const last=Math.max(...(pos as number[]));after.set(last,[...(after.get(last)??[]),w])
+  }
+  return chars.flatMap((c,i)=>[c,...(after.get(i)??[])])
+}
+
 export const rightCount=(cards:CardStats,text:string)=>{const s=cards[text];return s?s.correct-(s.back??0):0}
 export const isSeen=(cards:CardStats,counts:Record<string,number>,text:string)=>!!(counts[text]||(cards[text]&&cards[text].correct+cards[text].wrong>0))
 export const isKnown=(cards:CardStats,text:string,retireAfter:number)=>rightCount(cards,text)>=knownAt(retireAfter)
+/** A new word waits until each of its characters is known on its own. */
+export const unlocked=(cards:CardStats,item:{text:string;kind?:string},retireAfter:number)=>item.kind!=='word'||[...item.text].every(c=>isKnown(cards,c,retireAfter))
 
 /** Right on its last card and not due yet. */
 export const waiting=(reviews:ReviewState,text:string,now:number)=>{const r=reviews[text];return !!r&&r.completed&&!r.mistakes&&!r.hints&&r.due>now}
@@ -52,7 +70,7 @@ export function nextToLearn(ordered:StudyItem[],cards:CardStats,counts:Record<st
   const learning=ordered.filter(i=>isSeen(cards,counts,i.text)&&!isKnown(cards,i.text,retireAfter)&&!waiting(reviews,i.text,now))
   if(learning.length<LEARNING_LIMIT){
     // Next few unseen characters of the current HSK level, picked at random (#20).
-    const fresh=ordered.filter(i=>skip(i)&&!isSeen(cards,counts,i.text))
+    const fresh=ordered.filter(i=>skip(i)&&!isSeen(cards,counts,i.text)&&unlocked(cards,i,retireAfter))
     if(fresh.length){const level=hskOf(fresh[0].text);return pickFrom(fresh.filter(i=>hskOf(i.text)===level),3,random)}
   }
   const weakness=(i:StudyItem)=>{const s=cards[i.text];return s?s.correct-s.wrong:0}

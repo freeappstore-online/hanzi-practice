@@ -77,3 +77,27 @@ test('characters added from the dictionary come first, in the order added, until
   // A character Practice can't teach is ignored.
   assert.equal(pickCard(CHARS,{},{},{},[],0,now,()=>0,['龘',last]).text,last)
 })
+
+import {practiceOrder, unlocked} from '../web/src/progression.ts'
+test('each word comes right after the later of its two characters, and only once both are known', () => {
+  const order=practiceOrder(CATALOG)
+  const pos=new Map(order.map((i,n)=>[i.text,n]))
+  const words=order.filter(i=>i.kind==='word')
+  assert.ok(words.length>100)
+  for(const w of words){
+    const [a,b]=[...w.text].map(c=>pos.get(c))
+    assert.ok(pos.get(w.text)>Math.max(a,b),w.text)
+    assert.equal(order[pos.get(w.text)-1].kind==='word'||Math.max(a,b)===pos.get(w.text)-1,true,w.text)
+  }
+  const word=words[0],[a,b]=[...word.text],now=Date.now()
+  const seenCharsOnly=Object.fromEntries(order.filter(i=>i.kind==='character'&&pos.get(i.text)<pos.get(word.text)).map(i=>[i.text,{correct:1,wrong:0,lastSeen:1}]))
+  assert.equal(unlocked(seenCharsOnly,word,0),false)
+  const known={...seenCharsOnly,[a]:{correct:2,wrong:0,lastSeen:1},[b]:{correct:2,wrong:0,lastSeen:1}}
+  assert.equal(unlocked(known,word,0),true)
+  // Nothing locked comes up as a new card: with every earlier character known except one of the word's, the word is skipped.
+  const cards=Object.fromEntries(order.filter(i=>i.kind==='character'&&pos.get(i.text)<=pos.get(word.text)).map(i=>[i.text,{correct:2,wrong:0,lastSeen:1}]))
+  delete cards[a]
+  for(let i=0;i<50;i++)assert.notEqual(pickCard(order,{},cards,{},[],0,now).text,word.text)
+  const all={...cards,[a]:{correct:2,wrong:0,lastSeen:1}}
+  assert.equal(pickCard(order,{},all,{},[],0,now,()=>0).text,word.text)
+})

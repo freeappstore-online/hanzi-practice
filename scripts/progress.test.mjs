@@ -20,7 +20,7 @@ test('bounded history retains newest result', () => {
   assert.equal(next.at(-1).character,'二')
 })
 test('every curated character has complete local stroke and median data', () => {
-  assert.equal(new Set(CHARACTERS.map(c => c.hanzi)).size,480)
+  assert.equal(new Set(CHARACTERS.map(c => c.hanzi)).size,CHARACTERS.length)
   for (const c of CHARACTERS) {
     const data = JSON.parse(readFileSync(`web/public/characters/${c.hanzi}.json`,'utf8'))
     assert.ok(data.strokes.length > 0)

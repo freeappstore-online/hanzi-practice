@@ -24,7 +24,7 @@ function intact(clip) {
 test('all character audio has source provenance and matches displayed reading metadata', () => {
   assert.equal(manifest.clips.length,CHARACTERS.length)
   assert.equal(new Set(manifest.clips.map(c=>c.hanzi)).size,CHARACTERS.length)
-  assert.equal(manifest.clips.filter(c=>c.provider==='human').length,480)
+  assert.equal(manifest.clips.filter(c=>c.provider==='human').length,CHARACTERS.length)
   for(const character of CHARACTERS) {
     const clip=manifest.clips.find(c=>c.hanzi===character.hanzi)
     assert.equal(clip.pinyin,character.pinyin)

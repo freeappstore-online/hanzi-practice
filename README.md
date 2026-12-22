@@ -47,7 +47,7 @@ Tests use Playwright Chromium (`pnpm exec playwright install chromium` if needed
 
 The [architecture and review notes](docs/architecture.md) describe shared state and migration boundaries.
 
-Character metadata is in `web/src/characters.ts`. Run `pnpm prepare:data` after changing the collection to copy the selected files from the pinned `hanzi-writer-data` dependency. Commit these assets so deployment does not need a third-party data server.
+The character list is `web/src/data/characters.json`; see [adding characters](docs/adding-characters.md). Run `pnpm prepare:data` after changing it to copy the selected files from the pinned `hanzi-writer-data` dependency. Commit these assets so deployment does not need a third-party data server.
 
 ## Deployment
 

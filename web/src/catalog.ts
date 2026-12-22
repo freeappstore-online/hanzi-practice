@@ -14,7 +14,9 @@ export type Grouping = 'none'|Dimension
 export type Sort = 'catalog'|'hsk'|'strokes'|'due'
 export const DIMENSIONS:Record<Dimension,string>={kind:'Content',hsk:'HSK 3.0 (2026)',topic:'Topic',type:'Word type',tone:'Tone pattern',audio:'Audio',strokes:'Stroke count',set:'Study set',status:'Progress'}
 export const EMPTY_FILTERS:Filters={kind:[],hsk:[],topic:[],type:[],tone:[],audio:[],strokes:[],set:[],status:[]}
-const meta:Record<string,{hsk:number|null;types:string[];topic:string;strokes:number}>=characterMetadata
+const tagsOf:Record<string,{hsk:number|null;types:string[];topic:string;strokes:number}>=characterMetadata
+// A character added before its tags were built still shows up, as unlisted with no topic (scripts/data-integrity.test.mjs catches it).
+const meta=new Proxy(tagsOf,{get:(t,c:string)=>t[c]??{hsk:null,types:[],topic:'Other',strokes:0}})
 const tag=(dimension:Dimension,value:string,label:string):Tag=>({id:`${dimension}:${value}`,dimension,label})
 const hskTag=(hsk:number|null)=>tag('hsk',String(hsk??'unlisted'),hsk ? `HSK ${hsk===7?'7–9':hsk}`:'Unlisted')
 const strokeTag=(count:number)=>tag('strokes',count<=5?'1-5':count<=10?'6-10':count<=20?'11-20':'21+',count<=5?'1–5 strokes':count<=10?'6–10 strokes':count<=20?'11–20 strokes':'21+ strokes')

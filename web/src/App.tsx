@@ -123,7 +123,7 @@ function Screens({path,navigate}:{path:string;navigate:(href:string,replace?:boo
         {due>0&&<button className="mb-4 flex min-h-11 w-full items-center justify-between rounded border border-accent bg-accent-soft px-3 text-sm font-bold" onClick={()=>selectStatus('due')}><span>Ready to review</span><span>{due} →</span></button>}
         <PracticeDashboard preferences={study} stats={stats} now={now} open={openSelection} start={start}/>
       </>
-      : <PracticeCards stats={stats} onCharacterComplete={data.complete} onReviewEvent={data.reviewEvent}/>
+      : <PracticeCards stats={stats} onCharacterComplete={data.complete} onWordComplete={data.completeWord} onReviewEvent={data.reviewEvent}/>
     }
   </div>
 }

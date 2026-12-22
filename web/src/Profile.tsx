@@ -67,6 +67,8 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
       </fieldset>
       <Choice legend="Ask first" value={practice.first} options={[{value:'meaning',label:'Meaning'},{value:'pinyin',label:'Pronunciation'}]} onChange={first=>setPractice({first})}/>
       <Toggle label="Show the meaning during the pronunciation question" checked={practice.meaningOnPinyin} onChange={()=>setPractice({meaningOnPinyin:!practice.meaningOnPinyin})}/>
+      <Toggle label="Two-character words" checked={practice.words} onChange={()=>setPractice({words:!practice.words})}/>
+      <p className="text-xs text-muted">A word comes up once you know both of its characters. You draw it one character at a time, on two boards one above the other.</p>
       <Choice legend="Say the word" value={practice.sound} options={[{value:'start',label:'When the card appears'},{value:'meaning',label:'Once the meaning is shown'}]} onChange={sound=>setPractice({sound})}/>
     </Section>
     <Section id="drawing" title="Drawing" note="The board and what shows under it while you draw.">

@@ -14,7 +14,7 @@ export type Direction='sound'|'english'
 export type Precision='strict'|'normal'|'relaxed'
 export const PRECISION:Record<Precision,{leniency:number;hintAfter:number}>={strict:{leniency:1,hintAfter:3},normal:{leniency:1.5,hintAfter:3},relaxed:{leniency:2.2,hintAfter:2}}
 export const PRECISIONS:{value:Precision;label:string}[]=[{value:'strict',label:'Strict'},{value:'normal',label:'Normal'},{value:'relaxed',label:'Relaxed'}]
-export type PracticeOptions={direction:Direction;outline:boolean;meaning:boolean;pinyin:boolean;first:Guess;sound:SoundTiming;retireAfter:RetireAfter;precision:Precision;fadeOver:FadeOver;parts:PartsShown;partsSize:PartsSize;partsMeaning:boolean;meaningOnPinyin:boolean}
+export type PracticeOptions={direction:Direction;outline:boolean;meaning:boolean;pinyin:boolean;first:Guess;sound:SoundTiming;retireAfter:RetireAfter;precision:Precision;fadeOver:FadeOver;parts:PartsShown;partsSize:PartsSize;partsMeaning:boolean;meaningOnPinyin:boolean;words:boolean}
 /** A character is mastered, and stops coming up, after this many right cards at its hardest level (#13). 0 means never. */
 export type RetireAfter=0|1|2|3|5|10
 export const RETIRE_CHOICES:RetireAfter[]=[0,1,2,3,5,10]
@@ -25,7 +25,7 @@ export const PARTS_CHOICES:PartsShown[]=[0,1,2,3,4,5]
 export type PartsSize='s'|'m'|'l'|'xl'
 export const PARTS_SIZES:{value:PartsSize;label:string}[]=[{value:'s',label:'Small'},{value:'m',label:'Medium'},{value:'l',label:'Large'},{value:'xl',label:'Extra large'}]
 const KEY='hanzi-practice:cards-options',EVENT='hanzi-practice:cards-options'
-export const PRACTICE_DEFAULTS:PracticeOptions={direction:'sound',outline:false,meaning:false,pinyin:false,first:'meaning',sound:'start',retireAfter:0,precision:'normal',fadeOver:5,parts:3,partsSize:'m',partsMeaning:true,meaningOnPinyin:false}
+export const PRACTICE_DEFAULTS:PracticeOptions={direction:'sound',outline:false,meaning:false,pinyin:false,first:'meaning',sound:'start',retireAfter:0,precision:'normal',fadeOver:5,parts:3,partsSize:'m',partsMeaning:true,meaningOnPinyin:false,words:true}
 
 export function readPracticeOptions():PracticeOptions {
   try{
@@ -42,6 +42,7 @@ export function readPracticeOptions():PracticeOptions {
       partsSize:PARTS_SIZES.some(z=>z.value===s.partsSize)?s.partsSize:'m',
       partsMeaning:s.partsMeaning!==false,
       meaningOnPinyin:s.meaningOnPinyin===true,
+      words:s.words!==false,
       fadeOver:FADE_CHOICES.includes(s.fadeOver)?s.fadeOver:s.fadeHints===false?0:5,
     }
   }catch{return PRACTICE_DEFAULTS}
