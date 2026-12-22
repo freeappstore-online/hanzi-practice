@@ -1,20 +1,22 @@
 /**
- * Hints fade as a character is learned: each time it is drawn right in a row, the outline and the
- * stroke hints get fainter and foggier, like a cloud breaking up: blurred (`blur`) and warped out of
- * shape (`warp`), so the stroke has to be guessed. They flash more briefly, and the automatic hint
- * waits for more wrong tries. A miss brings them back to full strength. Level 0 is the usual sharp look.
- * `blur` and `warp` are in character units (the character is 1024 units across).
+ * Each character gets harder as it is learned. Every fully right card in a row is one step; `over` steps
+ * (Settings > Practice: 3, 5 or 8, or 0 for off) take it to the hardest level, where:
+ * - the outline and stroke hints have faded out completely, like a cloud breaking up: fainter (`outline`,
+ *   `hint`), blurred (`blur`) and warped out of shape (`warp`), so each stroke has to be guessed, and the
+ *   automatic hint after wrong strokes is off;
+ * - the wrong answers for meaning and pronunciation are the closest ones (`closeness`), see choices.ts.
+ * A miss brings it back to the start. `blur` and `warp` are in character units (1024 across).
  */
-export type HintFade={level:number;outline:number;hint:number;extraMisses:number;speed:number;blur:number;warp:number}
-export const FADE_STEPS:HintFade[]=[
-  {level:0,outline:1,hint:1,extraMisses:0,speed:2,blur:0,warp:0},
-  {level:1,outline:.7,hint:.8,extraMisses:1,speed:3,blur:10,warp:60},
-  {level:2,outline:.5,hint:.6,extraMisses:2,speed:4,blur:24,warp:140},
-  {level:3,outline:.35,hint:.45,extraMisses:3,speed:5,blur:40,warp:240},
-  {level:4,outline:.25,hint:.35,extraMisses:4,speed:6,blur:60,warp:340},
-]
-export const MAX_FADE=FADE_STEPS.length-1
-export const hintFade=(run:number|undefined,on=true):HintFade=>FADE_STEPS[on?Math.min(MAX_FADE,Math.max(0,Math.floor(run??0))):0]
+export type HintFade={level:number;steps:number;fraction:number;outline:number;hint:number;extraMisses:number;autoHint:boolean;speed:number;blur:number;warp:number}
+export const FADE_CHOICES=[0,3,5,8] as const
+export type FadeOver=typeof FADE_CHOICES[number]
+const round2=(n:number)=>Math.round(n*100)/100
+export function hintFade(run:number|undefined,over:number):HintFade {
+  const steps=over>0?over:0,level=steps?Math.min(steps,Math.max(0,Math.floor(run??0))):0,f=steps?level/steps:0
+  return {level,steps,fraction:f,outline:round2(1-f),hint:round2(1-.7*f),extraMisses:Math.round(4*f),autoHint:f<1,speed:round2(2+4*f),blur:Math.round(60*f),warp:Math.round(340*f)}
+}
+/** Whether a card at this level counts toward mastery: the hardest level, or any card when it never gets harder. */
+export const atHardest=(fade:HintFade)=>!fade.steps||fade.fraction>=1
 
 /** A #rgb or #rrggbb colour at the given opacity, as Hanzi Writer reads it. Other colours are left as they are. */
 export function faded(color:string,alpha:number):string {

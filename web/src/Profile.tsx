@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Choice } from './Choice'
-import { MODES, PRECISIONS, RETIRE_CHOICES, usePracticeOptions, type RetireAfter } from './practice-options'
+import { FADE_OPTIONS, MASTERY_OPTIONS, MODES, PRECISIONS, usePracticeOptions, type RetireAfter } from './practice-options'
+import type { FadeOver } from './hint-fade'
 import { ANSWER_COUNTS, ANSWER_SIZES, useAppearance, type AnswerCount } from './appearance'
 import { Avatar, PageHeader, ProfilePage, ThemeToggle, TextSizeToggle, useDocumentTitle } from '@freeappstore/sdk/ui'
 import { useAuth } from '@freeappstore/sdk/hooks'
@@ -104,11 +105,12 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
       <Choice legend="Ask first" value={practice.first} options={[{value:'meaning',label:'Meaning'},{value:'pinyin',label:'Pronunciation'}]} onChange={first=>setPractice({first})}/>
       <Choice legend="Say the word" value={practice.sound} options={[{value:'start',label:'When the card appears'},{value:'meaning',label:'Once the meaning is shown'}]} onChange={sound=>setPractice({sound})}/>
       <label className="flex min-h-9 items-center justify-between gap-3 text-sm"><span>Show outline while drawing</span><input type="checkbox" checked={practice.outline} onChange={()=>setPractice({outline:!practice.outline})}/></label>
-      <label className="flex min-h-9 items-center justify-between gap-3 text-sm"><span>Fade hints as I get a character right</span><input type="checkbox" checked={practice.fadeHints} onChange={()=>setPractice({fadeHints:!practice.fadeHints})}/></label>
-      {practice.fadeHints&&<p className="text-xs text-muted">Each time you draw a character right in a row, its outline and stroke hints get fainter and foggier, losing their shape, and the automatic hint waits for more wrong tries. A miss brings them back to full strength.</p>}
       <Choice legend="Stroke checking" value={practice.precision} options={PRECISIONS} onChange={precision=>setPractice({precision})}/>
-      <Choice legend="Stop showing a character once it has been right" value={String(practice.retireAfter)} options={RETIRE_CHOICES.map(n=>({value:String(n),label:n?`${n} time${n>1?'s':''}`:'Never'}))} onChange={n=>setPractice({retireAfter:Number(n) as RetireAfter})}/>
-      {practice.retireAfter>0&&<p className="text-xs text-muted">Right means drawn with no wrong strokes or hints, and every question right first time. Progress shows retired characters and can bring them back.</p>}
+      <h3 className="mt-1 border-t border-line pt-3 text-sm font-bold">Getting harder and mastering</h3>
+      <Choice legend="Each character gets harder after" value={String(practice.fadeOver)} options={FADE_OPTIONS} onChange={n=>setPractice({fadeOver:Number(n) as FadeOver})}/>
+      <p className="text-xs text-muted">{practice.fadeOver?`Each fully right card makes the next one harder. The outline and stroke hints fade into a blurry fog and lose their shape, and the wrong answers for meaning and pronunciation get closer to the right one, like other tones or similar sounds. After ${practice.fadeOver} right in a row the hints are gone and every wrong answer is a near miss. A miss starts the character over.`:'Hints stay clear and wrong answers stay random.'}</p>
+      <Choice legend="Mastered after this many right at the hardest level" value={String(practice.retireAfter)} options={MASTERY_OPTIONS} onChange={n=>setPractice({retireAfter:Number(n) as RetireAfter})}/>
+      <p className="text-xs text-muted">{practice.retireAfter?`Right means no wrong strokes, no hints and every question right first time. ${practice.fadeOver?'Only cards with the hints fully gone count. ':''}Mastered characters stop coming up in Practice. Progress lists them and can bring them back.`:'Characters keep coming up however well you know them.'}</p>
     </section>
     <section aria-labelledby="appearance-heading" className="mt-4 grid gap-3 rounded border border-line-strong bg-panel p-3 sm:p-4">
       <div className="flex items-center gap-3"><h2 id="appearance-heading" className="flex-1 font-bold">Appearance</h2><TextSizeToggle /><ThemeToggle /></div>

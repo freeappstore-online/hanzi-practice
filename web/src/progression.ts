@@ -73,7 +73,7 @@ const RECENT_KEY='hanzi-practice:recent:v1'
 export const readRecent=():string[]=>{try{const v=JSON.parse(localStorage.getItem(RECENT_KEY)??'[]');return Array.isArray(v)?v.filter(x=>typeof x==='string').slice(0,RECENT_LIMIT):[]}catch{return []}}
 export const saveRecent=(recent:string[])=>{try{localStorage.setItem(RECENT_KEY,JSON.stringify(recent.slice(0,RECENT_LIMIT)))}catch{/* Optional. */}}
 
-const retiredIn=(cards:CardStats,text:string,after:number)=>{const s=cards[text];return after>0&&!!s&&s.correct-(s.back??0)>=after}
+const retiredIn=(cards:CardStats,text:string,after:number)=>{const s=cards[text];return after>0&&!!s&&(s.clean??0)-(s.back??0)>=after}
 
 /**
  * The next practice card (#17, #20): a due review first, the most overdue more likely,

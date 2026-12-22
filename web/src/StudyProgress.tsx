@@ -59,7 +59,7 @@ export function StudyProgress({progress,stats,practice,selectStatus}:{progress:P
     {view==='stats'?<div data-testid="progress-stats" className="flex min-h-0 flex-1 flex-col gap-2 overflow-y-auto">
     <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
       <MiniStat label="Overall" value={`${overall}%`} color={tone(overall)} detail={`${right}/${answers} right · ${todayCount} today`}/>
-      <MiniStat label="Mastered" value={String(mastered.length)} color="var(--success)" detail="90%+ and 3+ tries"/>
+      <MiniStat label="Strong" value={String(mastered.length)} color="var(--success)" detail="90%+ and 3+ tries"/>
       <MiniStat label="Learning" value={String(learning.length)} color="var(--warning)" detail="50–89%"/>
       <MiniStat label="Struggling" value={String(struggling.length)} color="var(--danger)" detail="Under 50%"/>
     </div>
@@ -69,7 +69,7 @@ export function StudyProgress({progress,stats,practice,selectStatus}:{progress:P
     <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted">
       <span data-testid="current-level">{level?`Now learning: ${level.label} · ${level.known} of ${level.total} known`:'Every level known'}</span>
       <span>{seen.length} practised · {unseen.length} not yet</span>
-      {retireAfter>0&&<span>{retired.length} retired</span>}
+      {retireAfter>0&&<span>{retired.length} mastered</span>}
       {retired.length>0&&<button type="button" className="font-semibold text-accent-deep underline" onClick={()=>unretire(retired.map(r=>r.item.text))}>Bring all back</button>}
     </div>
     <div className="flex gap-2">{[['due','Review'],['weak','Needs work']].map(([id,label])=><button key={id} type="button" className="rounded-full border border-line px-3 py-1 text-xs font-semibold text-ink" onClick={()=>selectStatus(id)}>{label}</button>)}</div>
@@ -85,7 +85,7 @@ export function StudyProgress({progress,stats,practice,selectStatus}:{progress:P
             <span className="w-10 text-right text-[0.65rem] text-muted">{r.correct}/{r.total}</span>
           </span>}
         </button>
-        {r.retired&&<button type="button" aria-label={`Bring back ${r.item.text}`} title="Retired: bring back into Practice" className="shrink-0 rounded-full border border-success px-2 py-0.5 text-[0.65rem] font-semibold text-success" onClick={()=>unretire([r.item.text])}>Retired ↺</button>}
+        {r.retired&&<button type="button" aria-label={`Bring back ${r.item.text}`} title="Mastered: bring back into Practice" className="shrink-0 rounded-full border border-success px-2 py-0.5 text-[0.65rem] font-semibold text-success" onClick={()=>unretire([r.item.text])}>Mastered ↺</button>}
       </li>)}
     </ul>}
   </div>

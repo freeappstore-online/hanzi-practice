@@ -5,7 +5,7 @@ import { PracticeIcon } from './PracticeIcon'
 import { loadCharacterData } from './characterData'
 import { audioPath } from './audio'
 import { answerText, useAppearance } from './appearance'
-import { MODES, PRECISION, cardOptions, roundOrder, toneChoices, usePracticeOptions, type PracticeOptions } from './practice-options'
+import { FADE_OPTIONS, MODES, PRECISION, cardOptions, roundOrder, toneChoices, usePracticeOptions, type PracticeOptions } from './practice-options'
 import { Choice } from './Choice'
 import { CATALOG, type StudyItem, type StudyStats } from './catalog'
 import type { Attempt } from './progress'
@@ -13,7 +13,8 @@ import type { ReviewEvent } from './review'
 import { isRetired, readCardStats, recordCardResult, unretire, useCardStats } from './card-stats'
 import { RECENT_LIMIT, learningOrder, pickCard, readRecent, saveRecent } from './progression'
 import { setPracticeBusy } from './busy'
-import { MAX_FADE, applyFog, clearHintFog, faded, hintFade } from './hint-fade'
+import { applyFog, atHardest, clearHintFog, faded, hintFade, type FadeOver, type HintFade } from './hint-fade'
+import { makeChoices, type ChoiceItem } from './choices'
 import { useFitAnswers } from './fit-answers'
 
 /**
@@ -23,20 +24,13 @@ import { useFitAnswers } from './fit-answers'
  * The sound plays once when a card appears. The whole screen fits the window: the board shrinks rather than the page scrolling.
  */
 const CHARS=learningOrder(CATALOG.filter(i=>i.kind==='character'))
-const plain=(s:string)=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
-const shuffle=<T,>(list:T[])=>{const a=[...list];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 
 // Due reviews, then new characters in HSK order, then the learning ones; see pickCard (#17, #20).
 const pick=(stats:StudyStats,recent:string[],retireAfter=0):StudyItem=>pickCard(CHARS,stats.reviews,readCardStats(),stats.counts,recent,retireAfter)
 
-// The right answer and count-1 others; for pinyin, same-sounding syllables with other tones first.
-function choices(item:StudyItem,field:'meaning'|'pinyin',count:number):string[] {
-  const right=item[field]
-  const others=[...new Set(CHARS.map(i=>i[field]).filter(v=>v!==right))]
-  const close=field==='pinyin'?shuffle(others.filter(v=>plain(v)===plain(right))):[]
-  const picked=[...close,...shuffle(others.filter(v=>!close.includes(v)))].slice(0,count-1)
-  return shuffle([right,...picked])
-}
+// Wrong answers get closer to the right one as the character gets harder (choices.ts).
+const POOL:ChoiceItem[]=CHARS.map(i=>({text:i.text,pinyin:i.pinyin,meaning:i.meaning,strokes:i.strokes,topic:i.tags.find(t=>t.dimension==='topic')?.label}))
+const choices=(item:StudyItem,field:'meaning'|'pinyin',count:number,closeness:number)=>makeChoices(POOL.find(p=>p.text===item.text)??{...item},POOL,field,count,closeness)
 
 type Phase='draw'|'meaning'|'pinyin'|'done'
 type Result=null|'correct'|'wrong'
@@ -62,7 +56,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   const [choice,setChoice]=useState<{list:string[];wrong:string[];picked:string|null}>({list:[],wrong:[],picked:null})
   const [score,setScore]=useState({cards:0,clean:0,streak:0})
   const [failed,setFailed]=useState(false)
-  const [fadeLevel,setFadeLevel]=useState(0)
+  const [fade,setFade]=useState<HintFade>(()=>hintFade(0,0)),fadeRef=useRef<HintFade>(fade)
   const node=useRef<HTMLDivElement>(null),writer=useRef<HanziWriter|null>(null)
   const attempt=useRef<ReviewEvent|null>(null),hints=useRef(0),missed=useRef(false),lastDraw=useRef<{clean:boolean;mode:ReviewEvent['mode']}|null>(null)
   const advanceTimer=useRef<ReturnType<typeof setTimeout>>(undefined),flashTimer=useRef<ReturnType<typeof setTimeout>>(undefined)
@@ -77,7 +71,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   }
   const finish=(delay:number)=>{
     const clean=!missed.current
-    recordCardResult(live.current.item.text,clean,Date.now(),lastDraw.current?.clean??false)
+    recordCardResult(live.current.item.text,clean,Date.now(),atHardest(fadeRef.current))
     // A missed meaning or tone question brings the card back as soon as a drawing mistake would (#20).
     if(!clean&&lastDraw.current?.clean)live.current.onReviewEvent({id:crypto.randomUUID(),character:live.current.item.text,mode:lastDraw.current.mode,mistakes:1,hints:0,at:new Date().toISOString(),completed:true})
     setScore(s=>({cards:s.cards+1,clean:s.clean+Number(clean),streak:clean?s.streak+1:0}))
@@ -90,7 +84,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
     const upcoming=order.slice(from==='draw'?0:order.indexOf(from)+1).find(p=>o[p as 'meaning'|'pinyin'])
     if(!upcoming){finish(delay);return}
     clearTimeout(advanceTimer.current)
-    advanceTimer.current=setTimeout(()=>{setResult(null);setChoice({list:o.direction==='english'?toneChoices(cur.pinyin):choices(cur,upcoming as 'meaning'|'pinyin',live.current.appearance.answerCount),wrong:[],picked:null});setPhase(upcoming)},from==='draw'?700:delay)
+    advanceTimer.current=setTimeout(()=>{setResult(null);setChoice({list:o.direction==='english'?toneChoices(cur.pinyin):choices(cur,upcoming as 'meaning'|'pinyin',live.current.appearance.answerCount,fadeRef.current.fraction),wrong:[],picked:null});setPhase(upcoming)},from==='draw'?700:delay)
   }
   const play=(text=item.text)=>{try{void new Audio(audioPath(text)).play().catch(()=>{})}catch{/* Audio is optional. */}}
 
@@ -128,9 +122,9 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
     attempt.current={id:crypto.randomUUID(),character:item.text,mode,mistakes:0,hints:0,at:new Date().toISOString(),completed:false}
     const css=getComputedStyle(document.documentElement)
     const size=target.clientWidth||280
-    // Hints get fainter each time this character is drawn right in a row (see hint-fade.ts).
-    const fade=hintFade(readCardStats()[item.text]?.run,live.current.options.fadeHints)
-    setFadeLevel(fade.level)
+    // Each fully right card in a row makes this character harder (see hint-fade.ts).
+    const fade=hintFade(readCardStats()[item.text]?.run,live.current.options.fadeOver)
+    fadeRef.current=fade;setFade(fade)
     const success=css.getPropertyValue('--success').trim()
     const w=new HanziWriter(target,{width:size,height:size,padding:20,showCharacter:false,showOutline:options.outline,
       strokeColor:css.getPropertyValue('--ink').trim(),drawingColor:css.getPropertyValue('--accent').trim(),
@@ -146,7 +140,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
       applyFog(target,fade,seed)
       setStrokes({done:0,total:data.strokes.length})
       const check=PRECISION[live.current.options.precision]
-      void w.quiz({leniency:check.leniency,showHintAfterMisses:check.hintAfter+fade.extraMisses,highlightOnComplete:true,
+      void w.quiz({leniency:check.leniency,showHintAfterMisses:fade.autoHint?check.hintAfter+fade.extraMisses:false,highlightOnComplete:true,
         onMistake:d=>{
           if(canceled||!attempt.current)return
           missed.current=true
@@ -169,7 +163,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
     // Warm the next likely card so it opens instantly.
     void loadCharacterData(pick(live.current.stats,[item.text,...recent.current],live.current.options.retireAfter).text).catch(()=>{})
     return ()=>{canceled=true;clearTimeout(advanceTimer.current);clearTimeout(flashTimer.current);resize.disconnect();w.cancelQuiz();target.replaceChildren();writer.current=null}
-  },[item.id,options.outline,options.direction,options.fadeHints,round])
+  },[item.id,options.outline,options.direction,options.fadeOver,round])
 
   const answer=(value:string)=>{
     if(choice.picked||choice.wrong.includes(value)||(phase!=='meaning'&&phase!=='pinyin'))return
@@ -192,26 +186,27 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   const order=roundOrder(options)
   const hidden=(f:'meaning'|'pinyin')=>options[f]&&phase!=='done'&&(drawing||order.indexOf(f)>=order.indexOf(phase as 'meaning'|'pinyin'))
   const hideMeaning=hidden('meaning'),hidePinyin=hidden('pinyin')
-  const tone=result==='correct'?'border-success bg-success-soft':result==='wrong'?'border-danger bg-danger-soft ring-2 ring-danger ring-inset':'border-line-strong'
+  // The outer card has no frame (more room for the answers); the drawing box turns green or red instead.
+  const tone=result==='correct'?'border-success bg-success-soft ring-2 ring-success':result==='wrong'?'border-danger bg-danger-soft ring-2 ring-danger':'border-line bg-paper'
   const question=phase==='meaning'?'What does it mean?':phase==='pinyin'?(english?'Which tone?':'How is it pronounced?'):''
   // Everything fits one screen under the top bar: the board shrinks with the window height.
   const text=answerText[appearance.answerSize]
   const answersRef=useRef<HTMLDivElement>(null)
   useFitAnswers(answersRef,[choice.list,choice.picked,choice.wrong.length,phase,appearance.answerSize,appearance.answerCount])
   if(allRetired)return <div data-testid="practice-screen" className="mx-auto flex w-full min-w-0 max-w-md flex-col items-center gap-3 py-10 text-center">
-    <h1 className="text-xl font-bold">Every character is retired</h1>
-    <p className="text-sm text-muted">Each one has been right {options.retireAfter} time{options.retireAfter>1?'s':''}. Bring them back, or change this in Settings.</p>
+    <h1 className="text-xl font-bold">Every character is mastered</h1>
+    <p className="text-sm text-muted">Each one has been right {options.retireAfter} time{options.retireAfter>1?'s':''} at its hardest level. Bring them back, or change this in Settings.</p>
     <Button onClick={()=>{unretire(retired.map(i=>i.text));setItem(pick(stats,[],0));setRound(r=>r+1)}}>Bring them all back</Button>
   </div>
-  return <div ref={rootRef} data-testid="practice-screen" data-character={item.text} data-viewport={viewport} data-precision={options.precision} data-hint-fade={fadeLevel} className="mx-auto flex w-full min-w-0 max-w-md flex-col gap-2">
+  return <div ref={rootRef} data-testid="practice-screen" data-character={item.text} data-viewport={viewport} data-precision={options.precision} data-hint-fade={fade.level} className="mx-auto flex w-full min-w-0 max-w-md flex-col gap-2">
     <h1 className="sr-only">Practice</h1>
     <p className="sr-only" aria-live="polite">{score.cards} done, {score.clean} clean, streak {score.streak}</p>
-    <div className={`flex w-full min-w-0 flex-col items-center gap-1 overflow-hidden rounded-2xl border px-1.5 py-2 text-center sm:gap-1.5 sm:rounded-[2rem] sm:p-3 shadow-[var(--shadow-soft)] transition-colors duration-200 ${tone}`} style={{background:result?undefined:'var(--card-gradient)'}}>
+    <div data-testid="practice-card" className="flex w-full min-w-0 flex-col items-center gap-1 text-center sm:gap-1.5">
       {english&&phase!=='done'&&!choice.picked?<span className="min-h-10" aria-hidden="true"/>:<button type="button" className="inline-flex min-h-10 min-w-10 max-w-full items-center justify-center gap-1.5 rounded-full px-2 text-ink hover:text-accent-deep" onClick={()=>play()} aria-label={hidePinyin?'Play sound':`Play ${item.pinyin}`} title="Play sound">{hidePinyin?null:<span className="display-font text-2xl leading-none">{item.pinyin}</span>}<span className="text-muted"><PracticeIcon name="speaker" size={18}/></span></button>}
       <p className={`max-w-full break-words ${english?'min-h-5 text-lg font-semibold text-ink':'min-h-5 text-sm text-muted'}`}>{hideMeaning?' ':item.meaning}</p>
-      <div ref={boardRef} style={{width:`min(${boardSize}px, 100%)`}} className="relative aspect-square max-w-full shrink-0 overflow-hidden rounded-2xl bg-paper">
+      <div ref={boardRef} style={{width:`min(${boardSize}px, 100%)`}} className={`relative aspect-square max-w-full shrink-0 overflow-hidden rounded-2xl border transition-colors duration-200 ${tone}`}>
         <svg aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full text-line-strong" viewBox="0 0 100 100"><path d="M50 0V100 M0 50H100 M0 0L100 100 M100 0L0 100" stroke="currentColor" strokeWidth=".4" strokeDasharray="2 2"/></svg>
-        <div key={`${item.id}:${options.outline}:${options.direction}:${options.fadeHints}:${round}`} ref={node} role="img" aria-label={`Draw the character for ${english?item.meaning:hidePinyin?'this sound':item.pinyin}`} className={`relative aspect-square w-full touch-none select-none ${drawing?'':'pointer-events-none'}`}/>
+        <div key={`${item.id}:${options.outline}:${options.direction}:${options.fadeOver}:${round}`} ref={node} role="img" aria-label={`Draw the character for ${english?item.meaning:hidePinyin?'this sound':item.pinyin}`} className={`relative aspect-square w-full touch-none select-none ${drawing?'':'pointer-events-none'}`}/>
       </div>
       {question?<div className="w-full" role="group" aria-label={question}>
         <p className="mb-1 text-sm font-bold sm:mb-2">{question}</p>
@@ -223,7 +218,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
           })}
         </div>
       </div>
-      :<p className="text-xs tabular-nums text-muted">{phase==='done'||result==='correct'?(missed.current?<span className="display-font text-lg text-warning">{item.text} · keep practising</span>:<span className="display-font text-lg text-success">{item.text} ✓</span>):`${strokes.done}/${strokes.total} strokes${mistakes?` · ${mistakes} wrong`:''}${fadeLevel?` · hints ${'●'.repeat(MAX_FADE-fadeLevel)}${'○'.repeat(fadeLevel)}`:''}`}</p>}
+      :<p className="text-xs tabular-nums text-muted">{phase==='done'||result==='correct'?(missed.current?<span className="display-font text-lg text-warning">{item.text} · keep practising</span>:<span className="display-font text-lg text-success">{item.text} ✓</span>):`${strokes.done}/${strokes.total} strokes${mistakes?` · ${mistakes} wrong`:''}${fade.steps?` · ${fade.fraction>=1?'hardest':`level ${'●'.repeat(fade.level)}${'○'.repeat(fade.steps-fade.level)}`}`:''}`}</p>}
     </div>
     {failed&&<p role="alert" className="text-center text-sm text-danger">Couldn't load this character. <button className="underline" onClick={()=>setRound(n=>n+1)}>Retry</button></p>}
     <div className="relative flex justify-center gap-2">
@@ -236,7 +231,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
       <Choice legend="Practice mode" value={saved.direction} options={MODES} onChange={direction=>setOptions({direction})}/>
       {english?<p className="text-xs text-muted">Write the character for the English word with no outline, then pick the tone.</p>:<>
       <label className="flex min-h-9 items-center justify-between gap-3"><span>Show outline while drawing</span><input type="checkbox" checked={saved.outline} onChange={()=>setOption('outline')}/></label>
-      <label className="flex min-h-9 items-center justify-between gap-3"><span>Fade hints as I get it right</span><input type="checkbox" checked={saved.fadeHints} onChange={()=>setOptions({fadeHints:!saved.fadeHints})}/></label>
+      <Choice legend="Gets harder after" value={String(saved.fadeOver)} options={FADE_OPTIONS} onChange={v=>setOptions({fadeOver:Number(v) as FadeOver})}/>
       <label className="flex min-h-9 items-center justify-between gap-3"><span>Then pick the meaning ({appearance.answerCount} choices)</span><input type="checkbox" checked={saved.meaning} onChange={()=>setOption('meaning')}/></label>
       <label className="flex min-h-9 items-center justify-between gap-3"><span>Then pick the pinyin ({appearance.answerCount} choices)</span><input type="checkbox" checked={saved.pinyin} onChange={()=>setOption('pinyin')}/></label></>}
       <p className="text-xs text-muted">Order, when the word plays, and answer size are in Settings.</p>

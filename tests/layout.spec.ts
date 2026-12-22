@@ -151,13 +151,13 @@ test('Practice settings are saved from Settings',async({page})=>{
   expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:cards-options')!))).toMatchObject({meaning:true,first:'pinyin',sound:'meaning'})
 })
 
-// #13: a character that has been right often enough is left out of Practice and can be brought back from Progress.
-test('retired characters are skipped in Practice and can be brought back',async({page})=>{
+// #13: a mastered character is left out of Practice and can be brought back from Progress.
+test('mastered characters are skipped in Practice and can be brought back',async({page})=>{
   await page.addInitScript(()=>{
     if(localStorage.getItem('retire-seeded'))return
     localStorage.setItem('retire-seeded','yes')
     localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({retireAfter:1}))
-    localStorage.setItem('hanzi-practice:card-stats:v1',JSON.stringify({'一':{correct:1,wrong:0,lastSeen:1}}))
+    localStorage.setItem('hanzi-practice:card-stats:v1',JSON.stringify({'一':{correct:1,wrong:0,lastSeen:1,clean:1}}))
   })
   await page.setViewportSize({width:390,height:844});await page.goto('/')
   await expect(page.getByRole('button',{name:/^Play /})).toBeVisible()
@@ -165,13 +165,14 @@ test('retired characters are skipped in Practice and can be brought back',async(
   await page.goto('/progress')
   await page.getByRole('button',{name:'Bring back 一',exact:true}).click()
   await expect(page.getByRole('button',{name:'Bring back 一',exact:true})).toHaveCount(0)
-  // Back in the learning set (#17): it needs to be right again before it retires.
+  // Back in the learning set (#17): it needs to be right again at the hardest level before it is mastered again.
   expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:card-stats:v1')!)['一'].back)).toBe(1)
 })
-test('Settings saves when to retire a character',async({page})=>{
+test('Settings saves when a character is mastered and how fast it gets harder',async({page})=>{
   await page.setViewportSize({width:390,height:844});await page.goto('/profile')
-  await page.getByRole('group',{name:'Stop showing a character once it has been right'}).getByText('3 times',{exact:true}).click()
-  expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:cards-options')!).retireAfter)).toBe(3)
+  await page.getByRole('group',{name:'Mastered after this many right at the hardest level'}).getByText('3 times',{exact:true}).click()
+  await page.getByRole('group',{name:'Each character gets harder after'}).getByText('8 right in a row',{exact:true}).click()
+  expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:cards-options')!))).toMatchObject({retireAfter:3,fadeOver:8})
 })
 
 // #14: per-character stats like the Language app, seeded from past attempts and counted from every card.
