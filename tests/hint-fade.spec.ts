@@ -7,7 +7,7 @@ test.beforeEach(async({page})=>{await page.addInitScript(()=>{Math.random=()=>0}
 async function drawOnCard(page:Page) {
   const character=(await page.getByTestId('practice-screen').getAttribute('data-character'))!
   const board=page.getByRole('img',{name:/Draw the character/})
-  await expect(page.getByText(/^0\/\d+ strokes/)).toBeVisible()
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-strokes',/^0\/[1-9]/)
   const box=(await board.boundingBox())!,padding=20,scale=(box.width-padding*2)/1024
   const data=JSON.parse(readFileSync(`web/public/characters/${character}.json`,'utf8'))
   for(const points of data.medians){
@@ -26,7 +26,7 @@ const stat=(page:Page,c:string)=>page.evaluate(ch=>JSON.parse(localStorage.getIt
 async function seedRun(page:Page,count=3) {
   await page.goto('/')
   const screen=page.getByTestId('practice-screen')
-  await expect(page.getByText(/^0\/\d+ strokes/)).toBeVisible()
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-strokes',/^0\/[1-9]/)
   const c=(await screen.getAttribute('data-character'))!
   await page.evaluate(ch=>localStorage.setItem('hanzi-practice:card-stats:v1',JSON.stringify({[ch.c]:{correct:0,wrong:0,lastSeen:1,run:ch.count,clean:0}})),{c,count})
   await page.getByRole('button',{name:'Start this card again'}).click()

@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs'
 // #7: after one online visit the whole app works with no internet, and Settings says when it is safe to go offline.
 async function drawOnCard(page:Page,character:string) {
   const board=page.getByRole('img',{name:/Draw the character/})
-  await expect(page.getByText(/^0\/\d+ strokes/)).toBeVisible()
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-strokes',/^0\/[1-9]/)
   const box=(await board.boundingBox())!,padding=20,scale=(box.width-padding*2)/1024
   const data=JSON.parse(readFileSync(`web/public/characters/${character}.json`,'utf8'))
   for(const points of data.medians){
@@ -45,7 +45,7 @@ test('after one online visit every screen and a practice card work offline, with
   await expect(screen).toBeVisible()
   const shown=(await screen.getAttribute('data-character'))!
   await drawOnCard(page,shown)
-  await expect(page.getByText(`${shown} ✓`)).toBeVisible()
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-drawn','1')
 
   // A fresh open of another screen while offline still loads from the saved app.
   await page.goto('/progress')

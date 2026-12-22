@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Button } from './Button'
 import { audioPath } from './audio'
 import { answerText, useAppearance } from './appearance'
@@ -54,7 +54,6 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   const [phase,setPhase]=useState<Phase>('draw')
   const [result,setResult]=useState<Result>(null)
   const [strokes,setStrokes]=useState({done:0,total:0})
-  const [mistakes,setMistakes]=useState(0)
   const [choice,setChoice]=useState<ChoiceState>(NO_CHOICE)
   const [score,setScore]=useState({cards:0,clean:0,streak:0})
   const [failed,setFailed]=useState(false)
@@ -68,10 +67,17 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   const live=useRef<{onCharacterComplete:typeof onCharacterComplete;onReviewEvent:typeof onReviewEvent;stats:StudyStats;options:PracticeOptions;item:StudyItem;appearance:typeof appearance}>({onCharacterComplete,onReviewEvent,stats,options,item,appearance})
   live.current={onCharacterComplete,onReviewEvent,stats,options,item,appearance}
   const mode=options.outline?'guided':'recall'
+  // A new card starts hidden in the very render that shows it. Resetting only in an effect let the next
+  // card paint once with the last card's finished state, which flashed its pinyin and meaning.
+  const [shownKey,setShownKey]=useState(restartKey)
+  if(shownKey!==restartKey){setShownKey(restartKey);setPhase('draw');setResult(null);setStrokes({done:0,total:0});setFailed(false);setChoice(NO_CHOICE)}
+  const [drawn,setDrawn]=useState(0)
 
+  // Straight to the next card: nothing of this card, or the next, shows in between.
   const goNext=(delay:number)=>{
     clearTimeout(advanceTimer.current)
-    advanceTimer.current=setTimeout(()=>{const cur=live.current.item;recent.current=[cur.text,...recent.current.filter(t=>t!==cur.text)].slice(0,RECENT_LIMIT);saveRecent(recent.current);setItem(pick(live.current.stats,recent.current,live.current.options.retireAfter))},delay)
+    const next=()=>{const cur=live.current.item;recent.current=[cur.text,...recent.current.filter(t=>t!==cur.text)].slice(0,RECENT_LIMIT);saveRecent(recent.current);setItem(pick(live.current.stats,recent.current,live.current.options.retireAfter))}
+    if(delay>0)advanceTimer.current=setTimeout(next,delay);else next()
   }
   const finish=(delay:number)=>{
     const clean=!missed.current
@@ -79,7 +85,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
     // A missed meaning or tone question brings the card back as soon as a drawing mistake would (#20).
     if(!clean&&lastDraw.current?.clean)live.current.onReviewEvent({id:crypto.randomUUID(),character:live.current.item.text,mode:lastDraw.current.mode,mistakes:1,hints:0,at:new Date().toISOString(),completed:true})
     setScore(s=>({cards:s.cards+1,clean:s.clean+Number(clean),streak:clean?s.streak+1:0}))
-    setPhase('done');goNext(delay)
+    goNext(delay)
   }
   // After drawing: meaning round, then pinyin round, then the next card.
   const nextRound=(from:Phase,delay:number)=>{
@@ -88,7 +94,8 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
     const upcoming=order.slice(from==='draw'?0:order.indexOf(from)+1).find(p=>o[p as 'meaning'|'pinyin'])
     if(!upcoming){finish(delay);return}
     clearTimeout(advanceTimer.current)
-    advanceTimer.current=setTimeout(()=>{setResult(null);setChoice({list:o.direction==='english'?toneChoices(cur.pinyin):choices(cur,upcoming as 'meaning'|'pinyin',live.current.appearance.answerCount,fadeRef.current.fraction),wrong:[],picked:null});setPhase(upcoming)},from==='draw'?700:delay)
+    const show=()=>{setResult(null);setChoice({list:o.direction==='english'?toneChoices(cur.pinyin):choices(cur,upcoming as 'meaning'|'pinyin',live.current.appearance.answerCount,fadeRef.current.fraction),wrong:[],picked:null});setPhase(upcoming)}
+    if(delay>0)advanceTimer.current=setTimeout(show,delay);else show()
   }
   const play=(text=item.text)=>{try{void new Audio(audioPath(text)).play().catch(()=>{})}catch{/* Audio is optional. */}}
 
@@ -99,7 +106,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   useEffect(()=>{const o=live.current.options;if(o.direction!=='english'&&(o.sound==='start'||!o.meaning))play(item.text)},[item.id,round,options.direction])
   // A fresh card: clear the last one's state before its drawing quiz starts.
   useEffect(()=>{
-    setPhase('draw');setResult(null);setMistakes(0);setStrokes({done:0,total:0});setFailed(false);setChoice(NO_CHOICE)
+    setPhase('draw');setResult(null);setStrokes({done:0,total:0});setFailed(false);setChoice(NO_CHOICE)
     hints.current=0;missed.current=false;lastDraw.current=null
     attempt.current={id:crypto.randomUUID(),character:item.text,mode,mistakes:0,hints:0,at:new Date().toISOString(),completed:false}
     return ()=>{clearTimeout(advanceTimer.current);clearTimeout(flashTimer.current)}
@@ -112,17 +119,18 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
       if(!attempt.current)return
       missed.current=true
       attempt.current={...attempt.current,mistakes:total,at:new Date().toISOString()}
-      setMistakes(total);setResult('wrong');live.current.onReviewEvent(attempt.current)
+      setResult('wrong');live.current.onReviewEvent(attempt.current)
       clearTimeout(flashTimer.current);flashTimer.current=setTimeout(()=>setResult(r=>r==='wrong'?null:r),450)
     },
     onComplete:total=>{
       if(!attempt.current)return
       const done={...attempt.current,mistakes:total,hints:hints.current,completed:true,at:new Date().toISOString()}
       attempt.current=null;lastDraw.current={clean:!done.mistakes&&!done.hints,mode:done.mode}
-      clearTimeout(flashTimer.current);setResult(missed.current?null:'correct')
+      clearTimeout(flashTimer.current);setResult(null);setDrawn(n=>n+1)
       live.current.onReviewEvent(done)
       live.current.onCharacterComplete({character:done.character,mode:done.mode,mistakes:done.mistakes,hints:done.hints,at:done.at})
-      nextRound('draw',1300)
+      // A short pause lets the last stroke land; then straight on, with no message.
+      nextRound('draw',250)
     },
     onFailed:()=>setFailed(true),
   })
@@ -132,8 +140,8 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
     // A wrong pick stays on screen in red; the card waits until the right answer is tapped (#16).
     if(value!==item[phase]){missed.current=true;setChoice(c=>({...c,wrong:[...c.wrong,value]}));setResult('wrong');return}
     if((phase==='meaning'&&options.sound==='meaning')||english)play()
-    setChoice(c=>({...c,picked:value}));setResult(choice.wrong.length?null:'correct')
-    nextRound(phase,choice.wrong.length?900:600)
+    setChoice(c=>({...c,picked:value}));setResult(null)
+    nextRound(phase,0)
   }
   const hint=()=>{
     if(!attempt.current||!quiz.ready())return
@@ -151,36 +159,33 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   const hidden=(f:'meaning'|'pinyin')=>options[f]&&phase!=='done'&&(drawing||order.indexOf(f)>=order.indexOf(phase as 'meaning'|'pinyin'))
   // During the pronunciation question the meaning above the board is hidden too, unless Settings shows it.
   const hideMeaning=hidden('meaning')||(!english&&phase==='pinyin'&&!options.meaningOnPinyin),hidePinyin=hidden('pinyin')
-  // The outer card has no frame (more room for the answers); the drawing box turns green or red instead.
-  const tone=result==='correct'?'border-success bg-success-soft ring-2 ring-success':result==='wrong'?'border-danger bg-danger-soft ring-2 ring-danger':'border-line bg-paper'
+  // The outer card has no frame (more room for the answers); a wrong stroke flashes the drawing box red.
+  const tone=result==='wrong'?'border-danger bg-danger-soft ring-2 ring-danger':'border-line bg-paper'
   const question=phase==='meaning'?'What does it mean?':phase==='pinyin'?(english?'Which tone?':'How is it pronounced?'):''
-  // The board keeps one size on every screen: while drawing, the space under it is as tall as the answers
-  // that come next (measured once shown, estimated before), and holds the character's parts.
-  const asks=!!(options.meaning||options.pinyin)
-  const [reserve,setReserve]=useState(0)
-  const estimate=(appearance.answerCount===3?1:Math.ceil(appearance.answerCount/2))*52
-  useLayoutEffect(()=>{const h=answersRef.current?.parentElement?.offsetHeight;if(h&&Math.abs(h-reserve)>2)setReserve(h)})
+  // While drawing, the board takes all the room left (only the small parts row sits under it);
+  // the question screens give part of it to the answers.
+  const showPinyin=!hidePinyin&&!!item.pinyin,showMeaning=!hideMeaning&&!!item.meaning
   useFitAnswers(answersRef,[choice.list,choice.picked,choice.wrong.length,phase,appearance.answerSize,appearance.answerCount])
   if(allRetired)return <div data-testid="practice-screen" className="mx-auto flex w-full min-w-0 max-w-md flex-col items-center gap-3 py-10 text-center">
     <h1 className="text-xl font-bold">Every character is mastered</h1>
     <p className="text-sm text-muted">Each one has been right {options.retireAfter} time{options.retireAfter>1?'s':''} at its hardest level. Bring them back, or change this in Settings.</p>
     <Button onClick={()=>{unretire(retired.map(i=>i.text));setItem(pick(stats,[],0));setRound(r=>r+1)}}>Bring them all back</Button>
   </div>
-  return <div ref={rootRef} data-testid="practice-screen" data-character={item.text} data-viewport={viewport} data-precision={options.precision} data-hint-fade={fade.level} className="mx-auto flex w-full min-w-0 max-w-md flex-col gap-2">
+  return <div ref={rootRef} data-testid="practice-screen" data-character={item.text} data-viewport={viewport} data-precision={options.precision} data-hint-fade={fade.level} data-phase={phase} data-strokes={`${strokes.done}/${strokes.total}`} data-drawn={drawn} className="mx-auto flex w-full min-w-0 max-w-md flex-col gap-2">
     <h1 className="sr-only">Practice</h1>
     <p className="sr-only" aria-live="polite">{score.cards} done, {score.clean} clean, streak {score.streak}</p>
     <div data-testid="practice-card" className="flex w-full min-w-0 flex-col items-center gap-1 text-center sm:gap-1.5">
       {/* Pinyin as text only; the sound button is in the row below (more room for the board and answers). */}
-      <p className="display-font min-h-7 text-2xl leading-none text-ink">{hidePinyin?'\u00a0':item.pinyin}</p>
-      <p className={`max-w-full break-words ${english?'min-h-5 text-lg font-semibold text-ink':'min-h-5 text-sm text-muted'}`}>{hideMeaning?' ':item.meaning}</p>
+      {/* A hidden line takes no room, so the board gets it. */}
+      {showPinyin&&<p data-testid="card-pinyin" className="display-font text-2xl leading-none text-ink">{item.pinyin}</p>}
+      {showMeaning&&<p data-testid="card-meaning" className={`max-w-full break-words ${english?'text-lg font-semibold text-ink':'text-sm text-muted'}`}>{item.meaning}</p>}
       <div ref={boardRef} style={{width:`min(${boardSize}px, 100%)`}} className={`relative aspect-square max-w-full shrink-0 overflow-hidden rounded-2xl border transition-colors duration-200 ${tone}`}>
         <svg aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full text-line-strong" viewBox="0 0 100 100"><path d="M50 0V100 M0 50H100 M0 0L100 100 M100 0L0 100" stroke="currentColor" strokeWidth=".4" strokeDasharray="2 2"/></svg>
         <div key={restartKey} ref={node} role="img" aria-label={`Draw the character for ${english?item.meaning:hidePinyin?'this sound':item.pinyin}`} className={`relative aspect-square w-full touch-none select-none ${drawing?'':'pointer-events-none'}`}/>
       </div>
       {question
         ?<AnswerGrid gridRef={answersRef} label={question} choice={choice} count={appearance.answerCount} pinyin={phase==='pinyin'} textClass={phase==='pinyin'?answerText[appearance.answerSize].pinyin:answerText[appearance.answerSize].meaning} onAnswer={answer}/>
-        :<DrawFooter minHeight={asks?reserve||estimate:undefined} text={item.text} finished={phase==='done'||result==='correct'} missed={missed.current} strokes={strokes} mistakes={mistakes} fade={fade}
-          parts={drawing?partsOf(item.text).slice(0,partsToShow(options.parts,fade.fraction)):[]} partsSize={options.partsSize} partsMeaning={options.partsMeaning}/>}
+        :<DrawFooter parts={drawing?partsOf(item.text).slice(0,partsToShow(options.parts,fade.fraction)):[]} partsSize={options.partsSize} partsMeaning={options.partsMeaning}/>}
     </div>
     {dictionary&&<DictionaryPopup text={item.text} pinyin={item.pinyin} onClose={()=>setDictionary(false)}/>}
     {failed&&<p role="alert" className="text-center text-sm text-danger">Couldn't load this character. <button className="underline" onClick={()=>setRound(n=>n+1)}>Retry</button></p>}

@@ -43,7 +43,7 @@ test('packs and about open from Settings and the top bar stays put while content
 // #9, #10, #11: answers follow Settings > Appearance, and the screen never scrolls vertically, at any answer size or count.
 async function drawOnCard(page:import('@playwright/test').Page,character:string) {
   const board=page.getByRole('img',{name:/Draw the character/})
-  await expect(page.getByText(/^0\/\d+ strokes/)).toBeVisible()
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-strokes',/^0\/[1-9]/)
   const box=(await board.boundingBox())!,padding=20,scale=(box.width-padding*2)/1024
   const data=JSON.parse(readFileSync(`web/public/characters/${character}.json`,'utf8'))
   for(const points of data.medians){
@@ -119,7 +119,7 @@ test('by default the word plays once when the card appears and not after drawing
   await spyAudio(page);await page.setViewportSize({width:390,height:844});await page.goto('/')
   await expect.poll(()=>played(page)).toBe(1)
   await drawOnCard(page,'一')
-  await expect(page.getByText('一 ✓')).toBeVisible()
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-drawn','1')
   await page.waitForTimeout(400)
   expect(await played(page)).toBe(1)
 })
@@ -356,7 +356,7 @@ test('stroke checking defaults to Normal and can be set to Relaxed in Settings',
   await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-precision','relaxed')
   const shown=(await page.getByTestId('practice-screen').getAttribute('data-character'))!
   await drawOnCard(page,shown)
-  await expect(page.getByText(`${shown} ✓`)).toBeVisible()
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-drawn','1')
 })
 
 // #23: on phones the Practice card is never wider than the screen, at every answer size, answer count and practice mode.

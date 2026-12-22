@@ -11,7 +11,7 @@ const LONG=['continuation','strip; measure word for long things','courtyard; ins
 async function drawOnCard(page:Page) {
   const character=(await page.getByTestId('practice-screen').getAttribute('data-character'))!
   const board=page.getByRole('img',{name:/Draw the character/})
-  await expect(page.getByText(/^0\/\d+ strokes/)).toBeVisible()
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-strokes',/^0\/[1-9]/)
   const box=(await board.boundingBox())!,padding=20,scale=(box.width-padding*2)/1024
   const data=JSON.parse(readFileSync(`web/public/characters/${character}.json`,'utf8'))
   for(const points of data.medians){

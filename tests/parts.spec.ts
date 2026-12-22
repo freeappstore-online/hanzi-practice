@@ -6,7 +6,7 @@ test.beforeEach(async({page})=>{await page.addInitScript(()=>{Math.random=()=>0}
 async function drawOnCard(page:Page) {
   const character=(await page.getByTestId('practice-screen').getAttribute('data-character'))!
   const board=page.getByRole('img',{name:/Draw the character/})
-  await expect(page.getByText(/^0\/\d+ strokes/)).toBeVisible()
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-strokes',/^0\/[1-9]/)
   const box=(await board.boundingBox())!,padding=20,scale=(box.width-padding*2)/1024
   const data=JSON.parse(readFileSync(`web/public/characters/${character}.json`,'utf8'))
   for(const points of data.medians){
@@ -17,27 +17,53 @@ async function drawOnCard(page:Page) {
   }
 }
 
-test('the board keeps its size from drawing to the meaning question, and no question label takes space',async({page})=>{
+test('the drawing board takes nearly the full width, with no stroke count or question label, and is never smaller than on the questions',async({page})=>{
   await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({meaning:true})))
   await page.setViewportSize({width:390,height:844});await page.goto('/')
   const board=page.getByRole('img',{name:/Draw the character/})
-  await expect(page.getByText(/^0\/\d+ strokes/)).toBeVisible()
-  // Second card: the space under the board has been measured from real answers.
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-strokes',/^0\/[1-9]/)
+  await expect(page.getByText(/strokes|level/)).toHaveCount(0)
+  const drawing=(await board.boundingBox())!.width
+  expect(drawing).toBeGreaterThanOrEqual(330)
   await drawOnCard(page)
   const group=page.getByRole('group',{name:'What does it mean?'})
   await expect(group).toBeVisible()
   await expect(page.getByText('What does it mean?',{exact:true})).toHaveCount(0)
-  const during=(await board.boundingBox())!.width
-  await group.getByRole('button',{name:'one',exact:true}).click()
-  await expect(page.getByText(/^0\/\d+ strokes/)).toBeVisible()
-  const drawing=(await board.boundingBox())!.width
-  expect(Math.abs(drawing-during)).toBeLessThanOrEqual(4)
+  expect((await board.boundingBox())!.width).toBeLessThanOrEqual(drawing+1)
+})
+
+// A right answer goes straight on: no "done" message, and nothing of the next card shows before its own question.
+test('after the last right answer the next card appears with its pinyin and meaning already hidden',async({page})=>{
+  await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({meaning:true,pinyin:true,first:'meaning'})))
+  await page.setViewportSize({width:390,height:844});await page.goto('/')
+  const screen=page.getByTestId('practice-screen')
+  const first=(await screen.getAttribute('data-character'))!
+  await page.evaluate(first=>{
+    const seen:string[]=[];(window as any).leaked=seen
+    new MutationObserver(()=>{
+      const el=document.querySelector('[data-testid="practice-screen"]')
+      if(!el||el.getAttribute('data-character')===first)return
+      for(const id of ['card-pinyin','card-meaning']){const t=el.querySelector(`[data-testid="${id}"]`)?.textContent;if(t)seen.push(`${id}:${t}`)}
+      if(/✓|keep practising/.test(el.textContent??''))seen.push('done message')
+    }).observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true})
+  },first)
+  await drawOnCard(page)
+  const meaning=page.getByRole('group',{name:'What does it mean?'})
+  await expect(meaning).toBeVisible()
+  await meaning.getByRole('button',{name:'one',exact:true}).click()
+  const pinyin=page.getByRole('group',{name:'How is it pronounced?'})
+  await expect(pinyin).toBeVisible()
+  await pinyin.getByRole('button',{name:'yī',exact:true}).click()
+  await expect(screen).not.toHaveAttribute('data-character',first)
+  await expect(screen).toHaveAttribute('data-phase','draw')
+  await page.waitForTimeout(300)
+  expect(await page.evaluate(()=>(window as any).leaked)).toEqual([])
 })
 
 test('a character’s main parts show under the board while drawing, as many as Settings asks',async({page})=>{
   await page.setViewportSize({width:390,height:844});await page.goto('/')
   const screen=page.getByTestId('practice-screen')
-  await expect(page.getByText(/^0\/\d+ strokes/)).toBeVisible()
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-strokes',/^0\/[1-9]/)
   // Pick a character with parts: 好 is woman and child.
   await page.evaluate(()=>{localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({parts:2}))})
   await page.goto('/')
@@ -48,7 +74,7 @@ test('a character’s main parts show under the board while drawing, as many as 
   else await expect(list).toHaveCount(0)
   await page.evaluate(()=>{localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({parts:0}))})
   await page.goto('/')
-  await expect(page.getByText(/^0\/\d+ strokes/)).toBeVisible()
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-strokes',/^0\/[1-9]/)
   await expect(list).toHaveCount(0)
 })
 
@@ -60,7 +86,7 @@ test('Settings sets the parts text size and whether each part shows its meaning'
   await drawing.getByRole('checkbox',{name:"Show each part's meaning"}).uncheck()
   expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:cards-options')!))).toMatchObject({partsSize:'l',partsMeaning:false})
   await page.getByRole('link',{name:'Practice',exact:true}).click()
-  await expect(page.getByText(/^0\/\d+ strokes/)).toBeVisible()
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-strokes',/^0\/[1-9]/)
   const c=(await page.getByTestId('practice-screen').getAttribute('data-character'))!
   const parts=JSON.parse(readFileSync('web/src/parts.json','utf8')).parts[c] as string[]
   const item=page.getByRole('list',{name:'Parts of this character'}).getByRole('listitem').first()
