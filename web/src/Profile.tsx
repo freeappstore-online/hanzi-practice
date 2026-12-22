@@ -53,9 +53,9 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
   const jump=(id:string)=>document.getElementById(`${id}-heading`)?.scrollIntoView({behavior:'smooth',block:'start'})
   return <div className="mx-auto w-full min-w-0 max-w-xl pb-6">
     <PageHeader title="Settings" />
-    {/* One short row at a fixed size, so it stays small at a large text size; it scrolls inside itself if it must. */}
-    <nav aria-label="Settings sections" className="sticky top-0 z-10 -mx-1 mb-3 flex min-w-0 gap-1 overflow-x-auto bg-paper px-1 py-1 [scrollbar-width:none]">
-      {sections.map(([id,label])=><button key={id} type="button" onClick={()=>jump(id)} className="h-8 shrink-0 whitespace-nowrap rounded-full border border-line-strong bg-panel px-2.5 text-[13px] font-bold leading-none hover:bg-paper-deep">{label}</button>)}
+    {/* One short row of six equal buttons in pixels, not rem, so it stays small at a large text size. */}
+    <nav aria-label="Settings sections" className="sticky top-0 z-10 -mx-1 mb-3 grid min-w-0 grid-cols-6 gap-[4px] bg-paper px-[4px] py-[4px]">
+      {sections.map(([id,label])=><button key={id} type="button" onClick={()=>jump(id)} className="h-[32px] min-w-0 overflow-hidden text-ellipsis whitespace-nowrap rounded-full border border-line-strong bg-panel px-[2px] text-[12px] font-bold leading-none hover:bg-paper-deep">{label}</button>)}
     </nav>
     <div className="grid min-w-0 grid-cols-1 gap-4">
     <Section id="practice" title="Practice" note="What each card asks after you draw the character.">
