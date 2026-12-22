@@ -7,6 +7,7 @@ import { audioPath } from './audio'
 import { answerText, useAppearance } from './appearance'
 import { FADE_OPTIONS, MODES, PRECISION, cardOptions, roundOrder, toneChoices, usePracticeOptions, type PracticeOptions } from './practice-options'
 import { Choice } from './Choice'
+import { DictionaryPopup } from './DictionaryPopup'
 import { CATALOG, type StudyItem, type StudyStats } from './catalog'
 import type { Attempt } from './progress'
 import type { ReviewEvent } from './review'
@@ -179,6 +180,9 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
     live.current.onReviewEvent(attempt.current)
     void writer.current.highlightStroke(strokes.done)
   }
+  // The dictionary gives the answer away, so opening it before the card is done counts as help.
+  const [dictionary,setDictionary]=useState(false)
+  const openDictionary=()=>{if(phase!=='done'&&!missed.current){missed.current=true;hints.current++;if(attempt.current)attempt.current={...attempt.current,hints:hints.current}};setDictionary(true)}
   const skip=()=>{setScore(s=>({...s,streak:0}));goNext(0)}
 
   const drawing=phase==='draw'
@@ -202,7 +206,8 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
     <h1 className="sr-only">Practice</h1>
     <p className="sr-only" aria-live="polite">{score.cards} done, {score.clean} clean, streak {score.streak}</p>
     <div data-testid="practice-card" className="flex w-full min-w-0 flex-col items-center gap-1 text-center sm:gap-1.5">
-      {english&&phase!=='done'&&!choice.picked?<span className="min-h-10" aria-hidden="true"/>:<button type="button" className="inline-flex min-h-10 min-w-10 max-w-full items-center justify-center gap-1.5 rounded-full px-2 text-ink hover:text-accent-deep" onClick={()=>play()} aria-label={hidePinyin?'Play sound':`Play ${item.pinyin}`} title="Play sound">{hidePinyin?null:<span className="display-font text-2xl leading-none">{item.pinyin}</span>}<span className="text-muted"><PracticeIcon name="speaker" size={18}/></span></button>}
+      {/* Pinyin as text only; the sound button is in the row below (more room for the board and answers). */}
+      <p className="display-font min-h-7 text-2xl leading-none text-ink">{hidePinyin?'\u00a0':item.pinyin}</p>
       <p className={`max-w-full break-words ${english?'min-h-5 text-lg font-semibold text-ink':'min-h-5 text-sm text-muted'}`}>{hideMeaning?' ':item.meaning}</p>
       <div ref={boardRef} style={{width:`min(${boardSize}px, 100%)`}} className={`relative aspect-square max-w-full shrink-0 overflow-hidden rounded-2xl border transition-colors duration-200 ${tone}`}>
         <svg aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full text-line-strong" viewBox="0 0 100 100"><path d="M50 0V100 M0 50H100 M0 0L100 100 M100 0L0 100" stroke="currentColor" strokeWidth=".4" strokeDasharray="2 2"/></svg>
@@ -220,11 +225,14 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
       </div>
       :<p className="text-xs tabular-nums text-muted">{phase==='done'||result==='correct'?(missed.current?<span className="display-font text-lg text-warning">{item.text} · keep practising</span>:<span className="display-font text-lg text-success">{item.text} ✓</span>):`${strokes.done}/${strokes.total} strokes${mistakes?` · ${mistakes} wrong`:''}${fade.steps?` · ${fade.fraction>=1?'hardest':`level ${'●'.repeat(fade.level)}${'○'.repeat(fade.steps-fade.level)}`}`:''}`}</p>}
     </div>
+    {dictionary&&<DictionaryPopup text={item.text} pinyin={item.pinyin} onClose={()=>setDictionary(false)}/>}
     {failed&&<p role="alert" className="text-center text-sm text-danger">Couldn't load this character. <button className="underline" onClick={()=>setRound(n=>n+1)}>Retry</button></p>}
     <div className="relative flex justify-center gap-2">
+      <Button iconOnly aria-label="Play sound" title="Play sound" disabled={english&&phase!=='done'&&!choice.picked} onClick={()=>play()}><PracticeIcon name="speaker"/></Button>
       <Button iconOnly aria-label="Show next stroke" title="Show next stroke" disabled={!drawing} onClick={hint}><PracticeIcon name="hint"/></Button>
       <Button iconOnly aria-label="Start this card again" title="Start again" onClick={()=>setRound(n=>n+1)}><PracticeIcon name="restart"/></Button>
       <Button iconOnly aria-label="Skip to next character" title="Skip" onClick={skip}><PracticeIcon name="next"/></Button>
+      <Button iconOnly aria-label="Dictionary" title="Dictionary" onClick={openDictionary}><PracticeIcon name="dictionary"/></Button>
       <Button iconOnly aria-label="Card options" title="Options" aria-expanded={showOptions} onClick={()=>setShowOptions(v=>!v)}><PracticeIcon name="filters"/></Button>
     {showOptions&&<fieldset className="absolute bottom-full right-0 z-20 mb-2 grid w-80 max-w-full gap-2 rounded-2xl border border-line-strong bg-panel p-3 text-left text-sm shadow-[var(--shadow-soft)]">
       <legend className="px-1 text-xs font-bold uppercase tracking-wide text-muted">Card options</legend>

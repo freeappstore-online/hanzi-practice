@@ -1,0 +1,10 @@
+The dictionary in this app (dictionary.json) is taken from CC-CEDICT, a community Chinese-English
+dictionary started by Paul Andrew Denisowski and maintained at MDBG:
+https://www.mdbg.net/chinese/dictionary?page=cc-cedict
+
+It was taken from the December 2025 release as packaged by the npm package cedict-json
+(https://github.com/matt-tingen/cedict-json), cut down to the characters and words in this app,
+with pinyin written with tone marks and cross-references tidied.
+
+CC-CEDICT and this adapted dictionary.json are licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International License: https://creativecommons.org/licenses/by-sa/4.0/
