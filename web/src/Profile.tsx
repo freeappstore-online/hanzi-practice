@@ -53,8 +53,8 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
   const jump=(id:string)=>document.getElementById(`${id}-heading`)?.scrollIntoView({behavior:'smooth',block:'start'})
   return <div className="mx-auto w-full min-w-0 max-w-xl pb-6">
     <PageHeader title="Settings" />
-    <nav aria-label="Settings sections" className="sticky top-0 z-10 -mx-1 mb-3 flex gap-1.5 overflow-x-auto bg-paper px-1 py-1.5">
-      {sections.map(([id,label])=><button key={id} type="button" onClick={()=>jump(id)} className="min-h-9 shrink-0 rounded-full border border-line-strong bg-panel px-3 text-sm font-bold hover:bg-paper-deep">{label}</button>)}
+    <nav aria-label="Settings sections" className="sticky top-0 z-10 -mx-1 mb-3 flex flex-wrap gap-1.5 bg-paper px-1 py-1.5">
+      {sections.map(([id,label])=><button key={id} type="button" onClick={()=>jump(id)} className="min-h-9 rounded-full border border-line-strong bg-panel px-2.5 text-sm font-bold hover:bg-paper-deep">{label}</button>)}
     </nav>
     <div className="grid min-w-0 grid-cols-1 gap-4">
     <Section id="practice" title="Practice" note="What each card asks after you draw the character.">

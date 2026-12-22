@@ -458,7 +458,6 @@ test('Settings fits a small phone at the large text size, with nothing cut off o
   const wide=await page.evaluate(()=>{
     const width=document.documentElement.clientWidth,root=document.querySelector('main')!
     return [...root.querySelectorAll('*')].filter(el=>{
-      if(el.closest('[aria-label="Settings sections"]'))return false
       const r=el.getBoundingClientRect();return r.width>0&&r.height>0&&r.right>width+0.5
     }).slice(0,8).map(el=>`${el.tagName.toLowerCase()}.${String(el.className).slice(0,60)} right=${Math.round(el.getBoundingClientRect().right)} w=${Math.round(el.getBoundingClientRect().width)}`)
   })
