@@ -260,6 +260,12 @@ test('once a level is known, Practice moves on to the next HSK level by itself',
   const hsk1=Object.entries(tags).filter(([,t])=>t.hsk===1).map(([c])=>c)
   await seedCards(page,Object.fromEntries(hsk1.map(c=>[c,{correct:2,wrong:0,lastSeen:Date.now()-86400000}])))
   await page.setViewportSize({width:390,height:844});await page.goto('/')
+  // With both characters known, HSK 1 words come up first.
+  const word=await page.getByTestId('practice-screen').getAttribute('data-character')
+  expect([...word!].length).toBe(2);expect([...word!].every(c=>hsk1.includes(c))).toBe(true)
+  // With two-character words off, the next new card is an HSK 2 character.
+  await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({...JSON.parse(localStorage.getItem('hanzi-practice:cards-options')??'{}'),words:false})))
+  await page.reload()
   const shown=await page.getByTestId('practice-screen').getAttribute('data-character')
   expect(tags[shown!]?.hsk).toBe(2)
   await page.goto('/progress')
