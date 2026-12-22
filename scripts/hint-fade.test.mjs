@@ -43,5 +43,10 @@ test('options from before: fading off stays off, on becomes 5 steps', () => {
     store.set('hanzi-practice:cards-options', JSON.stringify({ fadeHints: false })); assert.equal(readPracticeOptions().fadeOver, 0)
     store.set('hanzi-practice:cards-options', JSON.stringify({ fadeHints: true })); assert.equal(readPracticeOptions().fadeOver, 5)
     store.set('hanzi-practice:cards-options', JSON.stringify({ fadeOver: 3 })); assert.equal(readPracticeOptions().fadeOver, 3)
+    // Parts text size and meanings: medium with meanings unless chosen otherwise.
+    assert.equal(readPracticeOptions().partsSize, 'm'); assert.equal(readPracticeOptions().partsMeaning, true)
+    store.set('hanzi-practice:cards-options', JSON.stringify({ partsSize: 'xl', partsMeaning: false }))
+    assert.equal(readPracticeOptions().partsSize, 'xl'); assert.equal(readPracticeOptions().partsMeaning, false)
+    store.set('hanzi-practice:cards-options', JSON.stringify({ partsSize: 'huge' })); assert.equal(readPracticeOptions().partsSize, 'm')
   })
 })

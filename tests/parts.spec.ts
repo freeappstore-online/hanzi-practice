@@ -51,3 +51,28 @@ test('a character’s main parts show under the board while drawing, as many as 
   await expect(page.getByText(/^0\/\d+ strokes/)).toBeVisible()
   await expect(list).toHaveCount(0)
 })
+
+test('Settings sets the parts text size and whether each part shows its meaning',async({page})=>{
+  await page.setViewportSize({width:390,height:844});await page.goto('/')
+  await page.getByRole('link',{name:'Settings',exact:true}).click()
+  const drawing=page.getByRole('region',{name:'Drawing'})
+  await drawing.getByRole('group',{name:'Parts text size'}).getByText('Large',{exact:true}).click()
+  await drawing.getByRole('checkbox',{name:"Show each part's meaning"}).uncheck()
+  expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:cards-options')!))).toMatchObject({partsSize:'l',partsMeaning:false})
+  await page.getByRole('link',{name:'Practice',exact:true}).click()
+  await expect(page.getByText(/^0\/\d+ strokes/)).toBeVisible()
+  const c=(await page.getByTestId('practice-screen').getAttribute('data-character'))!
+  const parts=JSON.parse(readFileSync('web/src/parts.json','utf8')).parts[c] as string[]
+  const item=page.getByRole('list',{name:'Parts of this character'}).getByRole('listitem').first()
+  if(parts.length){await expect(item).toHaveAttribute('data-size','l');await expect(item.locator('span')).toHaveCount(1)}
+})
+
+test('Settings has grouped sections with a jump row, and no separate card options button',async({page})=>{
+  await page.setViewportSize({width:360,height:640});await page.goto('/profile')
+  const jump=page.getByRole('navigation',{name:'Settings sections'})
+  await expect(jump.getByRole('button')).toHaveText(['Practice','Drawing','Harder','Look','Sound','App'])
+  for(const name of ['Practice','Drawing','Getting harder and mastering','Appearance','Pronunciation','App and account'])await expect(page.getByRole('region',{name})).toBeVisible()
+  await jump.getByRole('button',{name:'App'}).click()
+  await expect(page.getByRole('heading',{name:'App and account'})).toBeInViewport()
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+})

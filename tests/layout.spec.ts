@@ -17,7 +17,8 @@ for(const size of [{width:390,height:844},{width:360,height:640},{width:1280,hei
     await expect(page.locator('[data-fas-bottom-nav]')).toHaveCount(0)
     // The heading is for screen readers only: it takes no room on screen.
     expect((await page.getByRole('heading',{name:'Practice'}).boundingBox())!.height).toBeLessThanOrEqual(1)
-    await expect(page.getByRole('button',{name:'Card options'})).toBeVisible()
+    await expect(page.getByRole('button',{name:'Dictionary'})).toBeVisible()
+    await expect(page.getByRole('button',{name:'Card options'})).toHaveCount(0)
     await expect(page.getByRole('img',{name:/Draw the character/})).toBeVisible()
     expect((await header.boundingBox())!.height).toBeLessThanOrEqual(64)
     // No vertical or sideways scrolling on the Practice screen.
@@ -70,7 +71,7 @@ for(const size of [{width:390,height:844},{width:360,height:640},{width:1280,hei
       expect(await noVerticalScroll(page)).toBe(true)
       const bottom=await group.evaluate(el=>el.getBoundingClientRect().bottom)
       expect(bottom).toBeLessThanOrEqual(size.height)
-      await expect(page.getByRole('button',{name:'Card options'})).toBeInViewport({ratio:1})
+      await expect(page.getByRole('button',{name:'Dictionary'})).toBeInViewport({ratio:1})
       await page.screenshot({path:`/tmp/hanzi-answers-${answerCount}-${size.width}x${size.height}.png`})
     })
   }
@@ -95,7 +96,7 @@ for(const width of [375,390,430]){
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
   })
 }
-test('answer size and count are set in Settings and the card options float without pushing the page',async({page})=>{
+test('answer size and count are set in Settings and change the card without pushing the page',async({page})=>{
   await page.setViewportSize({width:360,height:640});await page.goto('/')
   await page.getByRole('link',{name:'Settings',exact:true}).click()
   const appearance=page.getByRole('region',{name:'Appearance'})
@@ -103,8 +104,7 @@ test('answer size and count are set in Settings and the card options float witho
   await appearance.getByRole('group',{name:'Answer text size'}).getByText('Large',{exact:true}).click()
   expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:appearance')!))).toEqual({answerSize:'l',answerCount:3})
   await page.getByRole('link',{name:'Practice',exact:true}).click()
-  await page.getByRole('button',{name:'Card options'}).click()
-  await expect(page.getByText('Then pick the meaning (3 choices)')).toBeVisible()
+  await expect(page.getByRole('img',{name:/Draw the character/})).toBeVisible()
   expect(await noVerticalScroll(page)).toBe(true)
 })
 
@@ -141,6 +141,20 @@ test('pronunciation can be asked first and the word can wait until the meaning i
   expect(await played(page)).toBe(0)
   await meaning.getByRole('button',{name:'one',exact:true}).click()
   await expect.poll(()=>played(page)).toBe(1)
+})
+test('the meaning above the board stays hidden during the pronunciation question unless Settings shows it',async({page})=>{
+  await page.addInitScript(()=>{if(!localStorage.getItem('hanzi-practice:cards-options'))localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({outline:true,meaning:true,pinyin:true,first:'meaning'}))})
+  await page.setViewportSize({width:390,height:844});await page.goto('/')
+  await drawOnCard(page,'一')
+  await page.getByRole('group',{name:'What does it mean?'}).getByRole('button',{name:'one',exact:true}).click()
+  await expect(page.getByRole('group',{name:'How is it pronounced?'})).toBeVisible()
+  await expect(page.getByText('one',{exact:true})).toHaveCount(0)
+  await page.evaluate(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({outline:true,meaning:true,pinyin:true,first:'meaning',meaningOnPinyin:true})))
+  await page.goto('/')
+  await drawOnCard(page,'一')
+  await page.getByRole('group',{name:'What does it mean?'}).getByRole('button',{name:'one',exact:true}).click()
+  await expect(page.getByRole('group',{name:'How is it pronounced?'})).toBeVisible()
+  await expect(page.getByText('one',{exact:true})).toBeVisible()
 })
 test('Practice settings are saved from Settings',async({page})=>{
   await page.setViewportSize({width:390,height:844});await page.goto('/profile')

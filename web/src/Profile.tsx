@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Choice } from './Choice'
-import { FADE_OPTIONS, MASTERY_OPTIONS, MODES, PARTS_CHOICES, PRECISIONS, usePracticeOptions, type PartsShown, type RetireAfter } from './practice-options'
+import { FADE_OPTIONS, MASTERY_OPTIONS, MODES, PARTS_CHOICES, PARTS_SIZES, PRECISIONS, usePracticeOptions, type PartsShown, type RetireAfter } from './practice-options'
 import type { FadeOver } from './hint-fade'
 import { ANSWER_COUNTS, ANSWER_SIZES, useAppearance, type AnswerCount } from './appearance'
 import { Avatar, PageHeader, ProfilePage, ThemeToggle, TextSizeToggle, useDocumentTitle } from '@freeappstore/sdk/ui'
@@ -49,19 +49,50 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
     const order=[...settings.order];[order[index],order[index+delta]]=[order[index+delta],order[index]]
     save({...settings,order})
   }
-  return <div className="mx-auto max-w-xl">
+  const sections:[string,string][]=[['practice','Practice'],['drawing','Drawing'],['harder','Harder'],['appearance','Look'],['audio','Sound'],['app','App']]
+  const jump=(id:string)=>document.getElementById(`${id}-heading`)?.scrollIntoView({behavior:'smooth',block:'start'})
+  return <div className="mx-auto max-w-xl pb-6">
     <PageHeader title="Settings" />
-    <nav aria-label="More" className="mb-5 grid gap-2">
-      <Go href="/packs" label="Packs" detail="Study sets, filters, saved selections and recent practice" navigate={navigate}/>
-      <Go href="/about" label="About" detail="How it works, backup and credits" navigate={navigate}/>
+    <nav aria-label="Settings sections" className="sticky top-0 z-10 -mx-1 mb-3 flex gap-1.5 overflow-x-auto bg-paper px-1 py-1.5">
+      {sections.map(([id,label])=><button key={id} type="button" onClick={()=>jump(id)} className="min-h-9 shrink-0 rounded-full border border-line-strong bg-panel px-3 text-sm font-bold hover:bg-paper-deep">{label}</button>)}
     </nav>
-    <div className="mb-5 flex items-center gap-3">
-      <Avatar user={user} size={36} /><span className="min-w-0 flex-1 truncate font-bold">{user?.login ?? 'On this device'}</span>
-      <Button iconOnly aria-label={user ? 'Sign out' : 'Sign in'} title={user ? 'Sign out' : 'Sign in'} onClick={user ? signOut : signIn}><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M10 4H4v16h6M10 12h11m-4-4 4 4-4 4" /></svg></Button>
-    </div>
-    <section aria-labelledby="audio-heading" className="rounded border border-line-strong bg-panel p-3 sm:p-4">
+    <div className="grid gap-4">
+    <Section id="practice" title="Practice" note="What each card asks after you draw the character.">
+      <Choice legend="Practice mode" value={practice.direction} options={MODES} onChange={direction=>setPractice({direction})}/>
+      {practice.direction==='english'&&<p className="text-xs text-muted">English to Chinese shows the meaning, you write the character with no outline, then pick the tone. The choices below apply to Write what you hear.</p>}
+      <fieldset className="grid gap-1">
+        <legend className="mb-1 text-sm font-semibold">After drawing, also ask</legend>
+        <Toggle label="Meaning" checked={practice.meaning} onChange={()=>setPractice({meaning:!practice.meaning})}/>
+        <Toggle label="Pronunciation (pinyin)" checked={practice.pinyin} onChange={()=>setPractice({pinyin:!practice.pinyin})}/>
+      </fieldset>
+      <Choice legend="Ask first" value={practice.first} options={[{value:'meaning',label:'Meaning'},{value:'pinyin',label:'Pronunciation'}]} onChange={first=>setPractice({first})}/>
+      <Toggle label="Show the meaning during the pronunciation question" checked={practice.meaningOnPinyin} onChange={()=>setPractice({meaningOnPinyin:!practice.meaningOnPinyin})}/>
+      <Choice legend="Say the word" value={practice.sound} options={[{value:'start',label:'When the card appears'},{value:'meaning',label:'Once the meaning is shown'}]} onChange={sound=>setPractice({sound})}/>
+    </Section>
+    <Section id="drawing" title="Drawing" note="The board and what shows under it while you draw.">
+      <Toggle label="Show outline while drawing" checked={practice.outline} onChange={()=>setPractice({outline:!practice.outline})}/>
+      <Choice legend="Stroke checking" value={practice.precision} options={PRECISIONS} onChange={precision=>setPractice({precision})}/>
+      <Choice legend="Parts shown while drawing" value={String(practice.parts)} options={PARTS_CHOICES.map(n=>({value:String(n),label:n?String(n):'None'}))} onChange={n=>setPractice({parts:Number(n) as PartsShown})}/>
+      <p className="text-xs text-muted">The radicals and other parts the character is made of, main ones first. Fewer show as a character gets harder.</p>
+      {practice.parts>0&&<>
+        <Choice legend="Parts text size" value={practice.partsSize} options={PARTS_SIZES} onChange={partsSize=>setPractice({partsSize})}/>
+        <Toggle label="Show each part's meaning" checked={practice.partsMeaning} onChange={()=>setPractice({partsMeaning:!practice.partsMeaning})}/>
+      </>}
+    </Section>
+    <Section id="harder" title="Getting harder and mastering" note="How fast a character gets harder, and when it counts as mastered.">
+      <Choice legend="Each character gets harder after" value={String(practice.fadeOver)} options={FADE_OPTIONS} onChange={n=>setPractice({fadeOver:Number(n) as FadeOver})}/>
+      <p className="text-xs text-muted">{practice.fadeOver?`Each fully right card makes the next one harder. The outline and stroke hints fade into a blurry fog and lose their shape, and the wrong answers for meaning and pronunciation get closer to the right one, like other tones or similar sounds. After ${practice.fadeOver} right in a row the hints are gone and every wrong answer is a near miss. A miss starts the character over.`:'Hints stay clear and wrong answers stay random.'}</p>
+      <Choice legend="Mastered after this many right at the hardest level" value={String(practice.retireAfter)} options={MASTERY_OPTIONS} onChange={n=>setPractice({retireAfter:Number(n) as RetireAfter})}/>
+      <p className="text-xs text-muted">{practice.retireAfter?`Right means no wrong strokes, no hints and every question right first time. ${practice.fadeOver?'Only cards with the hints fully gone count. ':''}Mastered characters stop coming up in Practice. Progress lists them and can bring them back.`:'Characters keep coming up however well you know them.'}</p>
+    </Section>
+    <section aria-labelledby="appearance-heading" className={BOX}>
+      <div className="flex items-center gap-3"><h2 id="appearance-heading" className="flex-1 scroll-mt-14 text-lg font-bold">Appearance</h2><TextSizeToggle /><ThemeToggle /></div>
+      <Choice legend="Answer text size" value={appearance.answerSize} options={ANSWER_SIZES} onChange={answerSize=>setAppearance({answerSize})}/>
+      <Choice legend="Number of answers" value={String(appearance.answerCount)} options={ANSWER_COUNTS.map(n=>({value:String(n),label:String(n)}))} onChange={n=>setAppearance({answerCount:Number(n) as AnswerCount})}/>
+    </section>
+    <section aria-labelledby="audio-heading" className={BOX}>
       <div className="flex items-center justify-between gap-3">
-        <h2 id="audio-heading" className="text-lg font-bold">Pronunciation</h2>
+        <h2 id="audio-heading" className="scroll-mt-14 text-lg font-bold">Pronunciation</h2>
         <Button iconOnly aria-label="Preview pronunciation" title="Preview: 一 · yī" onClick={()=>{
           if(!player.current)return
           setStatus('')
@@ -70,8 +101,8 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
           })
         }}><PracticeIcon name="play" /></Button>
       </div>
-      <p className="mt-1 text-sm text-muted">Top first. Missing or failed audio uses the next enabled source.</p>
-      <ol aria-label="Audio fallback order" className="mt-4 space-y-3">
+      <p className="text-sm text-muted">Top first. Missing or failed audio uses the next enabled source.</p>
+      <ol aria-label="Audio fallback order" className="space-y-3">
         {settings.order.map((source,index)=>{
           const enabled=!settings.disabled.includes(source)
           return <li key={source} data-source={source} className="rounded border border-line p-3">
@@ -87,46 +118,42 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
           </li>
         })}
       </ol>
-      <p className="mt-3 text-xs text-muted">{voice}</p>
-      <p role="status" className="mt-2 text-sm">{status}</p>
-      {error && <p role="alert" className="mt-2 text-sm text-danger">{error}</p>}
+      <p className="text-xs text-muted">{voice}</p>
+      <p role="status" className="text-sm">{status}</p>
+      {error && <p role="alert" className="text-sm text-danger">{error}</p>}
       <audio ref={player} preload="none" />
     </section>
-    {user && <details className="mt-4 rounded border border-line p-3"><summary className="cursor-pointer font-bold">Account</summary><ProfilePage app={app} showThemeToggle={false} /></details>}
-    <section aria-labelledby="practice-heading" className="mt-4 grid gap-3 rounded border border-line-strong bg-panel p-3 sm:p-4">
-      <h2 id="practice-heading" className="font-bold">Practice</h2>
-      <Choice legend="Practice mode" value={practice.direction} options={MODES} onChange={direction=>setPractice({direction})}/>
-      {practice.direction==='english'&&<p className="text-xs text-muted">English to Chinese shows the meaning, you write the character with no outline, then pick the tone. The choices below apply to Write what you hear.</p>}
-      <fieldset className="grid gap-1">
-        <legend className="mb-1 text-sm font-semibold">After drawing, also ask</legend>
-        <label className="flex min-h-9 items-center justify-between gap-3 text-sm"><span>Meaning</span><input type="checkbox" checked={practice.meaning} onChange={()=>setPractice({meaning:!practice.meaning})}/></label>
-        <label className="flex min-h-9 items-center justify-between gap-3 text-sm"><span>Pronunciation (pinyin)</span><input type="checkbox" checked={practice.pinyin} onChange={()=>setPractice({pinyin:!practice.pinyin})}/></label>
-      </fieldset>
-      <Choice legend="Ask first" value={practice.first} options={[{value:'meaning',label:'Meaning'},{value:'pinyin',label:'Pronunciation'}]} onChange={first=>setPractice({first})}/>
-      <Choice legend="Say the word" value={practice.sound} options={[{value:'start',label:'When the card appears'},{value:'meaning',label:'Once the meaning is shown'}]} onChange={sound=>setPractice({sound})}/>
-      <label className="flex min-h-9 items-center justify-between gap-3 text-sm"><span>Show outline while drawing</span><input type="checkbox" checked={practice.outline} onChange={()=>setPractice({outline:!practice.outline})}/></label>
-      <Choice legend="Stroke checking" value={practice.precision} options={PRECISIONS} onChange={precision=>setPractice({precision})}/>
-      <Choice legend="Parts shown while drawing" value={String(practice.parts)} options={PARTS_CHOICES.map(n=>({value:String(n),label:n?String(n):'None'}))} onChange={n=>setPractice({parts:Number(n) as PartsShown})}/>
-      <p className="text-xs text-muted">The radicals and other parts the character is made of, main ones first, under the board. Fewer show as a character gets harder.</p>
-      <h3 className="mt-1 border-t border-line pt-3 text-sm font-bold">Getting harder and mastering</h3>
-      <Choice legend="Each character gets harder after" value={String(practice.fadeOver)} options={FADE_OPTIONS} onChange={n=>setPractice({fadeOver:Number(n) as FadeOver})}/>
-      <p className="text-xs text-muted">{practice.fadeOver?`Each fully right card makes the next one harder. The outline and stroke hints fade into a blurry fog and lose their shape, and the wrong answers for meaning and pronunciation get closer to the right one, like other tones or similar sounds. After ${practice.fadeOver} right in a row the hints are gone and every wrong answer is a near miss. A miss starts the character over.`:'Hints stay clear and wrong answers stay random.'}</p>
-      <Choice legend="Mastered after this many right at the hardest level" value={String(practice.retireAfter)} options={MASTERY_OPTIONS} onChange={n=>setPractice({retireAfter:Number(n) as RetireAfter})}/>
-      <p className="text-xs text-muted">{practice.retireAfter?`Right means no wrong strokes, no hints and every question right first time. ${practice.fadeOver?'Only cards with the hints fully gone count. ':''}Mastered characters stop coming up in Practice. Progress lists them and can bring them back.`:'Characters keep coming up however well you know them.'}</p>
-    </section>
-    <section aria-labelledby="appearance-heading" className="mt-4 grid gap-3 rounded border border-line-strong bg-panel p-3 sm:p-4">
-      <div className="flex items-center gap-3"><h2 id="appearance-heading" className="flex-1 font-bold">Appearance</h2><TextSizeToggle /><ThemeToggle /></div>
-      <Choice legend="Answer text size" value={appearance.answerSize} options={ANSWER_SIZES} onChange={answerSize=>setAppearance({answerSize})}/>
-      <Choice legend="Number of answers" value={String(appearance.answerCount)} options={ANSWER_COUNTS.map(n=>({value:String(n),label:String(n)}))} onChange={n=>setAppearance({answerCount:Number(n) as AnswerCount})}/>
-    </section>
+    <Section id="app" title="App and account">
+      <div className="flex items-center gap-3">
+        <Avatar user={user} size={36} /><span className="min-w-0 flex-1 truncate font-bold">{user?.login ?? 'On this device'}</span>
+        <Button iconOnly aria-label={user ? 'Sign out' : 'Sign in'} title={user ? 'Sign out' : 'Sign in'} onClick={user ? signOut : signIn}><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M10 4H4v16h6M10 12h11m-4-4 4 4-4 4" /></svg></Button>
+      </div>
+      {user && <details className="rounded border border-line p-3"><summary className="cursor-pointer font-bold">Account</summary><ProfilePage app={app} showThemeToggle={false} /></details>}
+      <nav aria-label="More" className="grid gap-2">
+        <Go href="/packs" label="Packs" detail="Study sets, filters, saved selections and recent practice" navigate={navigate}/>
+        <Go href="/about" label="About" detail="How it works, backup and credits" navigate={navigate}/>
+      </nav>
+    </Section>
     <OfflineStatus/>
     <AppUpdates/>
+    </div>
   </div>
+}
+
+const BOX='grid gap-3 rounded border border-line-strong bg-panel p-3 sm:p-4'
+function Section({id,title,note,children}:{id:string;title:string;note?:string;children:React.ReactNode}) {
+  return <section aria-labelledby={`${id}-heading`} className={BOX}>
+    <div><h2 id={`${id}-heading`} className="scroll-mt-14 text-lg font-bold">{title}</h2>{note&&<p className="text-sm text-muted">{note}</p>}</div>
+    {children}
+  </section>
+}
+function Toggle({label,checked,onChange}:{label:string;checked:boolean;onChange:()=>void}) {
+  return <label className="flex min-h-9 items-center justify-between gap-3 text-sm"><span>{label}</span><input type="checkbox" className="h-5 w-5 accent-accent" checked={checked} onChange={onChange}/></label>
 }
 
 // FreeAppStore update practice (#19): check for and activate updates here; the gear shows a dot when one is ready.
 function AppUpdates() {
   const ref=useRef<HTMLDivElement>(null)
   useEffect(()=>ref.current?mountPwaUpdates(ref.current):undefined,[])
-  return <div ref={ref} data-testid="app-updates" className="mt-4"/>
+  return <div ref={ref} data-testid="app-updates"/>
 }

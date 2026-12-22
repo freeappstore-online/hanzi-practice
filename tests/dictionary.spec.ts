@@ -3,7 +3,7 @@ import {test,expect} from '@playwright/test'
 // The sound and dictionary buttons sit in the one row under the card, and the dictionary works offline from the bundled file.
 test('the button row fits one line on a small phone, with sound and dictionary in it',async({page})=>{
   await page.setViewportSize({width:320,height:568});await page.goto('/')
-  const names=['Play sound','Show next stroke','Start this card again','Skip to next character','Dictionary','Card options']
+  const names=['Play sound','Show next stroke','Start this card again','Skip to next character','Dictionary']
   const tops=new Set<number>()
   for(const name of names){const box=(await page.getByRole('button',{name,exact:true}).boundingBox())!;tops.add(Math.round(box.y));expect(box.x+box.width).toBeLessThanOrEqual(320)}
   expect(tops.size).toBe(1)

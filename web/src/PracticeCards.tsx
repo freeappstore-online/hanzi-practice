@@ -41,7 +41,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   stats:StudyStats;onCharacterComplete:(a:Attempt)=>void;onReviewEvent:(e:ReviewEvent)=>void
 }) {
   const recent=useRef<string[]>(readRecent())
-  const [saved,setOptions]=usePracticeOptions()
+  const [saved]=usePracticeOptions()
   const options=cardOptions(saved),english=options.direction==='english'
   const [item,setItem]=useState<StudyItem>(()=>pick(stats,recent.current,options.retireAfter))
   const cardStats=useCardStats()
@@ -149,7 +149,8 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   // A guessed item stays hidden until its own question has been answered, in the chosen order.
   const order=roundOrder(options)
   const hidden=(f:'meaning'|'pinyin')=>options[f]&&phase!=='done'&&(drawing||order.indexOf(f)>=order.indexOf(phase as 'meaning'|'pinyin'))
-  const hideMeaning=hidden('meaning'),hidePinyin=hidden('pinyin')
+  // During the pronunciation question the meaning above the board is hidden too, unless Settings shows it.
+  const hideMeaning=hidden('meaning')||(!english&&phase==='pinyin'&&!options.meaningOnPinyin),hidePinyin=hidden('pinyin')
   // The outer card has no frame (more room for the answers); the drawing box turns green or red instead.
   const tone=result==='correct'?'border-success bg-success-soft ring-2 ring-success':result==='wrong'?'border-danger bg-danger-soft ring-2 ring-danger':'border-line bg-paper'
   const question=phase==='meaning'?'What does it mean?':phase==='pinyin'?(english?'Which tone?':'How is it pronounced?'):''
@@ -179,11 +180,11 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
       {question
         ?<AnswerGrid gridRef={answersRef} label={question} choice={choice} count={appearance.answerCount} pinyin={phase==='pinyin'} textClass={phase==='pinyin'?answerText[appearance.answerSize].pinyin:answerText[appearance.answerSize].meaning} onAnswer={answer}/>
         :<DrawFooter minHeight={asks?reserve||estimate:undefined} text={item.text} finished={phase==='done'||result==='correct'} missed={missed.current} strokes={strokes} mistakes={mistakes} fade={fade}
-          parts={drawing?partsOf(item.text).slice(0,partsToShow(options.parts,fade.fraction)):[]}/>}
+          parts={drawing?partsOf(item.text).slice(0,partsToShow(options.parts,fade.fraction)):[]} partsSize={options.partsSize} partsMeaning={options.partsMeaning}/>}
     </div>
     {dictionary&&<DictionaryPopup text={item.text} pinyin={item.pinyin} onClose={()=>setDictionary(false)}/>}
     {failed&&<p role="alert" className="text-center text-sm text-danger">Couldn't load this character. <button className="underline" onClick={()=>setRound(n=>n+1)}>Retry</button></p>}
-    <CardToolbar saved={saved} setOptions={setOptions} answerCount={appearance.answerCount} english={english}
+    <CardToolbar
       canPlay={!english||phase==='done'||!!choice.picked} canHint={drawing} onPlay={()=>play()} onHint={hint} onRestart={()=>setRound(n=>n+1)} onSkip={skip} onDictionary={openDictionary}/>
   </div>
 }
