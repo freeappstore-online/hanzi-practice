@@ -50,12 +50,13 @@ export function StudyProgress({progress,stats,practice,selectStatus}:{progress:P
     <ul aria-label="Characters" data-testid="character-stats" className="min-h-0 flex-1 overflow-y-auto overflow-x-hidden overscroll-contain rounded border border-line bg-panel">
       {sorted.map(r=><li key={r.item.id} data-testid={`stats-${r.item.text}`} className="flex items-center gap-2 border-b border-line pr-2 last:border-b-0">
         <button type="button" aria-label={`Practice ${r.item.text}`} className="flex min-w-0 flex-1 items-center gap-3 px-3 py-1.5 text-left hover:bg-paper-deep" onClick={()=>practice([r.item],lastMode.get(r.item.text)??'guided')}>
-          <span className="w-9 shrink-0 text-center text-3xl leading-none" lang="zh-Hans">{r.item.text}</span>
-          <span className="min-w-0 flex-1"><span className="block truncate text-sm font-semibold">{r.item.pinyin}</span><span className="block truncate text-xs text-muted">{r.item.meaning}</span></span>
-          {r.total===0?<span className="shrink-0 text-xs text-muted">{r.seen?'seen':'new'}</span>:<span className="flex shrink-0 items-center gap-2">
-            <span className="h-1.5 w-12 overflow-hidden rounded-full bg-line sm:w-16" aria-hidden="true"><span className="block h-full rounded-full" style={{width:`${r.pct}%`,background:tone(r.pct)}}/></span>
-            <span className="w-9 text-right text-xs font-semibold" style={{color:tone(r.pct)}}>{r.pct}%</span>
-            <span className="w-10 text-right text-[0.65rem] text-muted">{r.correct}/{r.total}</span>
+          <span className="min-w-9 shrink-0 text-center text-3xl leading-none" lang="zh-Hans">{r.item.text}</span>
+          {/* The bar sits under the name and the two numbers stack, so at a large text size nothing lands on top of anything else. */}
+          <span data-testid="stats-name" className="min-w-0 flex-1"><span className="block truncate text-sm font-semibold">{r.item.pinyin}</span><span className="block truncate text-xs text-muted">{r.item.meaning}</span>
+            {r.total>0&&<span className="mt-1 block h-1 w-full max-w-24 overflow-hidden rounded-full bg-line" aria-hidden="true"><span className="block h-full rounded-full" style={{width:`${r.pct}%`,background:tone(r.pct)}}/></span>}</span>
+          {r.total===0?<span data-testid="stats-values" className="shrink-0 text-xs text-muted">{r.seen?'seen':'new'}</span>:<span data-testid="stats-values" className="flex shrink-0 flex-col items-end leading-tight">
+            <span className="whitespace-nowrap text-xs font-semibold" style={{color:tone(r.pct)}}>{r.pct}%</span>
+            <span className="whitespace-nowrap text-[0.65rem] text-muted">{r.correct}/{r.total}</span>
           </span>}
         </button>
         {r.retired&&<button type="button" aria-label={`Bring back ${r.item.text}`} title="Mastered: bring back into Practice" className="shrink-0 rounded-full border border-success px-2 py-0.5 text-[0.65rem] font-semibold text-success" onClick={()=>unretire([r.item.text])}>Mastered ↺</button>}

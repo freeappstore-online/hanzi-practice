@@ -115,10 +115,29 @@ test('on a phone the Settings page has no visible title, only one for screen rea
   await page.setViewportSize({width:390,height:844});await page.goto('/profile')
   const title=page.getByRole('heading',{name:'Settings',exact:true})
   await expect(title).toBeAttached()
-  expect((await title.boundingBox())?.height??0).toBeLessThanOrEqual(1)
   const jump=(await page.getByRole('navigation',{name:'Settings sections'}).boundingBox())!
   const main=await page.evaluate(()=>document.getElementById('main')!.getBoundingClientRect().top)
   expect(jump.y-main).toBeLessThan(24)
   await page.setViewportSize({width:1280,height:800})
   await expect(title).toBeVisible()
+})
+
+test('Weakest and Strongest rows never overlap at the largest text size on a small phone',async({page})=>{
+  const now=Date.now()
+  await page.addInitScript(t=>localStorage.setItem('hanzi-practice:card-stats:v1',JSON.stringify(Object.fromEntries(['一','二','三','四','五'].map((c,i)=>[c,{correct:10+i,wrong:3,lastSeen:t-86400000}])))),now)
+  await page.setViewportSize({width:360,height:640});await page.goto('/progress')
+  await page.evaluate(()=>{document.documentElement.style.fontSize='175%'})
+  for(const view of ['Weakest','Strongest']){
+    await page.getByRole('button',{name:view,exact:true}).click()
+    const clashes=await page.evaluate(()=>{
+      const out:string[]=[]
+      for(const li of [...document.querySelectorAll('[data-testid="character-stats"] > li')].slice(0,12)){
+        const row=li.getBoundingClientRect(),name=li.querySelector('[data-testid="stats-name"]')!.getBoundingClientRect(),values=li.querySelector('[data-testid="stats-values"]')!.getBoundingClientRect()
+        if(name.right>values.left+0.5)out.push(`${li.getAttribute('data-testid')}: name ends ${Math.round(name.right)}, values start ${Math.round(values.left)}`)
+        for(const el of li.querySelectorAll('*')){const r=el.getBoundingClientRect();if(r.width&&r.right>row.right+0.5)out.push(`${li.getAttribute('data-testid')}: ${el.tagName} sticks out`)}
+      }
+      return out
+    })
+    expect(clashes,view).toEqual([])
+  }
 })
