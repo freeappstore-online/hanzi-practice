@@ -308,9 +308,10 @@ a:focus-visible {
  * the toast region beside it must stay position: fixed, or it becomes a flex item and leaves a gap at the bottom.
  */
 html, body { height: 100%; overflow: hidden; }
-/* Pinned to all four screen edges rather than sized with 100dvh: in an installed app on iPhone, 100dvh can
- * stop short of the bottom edge and leave an empty band under the status bar. */
-#root { position: fixed; inset: 0; height: auto; min-height: 0; box-sizing: border-box; display: flex; flex-direction: column; }
+/* Pinned to the top of the screen rather than sized with 100dvh: in an installed app on iPhone, 100dvh and
+ * the window can stop short of the bottom edge and leave an empty band under the status bar. There
+ * --app-height (app-height.ts) is the screen's own height; elsewhere it is the window's. */
+#root { position: fixed; top: 0; left: 0; right: 0; height: var(--app-height, 100%); min-height: 0; box-sizing: border-box; display: flex; flex-direction: column; }
 #root > div:first-child { flex: 1 1 auto; min-height: 0; overflow: hidden; }
 #root > div:first-child { position: relative; }
 #root .fas-main { position: relative; min-height: 0; min-width: 0; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; }

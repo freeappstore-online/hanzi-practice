@@ -13,7 +13,7 @@ import type { ReviewEvent } from './review'
 import { isRetired, readCardStats, recordCardResult, unretire, useCardStats } from './card-stats'
 import { RECENT_LIMIT, learningOrder, pickCard, readRecent, saveRecent } from './progression'
 import { setPracticeBusy } from './busy'
-import { MAX_FADE, faded, hintFade } from './hint-fade'
+import { MAX_FADE, applyFog, clearHintFog, faded, hintFade } from './hint-fade'
 import { useFitAnswers } from './fit-answers'
 
 /**
@@ -138,10 +138,12 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
       outlineColor:faded(css.getPropertyValue(document.documentElement.dataset.theme==='dark'?'--muted':'--accent-soft'),fade.outline),
       charDataLoader:loadCharacterData,strokeAnimationSpeed:1,delayBetweenStrokes:250})
     writer.current=w
-    const resize=new ResizeObserver(()=>{const s=target.clientWidth;if(s)w.updateDimensions({width:s,height:s,padding:20})})
+    const seed=Math.floor(Math.random()*1000)
+    const resize=new ResizeObserver(()=>{const s=target.clientWidth;if(s){w.updateDimensions({width:s,height:s,padding:20});applyFog(target,fade,seed)}})
     resize.observe(target)
     void w.setCharacter(item.text).then(()=>w.getCharacterData()).then(data=>{
       if(canceled)return
+      applyFog(target,fade,seed)
       setStrokes({done:0,total:data.strokes.length})
       const check=PRECISION[live.current.options.precision]
       void w.quiz({leniency:check.leniency,showHintAfterMisses:check.hintAfter+fade.extraMisses,highlightOnComplete:true,
@@ -152,7 +154,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
           setMistakes(d.totalMistakes);setResult('wrong');live.current.onReviewEvent(attempt.current)
           clearTimeout(flashTimer.current);flashTimer.current=setTimeout(()=>setResult(r=>r==='wrong'?null:r),450)
         },
-        onCorrectStroke:d=>{if(!canceled)setStrokes(s=>({...s,done:d.strokeNum+1}))},
+        onCorrectStroke:d=>{if(canceled)return;if(!d.strokesRemaining)clearHintFog(target);setStrokes(s=>({...s,done:d.strokeNum+1}))},
         onComplete:d=>{
           if(canceled||!attempt.current)return
           const done={...attempt.current,mistakes:d.totalMistakes,hints:hints.current,completed:true,at:new Date().toISOString()}

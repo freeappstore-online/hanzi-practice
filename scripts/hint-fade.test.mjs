@@ -6,10 +6,14 @@ import { parseCardStats } from '../web/src/card-stats.ts'
 test('hints get fainter with each right drawing in a row, up to the last step', () => {
   assert.equal(hintFade(undefined).level, 0)
   assert.equal(hintFade(0).hint, 1)
+  assert.equal(hintFade(0).blur, 0)
+  assert.equal(hintFade(0).warp, 0)
   for (let i = 1; i < FADE_STEPS.length; i++) {
     assert.ok(FADE_STEPS[i].hint < FADE_STEPS[i - 1].hint)
     assert.ok(FADE_STEPS[i].outline < FADE_STEPS[i - 1].outline)
     assert.ok(FADE_STEPS[i].extraMisses > FADE_STEPS[i - 1].extraMisses)
+    assert.ok(FADE_STEPS[i].blur > FADE_STEPS[i - 1].blur)
+    assert.ok(FADE_STEPS[i].warp > FADE_STEPS[i - 1].warp)
   }
   assert.equal(hintFade(50).level, MAX_FADE)
   assert.equal(hintFade(3, false).level, 0)

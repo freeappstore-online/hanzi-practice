@@ -36,6 +36,11 @@ test('a character drawn right three times in a row has fainter hints, and one mo
   const c=await seedRun(page)
   await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-hint-fade','3')
   await expect(page.getByText(/hints ●○○○/)).toBeVisible()
+  // The outline and hint layers are fogged: warped by noise, then blurred; the drawn strokes stay sharp.
+  const board=page.getByRole('img',{name:/Draw the character/})
+  await expect(board.locator('svg defs[data-fog] feGaussianBlur')).toHaveAttribute('stdDeviation','40')
+  await expect(board.locator('svg defs[data-fog] feDisplacementMap')).toHaveAttribute('scale','240')
+  expect(await board.evaluate(el=>[...el.querySelector('svg > g')!.children].map(g=>g.getAttribute('filter')?'fog':'sharp'))).toEqual(['fog','sharp','fog'])
   await drawOnCard(page)
   await expect.poll(()=>run(page,c)).toBe(4)
 })
@@ -45,6 +50,7 @@ test('turning off fading hints shows them at full strength',async({page})=>{
   await seedRun(page)
   await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-hint-fade','0')
   await expect(page.getByText(/hints [●○]/)).toHaveCount(0)
+  await expect(page.locator('svg defs[data-fog]')).toHaveCount(0)
 })
 
 test('a hint sets the right-in-a-row count back to 0',async({page})=>{
