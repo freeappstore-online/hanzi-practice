@@ -119,9 +119,10 @@ test('by default the word plays once when the card appears and not after drawing
   await spyAudio(page);await page.setViewportSize({width:390,height:844});await page.goto('/')
   await expect.poll(()=>played(page)).toBe(1)
   await drawOnCard(page,'一')
-  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-drawn','1')
+  // Nothing plays after drawing; the next card plays its own word once as it appears.
+  await expect(page.getByTestId('practice-screen')).not.toHaveAttribute('data-character','一')
   await page.waitForTimeout(400)
-  expect(await played(page)).toBe(1)
+  expect(await played(page)).toBe(2)
 })
 test('pronunciation can be asked first and the word can wait until the meaning is shown',async({page})=>{
   await spyAudio(page)

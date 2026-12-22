@@ -37,7 +37,7 @@ async function seedRun(page:Page,count=3) {
 test('a character right three times in a row has fainter hints, and one more right card fades them further',async({page})=>{
   const c=await seedRun(page)
   await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-hint-fade','3')
-  await expect(page.getByText(/level ●●●○○/)).toBeVisible()
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-hardest','false')
   // The outline and hint layers are fogged: warped by noise, then blurred; the drawn strokes stay sharp.
   const board=page.getByRole('img',{name:/Draw the character/})
   await expect(board.locator('svg defs[data-fog] feGaussianBlur')).toHaveAttribute('stdDeviation','36')
@@ -52,7 +52,7 @@ test('a character right three times in a row has fainter hints, and one more rig
 test('at the hardest level the hints are gone, and a right card counts toward mastery',async({page})=>{
   const c=await seedRun(page,5)
   await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-hint-fade','5')
-  await expect(page.getByText(/· hardest/)).toBeVisible()
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-hardest','true')
   const board=page.getByRole('img',{name:/Draw the character/})
   await expect(board.locator('svg defs[data-fog] feGaussianBlur')).toHaveAttribute('stdDeviation','60')
   await drawOnCard(page)
@@ -63,7 +63,7 @@ test('fewer steps make a character harder sooner',async({page})=>{
   await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({fadeOver:3})))
   await seedRun(page)
   await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-hint-fade','3')
-  await expect(page.getByText(/· hardest/)).toBeVisible()
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-hardest','true')
 })
 
 test('turning off fading hints shows them at full strength',async({page})=>{
