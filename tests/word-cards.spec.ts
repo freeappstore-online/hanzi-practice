@@ -19,6 +19,23 @@ async function drawOn(page:Page,index:number,character:string) {
   }
 }
 
+test('on a phone on its side the two boards of a word sit side by side, beside the toolbar',async({page})=>{
+  await page.setViewportSize({width:844,height:390})
+  await page.goto('/')
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-character','学生')
+  const boards=page.getByTestId('board')
+  await expect(boards).toHaveCount(2)
+  const [left,right]=[(await boards.nth(0).boundingBox())!,(await boards.nth(1).boundingBox())!]
+  expect(Math.abs(left.y-right.y)).toBeLessThan(1)
+  expect(right.x).toBeGreaterThanOrEqual(left.x+left.width)
+  expect(left.width).toBeGreaterThan(150)
+  expect(left.y+left.height).toBeLessThanOrEqual(390)
+  const toolbar=(await page.getByRole('button',{name:'Dictionary'}).boundingBox())!
+  expect(toolbar.x).toBeGreaterThanOrEqual(right.x+right.width)
+  expect(await page.evaluate(()=>document.scrollingElement!.scrollHeight<=innerHeight+1)).toBe(true)
+  await drawOn(page,0,'学')
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-part','1')
+})
 test('a word added from the dictionary is drawn on two stacked boards, first character then second',async({page})=>{
   await page.setViewportSize({width:390,height:844})
   await page.goto('/')

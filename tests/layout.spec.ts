@@ -54,7 +54,7 @@ async function drawOnCard(page:import('@playwright/test').Page,character:string)
   }
 }
 const noVerticalScroll=(page:import('@playwright/test').Page)=>page.evaluate(()=>document.documentElement.scrollHeight<=innerHeight+1&&document.body.scrollHeight<=innerHeight+1)
-for(const size of [{width:390,height:844},{width:360,height:640},{width:1280,height:800}]){
+for(const size of [{width:390,height:844},{width:360,height:640},{width:1280,height:800},{width:844,height:390},{width:667,height:375}]){
   for(const answerCount of [2,3,4]){
     test(`${answerCount} extra-large answers fit without scrolling at ${size.width}x${size.height}`,async({page})=>{
       await page.addInitScript(count=>{
@@ -75,6 +75,31 @@ for(const size of [{width:390,height:844},{width:360,height:640},{width:1280,hei
       await page.screenshot({path:`/tmp/hanzi-answers-${answerCount}-${size.width}x${size.height}.png`})
     })
   }
+}
+// A phone on its side: the board is on the left at full height and the answers sit beside it.
+for(const size of [{width:844,height:390},{width:667,height:375},{width:932,height:430}]){
+  test(`landscape puts the board beside the answers at ${size.width}x${size.height}`,async({page})=>{
+    await page.addInitScript(()=>{localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({outline:true,meaning:true,pinyin:false}))})
+    await page.setViewportSize(size);await page.goto('/')
+    const board=page.getByTestId('board')
+    await expect(board).toHaveCount(1)
+    const drawBox=(await board.boundingBox())!
+    expect(drawBox.height).toBeGreaterThan(size.height*0.45)
+    expect(drawBox.y+drawBox.height).toBeLessThanOrEqual(size.height)
+    expect(await noVerticalScroll(page)).toBe(true)
+    await drawOnCard(page,'一')
+    const group=page.getByRole('group',{name:'What does it mean?'})
+    await expect(group).toBeVisible()
+    const box=(await board.boundingBox())!,answers=(await group.boundingBox())!
+    // The board keeps its size when the answers come, and the answers are to its right.
+    expect(Math.abs(box.width-drawBox.width)).toBeLessThan(2)
+    expect(answers.x).toBeGreaterThanOrEqual(box.x+box.width)
+    expect(answers.y+answers.height).toBeLessThanOrEqual(size.height)
+    await expect(page.getByRole('button',{name:'Dictionary'})).toBeInViewport({ratio:1})
+    expect(await noVerticalScroll(page)).toBe(true)
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+    await page.screenshot({path:`/tmp/hanzi-landscape-${size.width}x${size.height}.png`})
+  })
 }
 // On a phone the card and its answers keep their padding small, so the meanings get the width.
 for(const width of [375,390,430]){

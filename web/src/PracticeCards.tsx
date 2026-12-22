@@ -206,15 +206,18 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
     <p className="text-sm text-muted">Each one has been right {options.retireAfter} time{options.retireAfter>1?'s':''} at its hardest level. Bring them back, or change this in Settings.</p>
     <Button onClick={()=>{unretire(retired.map(i=>i.text));setItem(pick(stats,[],0,options.words));setRound(r=>r+1)}}>Bring them all back</Button>
   </div>
-  return <div ref={rootRef} data-testid="practice-screen" data-character={item.text} data-viewport={viewport} data-precision={options.precision} data-hint-fade={fade.level} data-hardest={fade.fraction>=1} data-phase={phase} data-strokes={`${strokes.done}/${strokes.total}`} data-part={part} data-drawn={drawn} className="mx-auto flex w-full min-w-0 max-w-md flex-col gap-2">
+  return <div ref={rootRef} data-testid="practice-screen" data-character={item.text} data-viewport={viewport} data-precision={options.precision} data-hint-fade={fade.level} data-hardest={fade.fraction>=1} data-phase={phase} data-strokes={`${strokes.done}/${strokes.total}`} data-part={part} data-drawn={drawn} className="mx-auto flex w-full min-w-0 max-w-md flex-col gap-2 short:grid short:max-w-none short:grid-cols-[auto_minmax(0,1fr)] short:grid-rows-[auto_minmax(0,1fr)_auto_auto] short:items-center short:gap-x-4">
     <h1 className="sr-only">Practice</h1>
     <p className="sr-only" aria-live="polite">{score.cards} done, {score.clean} clean, streak {score.streak}</p>
-    <div data-testid="practice-card" className="flex w-full min-w-0 flex-col items-center gap-1 text-center sm:gap-1.5">
+    <div data-testid="practice-card" className="flex w-full min-w-0 flex-col items-center gap-1 text-center sm:gap-1.5 short:contents">
       {/* Pinyin as text only; the sound button is in the row below (more room for the board and answers). */}
       {/* A hidden line takes no room, so the board gets it. */}
-      {showPinyin&&<p data-testid="card-pinyin" className="display-font text-2xl leading-none text-ink">{item.pinyin}</p>}
-      {showMeaning&&<p data-testid="card-meaning" className={`max-w-full break-words ${english?'text-lg font-semibold text-ink':'text-sm text-muted'}`}>{item.meaning}</p>}
-      <div ref={boardRef} data-testid="boards" data-boards={chars.length} className="flex w-full flex-col items-center gap-2">
+      {/* On a phone on its side the board is on the left and the rest stacks on the right. */}
+      {(showPinyin||showMeaning)&&<div className="flex w-full min-w-0 flex-col items-center gap-1 text-center sm:gap-1.5 short:col-start-2 short:row-start-1">
+        {showPinyin&&<p data-testid="card-pinyin" className="display-font text-2xl leading-none text-ink">{item.pinyin}</p>}
+        {showMeaning&&<p data-testid="card-meaning" className={`max-w-full break-words ${english?'text-lg font-semibold text-ink':'text-sm text-muted'}`}>{item.meaning}</p>}
+      </div>}
+      <div ref={boardRef} data-testid="boards" data-boards={chars.length} className="flex w-full flex-col items-center gap-2 short:col-start-1 short:row-span-4 short:row-start-1 short:w-auto short:flex-row">
         {chars.map((_,i)=>{
           const active=drawing&&i===part
           // A wrong stroke flashes the board being drawn; a word's waiting board is dimmed.
@@ -225,14 +228,14 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
           </div>
         })}
       </div>
-      {question
+      <div className="w-full min-w-0 short:col-start-2 short:row-start-2 short:self-center">{question
         ?<AnswerGrid gridRef={answersRef} label={question} choice={choice} count={appearance.answerCount} pinyin={phase==='pinyin'} textClass={phase==='pinyin'?answerText[appearance.answerSize].pinyin:answerText[appearance.answerSize].meaning} onAnswer={answer}/>
-        :<DrawFooter parts={drawing?partsOf(chars[part]??item.text).slice(0,partsToShow(options.parts,fade.fraction)):[]} partsSize={options.partsSize} partsMeaning={options.partsMeaning}/>}
+        :<DrawFooter parts={drawing?partsOf(chars[part]??item.text).slice(0,partsToShow(options.parts,fade.fraction)):[]} partsSize={options.partsSize} partsMeaning={options.partsMeaning}/>}</div>
     </div>
     <audio ref={player} preload="none"/>
     {dictionary&&<DictionaryPopup text={item.text} pinyin={item.pinyin} stats={stats} onClose={()=>setDictionary(false)}/>}
-    {failed&&<p role="alert" className="text-center text-sm text-danger">Couldn't load this character. <button className="underline" onClick={()=>setRound(n=>n+1)}>Retry</button></p>}
-    <CardToolbar
-      canPlay={!english||phase==='done'||!!choice.picked} canHint={drawing} onPlay={()=>play()} onHint={hint} onRestart={()=>setRound(n=>n+1)} onSkip={skip} onDictionary={openDictionary}/>
+    {failed&&<p role="alert" className="text-center text-sm text-danger short:col-start-2 short:row-start-4">Couldn't load this character. <button className="underline" onClick={()=>setRound(n=>n+1)}>Retry</button></p>}
+    <div className="short:col-start-2 short:row-start-3"><CardToolbar
+      canPlay={!english||phase==='done'||!!choice.picked} canHint={drawing} onPlay={()=>play()} onHint={hint} onRestart={()=>setRound(n=>n+1)} onSkip={skip} onDictionary={openDictionary}/></div>
   </div>
 }

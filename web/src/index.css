@@ -1,4 +1,6 @@
 @import "tailwindcss";
+/* A phone on its side: the practice card puts the board beside the answers. Keep in step with SHORT in board-fit.ts. */
+@custom-variant short (@media (orientation: landscape) and (max-height: 540px));
 /* Relative to web/src; pnpm installs the SDK under web/node_modules. */
 @source "../node_modules/@freeappstore/sdk/dist";
 @source "../../node_modules/@freeappstore/sdk/dist";
