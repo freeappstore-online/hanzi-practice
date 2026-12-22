@@ -31,7 +31,7 @@ test('settings icon opens a compact profile; source order persists and changes o
   await openLibrary(page)
   await page.getByRole('link',{name:'Settings',exact:true}).click()
   await expect(page).toHaveURL(/\/profile$/)
-  await expect(page.getByRole('heading',{name:'Settings',exact:true})).toBeVisible()
+  await expect(page.getByRole('heading',{name:'Settings',exact:true})).toBeAttached()
   await expect(page.getByRole('button',{name:'Sign in',exact:true})).toBeVisible()
   const order=page.getByRole('list',{name:'Audio fallback order'})
   expect(await order.locator('li').evaluateAll(rows=>rows.map(row=>row.getAttribute('data-source')))).toEqual(['recordings','kokoro','browser'])

@@ -28,7 +28,7 @@ test('after one online visit every screen and a practice card work offline, with
   await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller)).toBe(true)
 
   await context.setOffline(true);await page.reload()
-  await expect(page.getByRole('heading',{name:'Settings',exact:true})).toBeVisible()
+  await expect(page.getByRole('heading',{name:'Settings',exact:true})).toBeAttached()
   await expect(offline).toHaveAttribute('data-state','ready')
   // The brand fonts come from the app itself.
   // Loading each one offline only works if it was saved with the app.

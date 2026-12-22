@@ -52,7 +52,8 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
   const sections:[string,string][]=[['practice','Practice'],['drawing','Drawing'],['harder','Harder'],['appearance','Look'],['audio','Sound'],['app','App']]
   const jump=(id:string)=>document.getElementById(`${id}-heading`)?.scrollIntoView({behavior:'smooth',block:'start'})
   return <div className="mx-auto w-full min-w-0 max-w-xl pb-6">
-    <PageHeader title="Settings" />
+    {/* On a phone the title is only for screen readers; the bottom bar already says Settings. */}
+    <div className="max-sm:sr-only short:sr-only"><PageHeader title="Settings" /></div>
     {/* One short row of six equal buttons in pixels, not rem, so it stays small at a large text size. */}
     <nav aria-label="Settings sections" className="sticky top-0 z-10 -mx-1 mb-3 grid min-w-0 grid-cols-6 gap-[4px] bg-paper px-[4px] py-[4px]">
       {sections.map(([id,label])=><button key={id} type="button" onClick={()=>jump(id)} className="h-[32px] min-w-0 overflow-hidden text-ellipsis whitespace-nowrap rounded-full border border-line-strong bg-panel px-[2px] text-[12px] font-bold leading-none hover:bg-paper-deep">{label}</button>)}

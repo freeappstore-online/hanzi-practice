@@ -110,3 +110,15 @@ test('the Settings jump row stays one short row at the largest text size',async(
   expect(box.height).toBeLessThanOrEqual(44)
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
 })
+
+test('on a phone the Settings page has no visible title, only one for screen readers',async({page})=>{
+  await page.setViewportSize({width:390,height:844});await page.goto('/profile')
+  const title=page.getByRole('heading',{name:'Settings',exact:true})
+  await expect(title).toBeAttached()
+  expect((await title.boundingBox())?.height??0).toBeLessThanOrEqual(1)
+  const jump=(await page.getByRole('navigation',{name:'Settings sections'}).boundingBox())!
+  const main=await page.evaluate(()=>document.getElementById('main')!.getBoundingClientRect().top)
+  expect(jump.y-main).toBeLessThan(24)
+  await page.setViewportSize({width:1280,height:800})
+  await expect(title).toBeVisible()
+})
