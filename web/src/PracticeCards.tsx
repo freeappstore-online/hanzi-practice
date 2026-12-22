@@ -65,9 +65,9 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
   const retired=options.retireAfter?CHARS.filter(i=>isRetired(cardStats,i.text,options.retireAfter)):[]
   const allRetired=retired.length===CHARS.length
   const [appearance]=useAppearance()
-  const rootRef=useRef<HTMLDivElement>(null),boardRef=useRef<HTMLDivElement>(null),node=useRef<HTMLDivElement>(null),node2=useRef<HTMLDivElement>(null),answersRef=useRef<HTMLDivElement>(null)
+  const rootRef=useRef<HTMLDivElement>(null),boardRef=useRef<HTMLDivElement>(null),node=useRef<HTMLDivElement>(null),node2=useRef<HTMLDivElement>(null),answersRef=useRef<HTMLDivElement>(null),spacerRef=useRef<HTMLDivElement>(null)
   // A two-character word stacks its two boards, one above the other.
-  const {boardSize,viewport}=useBoardFit(rootRef,boardRef,{count:chars.length,gap:8})
+  const {boardSize,viewport}=useBoardFit(rootRef,boardRef,{count:chars.length,gap:8,spacerRef})
   const [round,setRound]=useState(0)
   const [phase,setPhase]=useState<Phase>('draw')
   const [result,setResult]=useState<Result>(null)
@@ -206,7 +206,7 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
     <p className="text-sm text-muted">Each one has been right {options.retireAfter} time{options.retireAfter>1?'s':''} at its hardest level. Bring them back, or change this in Settings.</p>
     <Button onClick={()=>{unretire(retired.map(i=>i.text));setItem(pick(stats,[],0,options.words));setRound(r=>r+1)}}>Bring them all back</Button>
   </div>
-  return <div ref={rootRef} data-testid="practice-screen" data-character={item.text} data-viewport={viewport} data-precision={options.precision} data-hint-fade={fade.level} data-hardest={fade.fraction>=1} data-phase={phase} data-strokes={`${strokes.done}/${strokes.total}`} data-part={part} data-drawn={drawn} className="mx-auto flex w-full min-w-0 max-w-md flex-col gap-2 short:grid short:max-w-none short:grid-cols-[auto_minmax(0,1fr)] short:grid-rows-[auto_minmax(0,1fr)_auto_auto] short:items-center short:gap-x-4">
+  return <div ref={rootRef} data-testid="practice-screen" data-character={item.text} data-viewport={viewport} data-precision={options.precision} data-hint-fade={fade.level} data-hardest={fade.fraction>=1} data-phase={phase} data-strokes={`${strokes.done}/${strokes.total}`} data-part={part} data-drawn={drawn} className="mx-auto flex w-full min-w-0 max-w-md flex-1 flex-col gap-2 short:grid short:max-w-none short:grid-cols-[auto_minmax(0,1fr)] short:grid-rows-[auto_minmax(0,1fr)_auto_auto] short:items-center short:gap-x-4">
     <h1 className="sr-only">Practice</h1>
     <p className="sr-only" aria-live="polite">{score.cards} done, {score.clean} clean, streak {score.streak}</p>
     <div data-testid="practice-card" className="flex w-full min-w-0 flex-col items-center gap-1 text-center sm:gap-1.5 short:contents">
@@ -235,7 +235,9 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
     <audio ref={player} preload="none"/>
     {dictionary&&<DictionaryPopup text={item.text} pinyin={item.pinyin} stats={stats} onClose={()=>setDictionary(false)}/>}
     {failed&&<p role="alert" className="text-center text-sm text-danger short:col-start-2 short:row-start-4">Couldn't load this character. <button className="underline" onClick={()=>setRound(n=>n+1)}>Retry</button></p>}
-    <div className="short:col-start-2 short:row-start-3"><CardToolbar
+    {/* Keeps the button row at the bottom on every screen, drawing included, when the board can't use all the height. */}
+    <div ref={spacerRef} aria-hidden="true" className="min-h-0 flex-1 short:hidden"/>
+    <div data-testid="card-toolbar" className="short:col-start-2 short:row-start-3"><CardToolbar
       canPlay={!english||phase==='done'||!!choice.picked} canHint={drawing} onPlay={()=>play()} onHint={hint} onRestart={()=>setRound(n=>n+1)} onSkip={skip} onDictionary={openDictionary}/></div>
   </div>
 }

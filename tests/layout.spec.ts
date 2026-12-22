@@ -76,6 +76,24 @@ for(const size of [{width:390,height:844},{width:360,height:640},{width:1280,hei
     })
   }
 }
+// The button row sits at the bottom on the drawing screen too, in the same place as on the question screens.
+for(const size of [{width:390,height:844},{width:430,height:932},{width:360,height:640}]){
+  test(`the button row stays at the bottom while drawing at ${size.width}x${size.height}`,async({page})=>{
+    await page.addInitScript(()=>{localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({outline:true,meaning:true,pinyin:false}))})
+    await page.setViewportSize(size);await page.goto('/')
+    const toolbar=page.getByTestId('card-toolbar')
+    const mainBottom=await page.evaluate(()=>document.getElementById('main')!.getBoundingClientRect().bottom)
+    const drawing=(await toolbar.boundingBox())!
+    expect(mainBottom-(drawing.y+drawing.height)).toBeLessThanOrEqual(24)
+    const board=(await page.getByTestId('board').boundingBox())!
+    expect(board.width).toBeGreaterThan(Math.min(size.width-40,300))
+    await drawOnCard(page,'一')
+    await expect(page.getByRole('group',{name:'What does it mean?'})).toBeVisible()
+    const asking=(await toolbar.boundingBox())!
+    expect(Math.abs(asking.y-drawing.y)).toBeLessThan(4)
+    expect(await noVerticalScroll(page)).toBe(true)
+  })
+}
 // A phone on its side: the board is on the left at full height and the answers sit beside it.
 for(const size of [{width:844,height:390},{width:667,height:375},{width:932,height:430}]){
   test(`landscape puts the board beside the answers at ${size.width}x${size.height}`,async({page})=>{
@@ -489,6 +507,7 @@ test('Settings fits a small phone at the large text size, with nothing cut off o
   const wide=await page.evaluate(()=>{
     const width=document.documentElement.clientWidth,root=document.querySelector('main')!
     return [...root.querySelectorAll('*')].filter(el=>{
+      if(el.closest('[aria-label="Settings sections"]'))return false
       const r=el.getBoundingClientRect();return r.width>0&&r.height>0&&r.right>width+0.5
     }).slice(0,8).map(el=>`${el.tagName.toLowerCase()}.${String(el.className).slice(0,60)} right=${Math.round(el.getBoundingClientRect().right)} w=${Math.round(el.getBoundingClientRect().width)}`)
   })

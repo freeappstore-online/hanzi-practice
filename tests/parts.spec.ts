@@ -102,3 +102,11 @@ test('Settings has grouped sections with a jump row, and no separate card option
   await expect(page.getByRole('heading',{name:'App and account'})).toBeInViewport()
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
 })
+test('the Settings jump row stays one short row at the largest text size',async({page})=>{
+  await page.setViewportSize({width:360,height:640});await page.goto('/profile')
+  await page.evaluate(()=>{document.documentElement.style.fontSize='175%'})
+  const jump=page.getByRole('navigation',{name:'Settings sections'})
+  const box=(await jump.boundingBox())!
+  expect(box.height).toBeLessThanOrEqual(44)
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+})

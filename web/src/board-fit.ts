@@ -10,8 +10,9 @@ export const SHORT='(orientation: landscape) and (max-height: 540px)'
  * `boardRef` holds `count` boards stacked with `gap` pixels between them (a two-character word in portrait);
  * each gets the same side, so the stack fills the room. On a phone on its side the boards sit in a row on the left
  * and take the full height, up to 60% of the width, leaving the rest for the answers.
+ * `spacerRef` is the empty space that keeps the button row at the bottom; it is not counted as used.
  */
-export function useBoardFit(rootRef:RefObject<HTMLElement|null>,boardRef:RefObject<HTMLElement|null>,{count=1,gap=0,max=440,min=96}:{count?:number;gap?:number;max?:number;min?:number}={}) {
+export function useBoardFit(rootRef:RefObject<HTMLElement|null>,boardRef:RefObject<HTMLElement|null>,{count=1,gap=0,max=440,min=96,spacerRef}:{count?:number;gap?:number;max?:number;min?:number;spacerRef?:RefObject<HTMLElement|null>}={}) {
   const [boardSize,setBoardSize]=useState(320),[viewport,setViewport]=useState(0)
   useEffect(()=>{
     const bump=()=>setViewport(v=>v+1)
@@ -30,9 +31,11 @@ export function useBoardFit(rootRef:RefObject<HTMLElement|null>,boardRef:RefObje
     const inset=cs?parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight)+parseFloat(cs.borderLeftWidth)+parseFloat(cs.borderRightWidth):0
     const width=root.clientWidth-inset
     const row=matchMedia(SHORT).matches
+    const spacer=spacerRef?.current,slack=spacer&&spacer.offsetParent?spacer.offsetHeight+(parseFloat(getComputedStyle(root).rowGap)||0):0
+    const used=root.offsetHeight-slack
     const next=Math.max(min,Math.floor(row
       ?Math.min(max,room,(width*0.6-gap*(count-1))/count)
-      :Math.min(max,width,(board.offsetHeight+room-root.offsetHeight-gap*(count-1))/count)))
+      :Math.min(max,width,(board.offsetHeight+room-used-gap*(count-1))/count)))
     if(Math.abs(next-boardSize)>1)setBoardSize(next)
   })
   return {boardSize,viewport}
