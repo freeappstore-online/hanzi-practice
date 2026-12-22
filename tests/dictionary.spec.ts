@@ -28,3 +28,31 @@ test('一 has its full entry: more than one sense, and words that use it',async(
   expect(entry.s[0].d.length).toBeGreaterThan(2)
   expect(entry.w.length).toBeGreaterThan(2)
 })
+
+// Looking up any word and adding it puts it first in Practice.
+test('the dictionary searches any character or word, and Add to practice puts it next in Practice',async({page})=>{
+  await page.setViewportSize({width:390,height:844});await page.goto('/')
+  const screen=page.getByTestId('practice-screen')
+  await expect(screen).toHaveAttribute('data-strokes',/^0\/[1-9]/)
+  await page.getByRole('button',{name:'Dictionary',exact:true}).click()
+  await page.getByRole('searchbox',{name:'Look up a character or word'}).fill('water')
+  await page.getByRole('list',{name:'Search results'}).getByRole('button').filter({hasText:'水'}).first().click()
+  const dict=page.getByRole('dialog',{name:'Dictionary: 水'})
+  await expect(dict).toBeVisible()
+  const add=dict.getByRole('button',{name:/Add to practice/})
+  await add.click()
+  await expect(dict.getByRole('button',{name:/Added to practice/})).toHaveAttribute('aria-pressed','true')
+  expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:added:v1')!))).toEqual(['水'])
+  await page.keyboard.press('Escape')
+  await page.getByRole('button',{name:'Skip to next character',exact:true}).click()
+  await expect(screen).toHaveAttribute('data-character','水')
+})
+
+test('Lookup can add a word’s characters to practice',async({page})=>{
+  await page.setViewportSize({width:390,height:844});await page.goto('/lookup')
+  await page.getByRole('searchbox').or(page.getByRole('textbox')).first().fill('水')
+  const card=page.getByRole('article',{name:'水',exact:true})
+  await card.getByRole('button',{name:/Add to practice/}).click()
+  await expect(card.getByRole('button',{name:/Added to practice/})).toBeVisible()
+  expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:added:v1')!))).toContain('水')
+})

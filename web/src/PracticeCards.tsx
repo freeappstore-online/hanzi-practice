@@ -9,6 +9,7 @@ import { CATALOG, type StudyItem, type StudyStats } from './catalog'
 import type { Attempt } from './progress'
 import type { ReviewEvent } from './review'
 import { isRetired, readCardStats, recordCardResult, unretire, useCardStats } from './card-stats'
+import { readAdded } from './added'
 import { RECENT_LIMIT, learningOrder, pickCard, readRecent, saveRecent } from './progression'
 import { setPracticeBusy } from './busy'
 import { atHardest, hintFade, type HintFade } from './hint-fade'
@@ -29,7 +30,7 @@ import { CardToolbar } from './CardToolbar'
 const CHARS=learningOrder(CATALOG.filter(i=>i.kind==='character'))
 
 // Due reviews, then new characters in HSK order, then the learning ones; see pickCard (#17, #20).
-const pick=(stats:StudyStats,recent:string[],retireAfter=0):StudyItem=>pickCard(CHARS,stats.reviews,readCardStats(),stats.counts,recent,retireAfter)
+const pick=(stats:StudyStats,recent:string[],retireAfter=0):StudyItem=>pickCard(CHARS,stats.reviews,readCardStats(),stats.counts,recent,retireAfter,Date.now(),Math.random,readAdded())
 
 // Wrong answers get closer to the right one as the character gets harder (choices.ts).
 const POOL:ChoiceItem[]=CHARS.map(i=>({text:i.text,pinyin:i.pinyin,meaning:i.meaning,strokes:i.strokes,topic:i.tags.find(t=>t.dimension==='topic')?.label}))
@@ -187,7 +188,7 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
         ?<AnswerGrid gridRef={answersRef} label={question} choice={choice} count={appearance.answerCount} pinyin={phase==='pinyin'} textClass={phase==='pinyin'?answerText[appearance.answerSize].pinyin:answerText[appearance.answerSize].meaning} onAnswer={answer}/>
         :<DrawFooter parts={drawing?partsOf(item.text).slice(0,partsToShow(options.parts,fade.fraction)):[]} partsSize={options.partsSize} partsMeaning={options.partsMeaning}/>}
     </div>
-    {dictionary&&<DictionaryPopup text={item.text} pinyin={item.pinyin} onClose={()=>setDictionary(false)}/>}
+    {dictionary&&<DictionaryPopup text={item.text} pinyin={item.pinyin} stats={stats} onClose={()=>setDictionary(false)}/>}
     {failed&&<p role="alert" className="text-center text-sm text-danger">Couldn't load this character. <button className="underline" onClick={()=>setRound(n=>n+1)}>Retry</button></p>}
     <CardToolbar
       canPlay={!english||phase==='done'||!!choice.picked} canHint={drawing} onPlay={()=>play()} onHint={hint} onRestart={()=>setRound(n=>n+1)} onSkip={skip} onDictionary={openDictionary}/>

@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { EmptyState, PageHeader, SearchInput } from '@freeappstore/sdk/ui'
+import { AddToPractice } from './AddToPractice'
 import { Button } from './Button'
 import { PracticeIcon } from './PracticeIcon'
 import { CharacterDetails } from './Pronunciation'
@@ -18,6 +19,7 @@ export function CharacterLookup({stats,practice}:{stats:StudyStats;practice:(ite
       <p role="status" className="my-3 text-sm text-muted">{results.length} results</p>
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{results.slice(0,limit).map(item=><article key={item.id} aria-label={item.text} className="min-w-0 rounded border border-line-strong bg-panel p-4">
         {item.character?<CharacterDetails character={item.character}/>:<WordDetails word={item.word!}/>}
+        <AddToPractice text={item.text} className="mt-3"/>
         <div className="mt-3 flex items-center gap-2"><span className="text-xs text-muted">{item.strokes} strokes</span>{stats.counts[item.text]>0&&<span className="text-sm text-success" aria-label={`${stats.counts[item.text]} completed practices`}>✓ {stats.counts[item.text]}</span>}<Button iconOnly className="ml-auto" aria-label={`Practice ${item.text}`} title={`Practice ${item.text}`} onClick={()=>practice(item)}><PracticeIcon name="play"/></Button></div>
       </article>)}</div>
       {results.length>limit&&<Button className="mt-3" onClick={()=>setLimit(n=>n+12)}>Show more</Button>}

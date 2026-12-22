@@ -64,3 +64,16 @@ test('with fewer characters than the window, a recent one is shown rather than n
     assert.ok(few.some(c=>c.text===shown),`${shown} is not one of ${few.map(c=>c.text)}`)
   }
 })
+
+test('characters added from the dictionary come first, in the order added, until known', () => {
+  const now=Date.parse('2026-12-22T10:00:00Z')
+  const last=CHARS[CHARS.length-1].text,second=CHARS[CHARS.length-2].text
+  assert.equal(pickCard(CHARS,{},{},{},[],0,now,()=>0,[last,second]).text,last)
+  // Shown recently: the next added one comes instead.
+  assert.equal(pickCard(CHARS,{},{},{},[last],0,now,()=>0,[last,second]).text,second)
+  // Known: no longer jumps the queue.
+  const cards={[last]:{correct:5,wrong:0,lastSeen:now}}
+  assert.notEqual(pickCard(CHARS,{},cards,{},[],0,now,()=>0,[last]).text,last)
+  // A character Practice can't teach is ignored.
+  assert.equal(pickCard(CHARS,{},{},{},[],0,now,()=>0,['龘',last]).text,last)
+})

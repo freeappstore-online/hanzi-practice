@@ -78,15 +78,17 @@ const retiredIn=(cards:CardStats,text:string,after:number)=>{const s=cards[text]
 /**
  * The next practice card (#17, #20): a due review first, the most overdue more likely,
  * then a new character in HSK order while the learning set has room, then the weakest learning one,
- * then the longest-waiting ones. Characters right often enough are left out (Settings > Practice, #13).
+ * then the longest-waiting ones. Characters added from the dictionary come before all of these. Characters right often enough are left out (Settings > Practice, #13).
  */
-export function pickCard(chars:StudyItem[],reviews:ReviewState,cards:CardStats,counts:Record<string,number>,recent:string[],retireAfter=0,now=Date.now(),random:()=>number=Math.random):StudyItem {
+export function pickCard(chars:StudyItem[],reviews:ReviewState,cards:CardStats,counts:Record<string,number>,recent:string[],retireAfter=0,now=Date.now(),random:()=>number=Math.random,added:string[]=[]):StudyItem {
   const skip=(i:StudyItem)=>!recent.includes(i.text)&&!retiredIn(cards,i.text,retireAfter)
+  // Characters added from the dictionary or Lookup go first, in the order added, until each is known.
+  for(const text of added){const i=chars.find(c=>c.text===text);if(i&&skip(i)&&!isKnown(cards,text,retireAfter))return i}
   const due=chars.filter(i=>skip(i)&&(reviews[i.text]?.due??Infinity)<=now).sort((a,b)=>reviews[a.text].due-reviews[b.text].due)
   if(due.length)return pickFrom(due,5,random)!
   const next=nextToLearn(chars,cards,counts,retireAfter,skip,random,reviews,now)
   if(next)return next
   const rest=chars.filter(skip).sort((a,b)=>(reviews[a.text]?.due??0)-(reviews[b.text]?.due??0))
   // Few characters left: allow a recent one again rather than a retired one.
-  return rest[0]??(recent.length?pickCard(chars,reviews,cards,counts,[],retireAfter,now,random):chars[0])
+  return rest[0]??(recent.length?pickCard(chars,reviews,cards,counts,[],retireAfter,now,random,added):chars[0])
 }
