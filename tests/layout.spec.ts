@@ -447,3 +447,20 @@ test('a character right on its last card is not shown again in the same session'
   await page.reload()
   await expect(page.getByTestId('practice-screen')).not.toHaveAttribute('data-character','一')
 })
+
+// Large text in Settings wraps instead of running off the right edge.
+test('Settings fits a small phone at the large text size, with nothing cut off on the right',async({page})=>{
+  await page.setViewportSize({width:360,height:780});await page.goto('/profile')
+  const large=page.getByRole('button',{name:'Text: large'})
+  for(let i=0;i<3&&!(await large.count());i++)await page.getByRole('button',{name:/^Text:/}).click()
+  await expect(large).toBeVisible()
+  await expect(page.locator('html')).toHaveAttribute('data-text','lg')
+  const wide=await page.evaluate(()=>{
+    const width=document.documentElement.clientWidth,root=document.querySelector('main')!
+    return [...root.querySelectorAll('*')].filter(el=>{
+      if(el.closest('[aria-label="Settings sections"]'))return false
+      const r=el.getBoundingClientRect();return r.width>0&&r.height>0&&r.right>width+0.5
+    }).slice(0,8).map(el=>`${el.tagName.toLowerCase()}.${String(el.className).slice(0,60)} right=${Math.round(el.getBoundingClientRect().right)} w=${Math.round(el.getBoundingClientRect().width)}`)
+  })
+  expect(wide).toEqual([])
+})

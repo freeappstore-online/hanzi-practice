@@ -65,7 +65,7 @@ const mb=(bytes:number)=>`${Math.max(1,Math.round(bytes/1_000_000))} MB`
 
 export function OfflineStatus() {
   const status=useOfflineStatus()
-  return <section aria-labelledby="offline-heading" data-testid="offline-status" data-state={status.state} className="grid gap-2 rounded border border-line-strong bg-panel p-3 sm:p-4">
+  return <section aria-labelledby="offline-heading" data-testid="offline-status" data-state={status.state} className="grid min-w-0 grid-cols-1 gap-2 rounded border border-line-strong bg-panel p-3 sm:p-4">
     <h2 id="offline-heading" className="font-bold">Offline use</h2>
     {status.state==='checking'&&<p role="status" className="text-sm text-muted">Checking what is saved on this device…</p>}
     {status.state==='unsupported'&&<p role="status" className="text-sm text-muted">This browser can't save the app for offline use. Open it in Safari or Chrome and add it to your home screen.</p>}

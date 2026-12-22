@@ -26,7 +26,7 @@ function Arrow({down=false}:{down?:boolean}) {
 function Go({href,label,detail,navigate}:{href:string;label:string;detail:string;navigate:(href:string)=>void}) {
   return <a href={href} onClick={e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();navigate(href)}}
     className="flex min-h-12 items-center justify-between gap-3 rounded border border-line bg-panel px-3 hover:bg-paper-deep">
-    <span><span className="block font-bold">{label}</span><span className="block text-sm text-muted">{detail}</span></span><span aria-hidden="true">→</span>
+    <span className="min-w-0 break-words"><span className="block font-bold">{label}</span><span className="block text-sm text-muted">{detail}</span></span><span aria-hidden="true">→</span>
   </a>
 }
 export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=>void}) {
@@ -51,16 +51,16 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
   }
   const sections:[string,string][]=[['practice','Practice'],['drawing','Drawing'],['harder','Harder'],['appearance','Look'],['audio','Sound'],['app','App']]
   const jump=(id:string)=>document.getElementById(`${id}-heading`)?.scrollIntoView({behavior:'smooth',block:'start'})
-  return <div className="mx-auto max-w-xl pb-6">
+  return <div className="mx-auto w-full min-w-0 max-w-xl pb-6">
     <PageHeader title="Settings" />
     <nav aria-label="Settings sections" className="sticky top-0 z-10 -mx-1 mb-3 flex gap-1.5 overflow-x-auto bg-paper px-1 py-1.5">
       {sections.map(([id,label])=><button key={id} type="button" onClick={()=>jump(id)} className="min-h-9 shrink-0 rounded-full border border-line-strong bg-panel px-3 text-sm font-bold hover:bg-paper-deep">{label}</button>)}
     </nav>
-    <div className="grid gap-4">
+    <div className="grid min-w-0 grid-cols-1 gap-4">
     <Section id="practice" title="Practice" note="What each card asks after you draw the character.">
       <Choice legend="Practice mode" value={practice.direction} options={MODES} onChange={direction=>setPractice({direction})}/>
       {practice.direction==='english'&&<p className="text-xs text-muted">English to Chinese shows the meaning, you write the character with no outline, then pick the tone. The choices below apply to Write what you hear.</p>}
-      <fieldset className="grid gap-1">
+      <fieldset className="grid min-w-0 grid-cols-1 gap-1">
         <legend className="mb-1 text-sm font-semibold">After drawing, also ask</legend>
         <Toggle label="Meaning" checked={practice.meaning} onChange={()=>setPractice({meaning:!practice.meaning})}/>
         <Toggle label="Pronunciation (pinyin)" checked={practice.pinyin} onChange={()=>setPractice({pinyin:!practice.pinyin})}/>
@@ -86,7 +86,7 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
       <p className="text-xs text-muted">{practice.retireAfter?`Right means no wrong strokes, no hints and every question right first time. ${practice.fadeOver?'Only cards with the hints fully gone count. ':''}Mastered characters stop coming up in Practice. Progress lists them and can bring them back.`:'Characters keep coming up however well you know them.'}</p>
     </Section>
     <section aria-labelledby="appearance-heading" className={BOX}>
-      <div className="flex items-center gap-3"><h2 id="appearance-heading" className="flex-1 scroll-mt-14 text-lg font-bold">Appearance</h2><TextSizeToggle /><ThemeToggle /></div>
+      <div className="flex items-center gap-3"><h2 id="appearance-heading" className="min-w-0 flex-1 scroll-mt-14 text-lg font-bold">Appearance</h2><TextSizeToggle /><ThemeToggle /></div>
       <Choice legend="Answer text size" value={appearance.answerSize} options={ANSWER_SIZES} onChange={answerSize=>setAppearance({answerSize})}/>
       <Choice legend="Number of answers" value={String(appearance.answerCount)} options={ANSWER_COUNTS.map(n=>({value:String(n),label:String(n)}))} onChange={n=>setAppearance({answerCount:Number(n) as AnswerCount})}/>
     </section>
@@ -129,7 +129,7 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
         <Button iconOnly aria-label={user ? 'Sign out' : 'Sign in'} title={user ? 'Sign out' : 'Sign in'} onClick={user ? signOut : signIn}><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M10 4H4v16h6M10 12h11m-4-4 4 4-4 4" /></svg></Button>
       </div>
       {user && <details className="rounded border border-line p-3"><summary className="cursor-pointer font-bold">Account</summary><ProfilePage app={app} showThemeToggle={false} /></details>}
-      <nav aria-label="More" className="grid gap-2">
+      <nav aria-label="More" className="grid min-w-0 grid-cols-1 gap-2">
         <Go href="/packs" label="Packs" detail="Study sets, filters, saved selections and recent practice" navigate={navigate}/>
         <Go href="/about" label="About" detail="How it works, backup and credits" navigate={navigate}/>
       </nav>
@@ -140,7 +140,7 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
   </div>
 }
 
-const BOX='grid gap-3 rounded border border-line-strong bg-panel p-3 sm:p-4'
+const BOX='grid grid-cols-1 gap-3 rounded border border-line-strong bg-panel p-3 sm:p-4 min-w-0 [&>*]:min-w-0'
 function Section({id,title,note,children}:{id:string;title:string;note?:string;children:React.ReactNode}) {
   return <section aria-labelledby={`${id}-heading`} className={BOX}>
     <div><h2 id={`${id}-heading`} className="scroll-mt-14 text-lg font-bold">{title}</h2>{note&&<p className="text-sm text-muted">{note}</p>}</div>
@@ -148,7 +148,7 @@ function Section({id,title,note,children}:{id:string;title:string;note?:string;c
   </section>
 }
 function Toggle({label,checked,onChange}:{label:string;checked:boolean;onChange:()=>void}) {
-  return <label className="flex min-h-9 items-center justify-between gap-3 text-sm"><span>{label}</span><input type="checkbox" className="h-5 w-5 accent-accent" checked={checked} onChange={onChange}/></label>
+  return <label className="flex min-h-9 min-w-0 items-center justify-between gap-3 text-sm"><span className="min-w-0 flex-1 break-words">{label}</span><input type="checkbox" className="h-5 w-5 shrink-0 accent-accent" checked={checked} onChange={onChange}/></label>
 }
 
 // FreeAppStore update practice (#19): check for and activate updates here; the gear shows a dot when one is ready.
