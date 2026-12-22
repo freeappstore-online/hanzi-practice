@@ -267,7 +267,7 @@ test('English to Chinese shows the meaning, hides the sound until the right tone
   await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({direction:'english'})))
   await spyAudio(page);await page.setViewportSize({width:390,height:844});await page.goto('/')
   await expect(page.getByRole('img',{name:'Draw the character for one'})).toBeVisible()
-  await expect(page.getByRole('button',{name:/^Play/})).toHaveCount(0)
+  await expect(page.getByRole('button',{name:'Play sound'})).toBeDisabled()
   await page.waitForTimeout(400)
   expect(await played(page)).toBe(0)
   await drawOnCard(page,'一')

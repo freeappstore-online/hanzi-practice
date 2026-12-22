@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Choice } from './Choice'
-import { FADE_OPTIONS, MASTERY_OPTIONS, MODES, PRECISIONS, usePracticeOptions, type RetireAfter } from './practice-options'
+import { FADE_OPTIONS, MASTERY_OPTIONS, MODES, PARTS_CHOICES, PRECISIONS, usePracticeOptions, type PartsShown, type RetireAfter } from './practice-options'
 import type { FadeOver } from './hint-fade'
 import { ANSWER_COUNTS, ANSWER_SIZES, useAppearance, type AnswerCount } from './appearance'
 import { Avatar, PageHeader, ProfilePage, ThemeToggle, TextSizeToggle, useDocumentTitle } from '@freeappstore/sdk/ui'
@@ -106,6 +106,8 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
       <Choice legend="Say the word" value={practice.sound} options={[{value:'start',label:'When the card appears'},{value:'meaning',label:'Once the meaning is shown'}]} onChange={sound=>setPractice({sound})}/>
       <label className="flex min-h-9 items-center justify-between gap-3 text-sm"><span>Show outline while drawing</span><input type="checkbox" checked={practice.outline} onChange={()=>setPractice({outline:!practice.outline})}/></label>
       <Choice legend="Stroke checking" value={practice.precision} options={PRECISIONS} onChange={precision=>setPractice({precision})}/>
+      <Choice legend="Parts shown while drawing" value={String(practice.parts)} options={PARTS_CHOICES.map(n=>({value:String(n),label:n?String(n):'None'}))} onChange={n=>setPractice({parts:Number(n) as PartsShown})}/>
+      <p className="text-xs text-muted">The radicals and other parts the character is made of, main ones first, under the board. Fewer show as a character gets harder.</p>
       <h3 className="mt-1 border-t border-line pt-3 text-sm font-bold">Getting harder and mastering</h3>
       <Choice legend="Each character gets harder after" value={String(practice.fadeOver)} options={FADE_OPTIONS} onChange={n=>setPractice({fadeOver:Number(n) as FadeOver})}/>
       <p className="text-xs text-muted">{practice.fadeOver?`Each fully right card makes the next one harder. The outline and stroke hints fade into a blurry fog and lose their shape, and the wrong answers for meaning and pronunciation get closer to the right one, like other tones or similar sounds. After ${practice.fadeOver} right in a row the hints are gone and every wrong answer is a near miss. A miss starts the character over.`:'Hints stay clear and wrong answers stay random.'}</p>

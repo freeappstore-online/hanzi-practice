@@ -8,6 +8,7 @@ import { answerText, useAppearance } from './appearance'
 import { FADE_OPTIONS, MODES, PRECISION, cardOptions, roundOrder, toneChoices, usePracticeOptions, type PracticeOptions } from './practice-options'
 import { Choice } from './Choice'
 import { DictionaryPopup } from './DictionaryPopup'
+import { partsOf, partsToShow } from './parts'
 import { CATALOG, type StudyItem, type StudyStats } from './catalog'
 import type { Attempt } from './progress'
 import type { ReviewEvent } from './review'
@@ -196,6 +197,13 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
   // Everything fits one screen under the top bar: the board shrinks with the window height.
   const text=answerText[appearance.answerSize]
   const answersRef=useRef<HTMLDivElement>(null)
+  // The board keeps one size on every screen: while drawing, the space under it is as tall as the answers
+  // that come next (measured once shown, estimated before), and holds the character's parts.
+  const asks=!!(options.meaning||options.pinyin)
+  const [reserve,setReserve]=useState(0)
+  const estimate=(appearance.answerCount===3?1:Math.ceil(appearance.answerCount/2))*52
+  useLayoutEffect(()=>{const h=answersRef.current?.parentElement?.offsetHeight;if(h&&Math.abs(h-reserve)>2)setReserve(h)})
+  const shownParts=partsOf(item.text).slice(0,partsToShow(options.parts,fade.fraction))
   useFitAnswers(answersRef,[choice.list,choice.picked,choice.wrong.length,phase,appearance.answerSize,appearance.answerCount])
   if(allRetired)return <div data-testid="practice-screen" className="mx-auto flex w-full min-w-0 max-w-md flex-col items-center gap-3 py-10 text-center">
     <h1 className="text-xl font-bold">Every character is mastered</h1>
@@ -214,7 +222,6 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
         <div key={`${item.id}:${options.outline}:${options.direction}:${options.fadeOver}:${round}`} ref={node} role="img" aria-label={`Draw the character for ${english?item.meaning:hidePinyin?'this sound':item.pinyin}`} className={`relative aspect-square w-full touch-none select-none ${drawing?'':'pointer-events-none'}`}/>
       </div>
       {question?<div className="w-full" role="group" aria-label={question}>
-        <p className="mb-1 text-sm font-bold sm:mb-2">{question}</p>
         <div ref={answersRef} data-testid="answer-choices" className={`grid gap-1.5 sm:gap-2 ${appearance.answerCount===3?'grid-cols-3':'grid-cols-2'}`}>
           {choice.list.map(value=>{
             const right=choice.picked===value,wrong=choice.wrong.includes(value)
@@ -223,7 +230,10 @@ export function PracticeCards({stats,onCharacterComplete,onReviewEvent}:{
           })}
         </div>
       </div>
-      :<p className="text-xs tabular-nums text-muted">{phase==='done'||result==='correct'?(missed.current?<span className="display-font text-lg text-warning">{item.text} · keep practising</span>:<span className="display-font text-lg text-success">{item.text} ✓</span>):`${strokes.done}/${strokes.total} strokes${mistakes?` · ${mistakes} wrong`:''}${fade.steps?` · ${fade.fraction>=1?'hardest':`level ${'●'.repeat(fade.level)}${'○'.repeat(fade.steps-fade.level)}`}`:''}`}</p>}
+      :<div data-testid="draw-footer" className="flex w-full flex-col items-center gap-1.5" style={{minHeight:asks?reserve||estimate:undefined}}>
+        <p className="text-xs tabular-nums text-muted">{phase==='done'||result==='correct'?(missed.current?<span className="display-font text-lg text-warning">{item.text} · keep practising</span>:<span className="display-font text-lg text-success">{item.text} ✓</span>):`${strokes.done}/${strokes.total} strokes${mistakes?` · ${mistakes} wrong`:''}${fade.steps?` · ${fade.fraction>=1?'hardest':`level ${'●'.repeat(fade.level)}${'○'.repeat(fade.steps-fade.level)}`}`:''}`}</p>
+        {drawing&&shownParts.length>0&&<ul data-testid="character-parts" aria-label="Parts of this character" className="flex flex-wrap justify-center gap-1.5">{shownParts.map(p=><li key={p.part} className="inline-flex items-baseline gap-1 rounded-full border border-line px-2.5 py-0.5 text-sm"><span lang="zh-Hans" className="display-font text-lg leading-none">{p.part}</span>{p.meaning?<span className="text-muted">{p.meaning}</span>:null}</li>)}</ul>}
+      </div>}
     </div>
     {dictionary&&<DictionaryPopup text={item.text} pinyin={item.pinyin} onClose={()=>setDictionary(false)}/>}
     {failed&&<p role="alert" className="text-center text-sm text-danger">Couldn't load this character. <button className="underline" onClick={()=>setRound(n=>n+1)}>Retry</button></p>}
