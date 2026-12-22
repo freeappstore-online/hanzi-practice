@@ -148,3 +148,18 @@ and `xuesheng`). Lookup ranks exact character, pinyin, and meaning matches ahead
 of substring matches; pack ordering remains controlled by its selected sort.
 Replaying an attempt from Progress preserves that attempt's guided/recall mode
 and returns to Progress, including after reloading the session.
+
+## Card practice — 2026-12-22
+
+The Practice tab's one-card-at-a-time screen is split so each part has one job:
+
+- `PracticeCards.tsx` keeps the card's steps: draw, then the meaning and pinyin
+  questions, then the next card. It records results and picks the next card.
+- `draw-quiz.ts` (`useDrawQuiz`) runs the Hanzi Writer drawing quiz for one
+  character at one difficulty, with the fog from `hint-fade.ts`.
+- `board-fit.ts` (`useBoardFit`) sizes the board so the screen never scrolls.
+- `AnswerGrid.tsx`, `DrawFooter.tsx` and `CardToolbar.tsx` draw the answers,
+  the line under the board while drawing, and the button row with card options.
+- `choices.ts` picks wrong answers that get closer as a character gets harder;
+  `parts.ts` and `DictionaryPopup.tsx` read bundled data built by
+  `scripts/build-parts.mjs` and `scripts/build-dictionary.mjs`.

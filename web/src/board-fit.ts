@@ -1,0 +1,30 @@
+import { useEffect, useLayoutEffect, useState, type RefObject } from 'react'
+
+/**
+ * Fit the practice screen in the window (browser tab or installed full-screen app): measure what is
+ * left under the top bar, minus page padding and the safe area, and give the board whatever remains.
+ * Returns the board's side in pixels and a counter that changes when the window does.
+ */
+export function useBoardFit(rootRef:RefObject<HTMLElement|null>,boardRef:RefObject<HTMLElement|null>,max=440,min=96) {
+  const [boardSize,setBoardSize]=useState(320),[viewport,setViewport]=useState(0)
+  useEffect(()=>{
+    const bump=()=>setViewport(v=>v+1)
+    addEventListener('resize',bump);visualViewport?.addEventListener('resize',bump);void document.fonts?.ready.then(bump)
+    return ()=>{removeEventListener('resize',bump);visualViewport?.removeEventListener('resize',bump)}
+  },[])
+  useLayoutEffect(()=>{
+    const root=rootRef.current,board=boardRef.current
+    if(!root||!board)return
+    const px=(el:Element|null,prop:'paddingBottom')=>el?parseFloat(getComputedStyle(el)[prop])||0:0
+    const height=visualViewport?.height??innerHeight
+    // The content area ends above the installed app's status bar, so measure to its bottom edge.
+    const main=document.getElementById('main'),bottom=main?Math.min(height,main.getBoundingClientRect().bottom):height
+    const room=bottom-(root.getBoundingClientRect().top+scrollY+(main?.scrollTop??0))-px(root.parentElement,'paddingBottom')
+    const card=board.parentElement,cs=card?getComputedStyle(card):null
+    const inset=cs?parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight)+parseFloat(cs.borderLeftWidth)+parseFloat(cs.borderRightWidth):0
+    const width=root.clientWidth-inset
+    const next=Math.max(min,Math.floor(Math.min(max,width,board.offsetHeight+room-root.offsetHeight)))
+    if(Math.abs(next-boardSize)>1)setBoardSize(next)
+  })
+  return {boardSize,viewport}
+}
