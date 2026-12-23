@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useAudioSettings } from './audio-settings'
-import { playPronunciation } from './playback'
+import { playPronunciation, stopPlayback, unlockOnFirstTap } from './playback'
 import { Button } from './Button'
 import { audioPath } from './audio'
 import { answerText, useAppearance } from './appearance'
@@ -139,9 +139,13 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
     const path=audioPath(text)
     // A character with no recording goes through the other audio sources (the phone's voice).
     if(!path){if(player.current)playPronunciation(player.current,player,{kind:'character',text},audioSettings,{started:()=>{},ended:()=>{},failed:()=>{}});return}
+    // Through the card's own audio element, which the first tap unlocks, so a sound started from a timer still plays on an iPhone.
+    const el=player.current
+    if(el){stopPlayback();el.setAttribute('src',path);el.currentTime=0;void el.play().catch(()=>{});return}
     try{void new Audio(path).play().catch(()=>{})}catch{/* Audio is optional. */}
   }
 
+  useEffect(()=>player.current?unlockOnFirstTap(player.current):undefined,[])
   // A half-done card holds back an app update (#19).
   useEffect(()=>{setPracticeBusy(phase!=='done'&&(strokes.done>0||part>0||phase!=='draw'));return ()=>setPracticeBusy(false)},[phase,strokes.done,part])
   // Pronounce each card once (#9, #12): as it appears, or, if asked, once the meaning is shown.

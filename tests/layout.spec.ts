@@ -167,6 +167,24 @@ test('by default the word plays once when the card appears and not after drawing
   await page.waitForTimeout(400)
   expect(await played(page)).toBe(2)
 })
+// An iPhone starts sound only from a tap. A card that ends on its drawing shows the next card from a timer,
+// and that card's word must still play (it was silent when the last card had no question after the drawing).
+test('the next card plays its word after a card that ends on the drawing, under a tap-only sound rule',async({page})=>{
+  await page.addInitScript(()=>{
+    let last=-1e9;for(const e of ['pointerup','touchend','click','keydown'])addEventListener(e,()=>{last=performance.now()},true)
+    ;(window as any).played=[]
+    const play=HTMLMediaElement.prototype.play
+    HTMLMediaElement.prototype.play=function(this:HTMLMediaElement&{ok?:boolean}){
+      if(performance.now()-last<50)this.ok=true
+      if(!this.ok)return Promise.reject(new DOMException('Needs a tap','NotAllowedError'))
+      ;(window as any).played.push(this.src);return play.call(this)
+    }
+  })
+  await page.setViewportSize({width:390,height:844});await page.goto('/')
+  await drawOnCard(page,'一')
+  await expect(page.getByTestId('practice-screen')).not.toHaveAttribute('data-character','一')
+  await expect.poll(()=>played(page)).toBeGreaterThanOrEqual(1)
+})
 test('pronunciation can be asked first and the word can wait until the meaning is shown',async({page})=>{
   await spyAudio(page)
   await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({outline:true,meaning:true,pinyin:true,first:'pinyin',sound:'meaning'})))

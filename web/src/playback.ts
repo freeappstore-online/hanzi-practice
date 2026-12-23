@@ -74,3 +74,24 @@ export function playPronunciation(player: HTMLAudioElement, owner: object, item:
   }
   next(0)
 }
+
+const SILENT='data:audio/wav;base64,UklGRnQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YVAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA=='
+/**
+ * iPhones start sound only from a tap. When a card ends on its drawing, the next card appears from a timer,
+ * so its sound was blocked. An audio element that has played once from a tap may play later from a timer too,
+ * so the card's one element plays a silent clip on the first tap, and the phone's voice is woken the same way.
+ */
+export function unlockOnFirstTap(player:HTMLAudioElement) {
+  const events=['touchend','pointerup','click','keydown'] as const
+  const off=()=>events.forEach(e=>document.removeEventListener(e,go,true))
+  function go() {
+    off()
+    if(player.paused){
+      player.setAttribute('src',SILENT)
+      void player.play().then(()=>{if(player.getAttribute('src')===SILENT){player.pause();player.removeAttribute('src')}}).catch(()=>{})
+    }
+    try {if('speechSynthesis' in globalThis&&'SpeechSynthesisUtterance' in globalThis){const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}} catch {/* The voice is optional. */}
+  }
+  events.forEach(e=>document.addEventListener(e,go,true))
+  return off
+}
