@@ -25,4 +25,8 @@ test('once the parts fade out, one clue stays: a part picked by the seed, or the
   assert.deepEqual(drawClue(parts, 0, 'off', 0), {parts: [], meaning: false})
   // A character with no parts of its own gets its meaning.
   assert.deepEqual(drawClue(partsOf('一'), 0, 'part', 0), {parts: [], meaning: true})
+  // Even before the hints fade, a character with no parts shows its meaning rather than nothing.
+  assert.deepEqual(drawClue(partsOf('一'), 3, 'part', 0), {parts: [], meaning: true})
+  // With the outline on, the outline is the cue.
+  assert.deepEqual(drawClue(partsOf('一'), 3, 'part', 0, true), {parts: [], meaning: false})
 })

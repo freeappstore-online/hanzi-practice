@@ -1,6 +1,6 @@
 """Import pinyin-matched Shtooka recordings from the Free Cultural Works pack.
 
-Requires Python, numpy, pypinyin and ffmpeg. See docs/audio.md.
+Requires Python, numpy and ffmpeg. See docs/audio.md.
 The original archive remains outside the repository. No syllables are cut from words.
 """
 import argparse
@@ -11,11 +11,11 @@ from pathlib import Path
 import re
 import subprocess
 import tempfile
+import unicodedata
 import urllib.request
 import zipfile
 
 import numpy as np
-from pypinyin.contrib.tone_convert import to_tone3
 
 PACKS = {
     'shtooka_caen_tan': {'author': 'Yue Tan', 'copyright': '(c) 2009 Yue Tan', 'license': 'CC-BY-SA-3.0-US', 'licenseUrl': 'https://creativecommons.org/licenses/by-sa/3.0/us/'},
@@ -25,8 +25,24 @@ PACKS = {
 ARCHIVE_URL = 'https://www.dropbox.com/s/bh3ctzsgwbagbw0/fc_mandarin_audio_pack.zip?dl=1'
 ALLOWED_SYLLABLES = {'ma1','mei4','zuo2','min2','er3','bi2','wa4','chong2','nao3','sen1'}
 
+TONE_MARKS = {'\u0304': '1', '\u0301': '2', '\u030c': '3', '\u0300': '4'}
+
+def numbered_syllable(syllable):
+    # 'nǚ' -> 'nv3', 'ma' -> 'ma5': split off the combining tone mark, keep ü as v.
+    letters, tone = '', '5'
+    for ch in unicodedata.normalize('NFD', syllable.lower()):
+        if ch in TONE_MARKS:
+            tone = TONE_MARKS[ch]
+        elif ch == '\u0308':
+            letters = letters[:-1] + 'v'
+        elif ch.isalpha():
+            letters += ch
+    if letters and letters[-1].isdigit():
+        return letters
+    return letters + tone
+
 def numbered(pinyin):
-    return ''.join(to_tone3(s, neutral_tone_with_five=True).replace('ü', 'v') for s in pinyin.split())
+    return ''.join(numbered_syllable(s) for s in pinyin.split())
 
 def spoken(reading):
     # Two consecutive third tones: first surfaces as second. Do not change neutral
@@ -71,9 +87,10 @@ def main():
             if choices:
                 file = 'words/' + '-'.join(f'{ord(c):x}' for c in e['word']) + '.mp3'
                 jobs.append({'kind': 'word', 'word': e['word'], 'pinyin': e['pinyin'], 'file': file, 'source': choices[0]})
-        # Reject gaps before changing output files.
-        for c in missing:
-            assert numbered(c['pinyin']) in ALLOWED_SYLLABLES, f"Unreviewed syllable: {numbered(c['pinyin'])}"
+        # Characters with no recording of the same syllable and tone are left unrecorded
+        # (they use the next audio source); only the screened audio-cmn syllables fill gaps.
+        unrecorded = [c for c in missing if numbered(c['pinyin']) not in ALLOWED_SYLLABLES]
+        missing = [c for c in missing if numbered(c['pinyin']) in ALLOWED_SYLLABLES]
         # Read selected entries once, validating the zip CRC before conversion.
         source_data = {j['source']['entry']: archive.read(j['source']['entry']) for j in jobs}
     previous_path = args.output_dir / 'manifest.json'
@@ -130,11 +147,15 @@ def main():
         file = f"{ord(c['hanzi']):x}.mp3"
         (args.output_dir / file).write_bytes(raw)  # Keep the source audio unaltered.
         manifest['clips'].append({'kind':'character','hanzi':c['hanzi'],'pinyin':c['pinyin'],'tone':int(reading[-1]),'file':file,'provider':'human','seconds':seconds,'sha256':hashlib.sha256(raw).hexdigest(),'source':{'author':'Chen Wang','speaker':'Chen Wang','license':'CC-BY-SA','licenseUrl':f'https://github.com/hugolpz/audio-cmn/tree/{revision}#license','licenseNote':'Source declares CC-by-sa without specifying a version. Retained as declared.','pack':'audio-cmn-syllables','entry':entry,'url':url,'revision':revision,'reading':reading,'match':'syllable','processing':'Original MP3 unchanged','sourceSha256':hashlib.sha256(raw).hexdigest()}})
-    assert len(manifest['clips']) == len(characters)
+    assert len(manifest['clips']) + len(unrecorded) == len(characters)
+    order = {c['hanzi']: i for i, c in enumerate(characters)}
+    manifest['clips'].sort(key=lambda c: order[c['hanzi']])
+    manifest['unrecorded'] = [c['hanzi'] for c in unrecorded]
+    Path('web/src/recorded-characters.json').write_text(json.dumps(sorted({c['hanzi'] for c in manifest['clips']}), ensure_ascii=False) + '\n')
     catalog = {c['word']:{'pinyin':c['pinyin'],'file':c['file']} for c in manifest['words']}
     Path('web/src/word-audio.json').write_text(json.dumps(catalog,ensure_ascii=False,indent=2)+'\n')
     (args.output_dir / 'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
-    print(f"Imported {len(manifest['clips'])} human character readings and {len(manifest['words'])} words.")
+    print(f"Imported {len(manifest['clips'])} human character readings and {len(manifest['words'])} words; {len(unrecorded)} characters have none.")
 
 if __name__ == '__main__':
     main()

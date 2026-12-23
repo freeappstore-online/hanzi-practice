@@ -216,7 +216,7 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
   // Once the parts have faded out, one clue stays (Settings > Practice), so a character that sounds like
   // others can still be told apart: a part, or the meaning if it is hidden while drawing.
   const needsClue=!english&&hidden('meaning')
-  const clue=drawClue(partsOf(chars[part]??item.text),partsToShow(options.parts,fade.fraction),needsClue?options.clue:'off',clueSeed+part)
+  const clue=drawClue(partsOf(chars[part]??item.text),partsToShow(options.parts,fade.fraction),needsClue?options.clue:'off',clueSeed+part,options.outline)
   meaningGiven.current=needsClue&&clue.meaning
   const hideMeaning=!meaningGiven.current&&(hidden('meaning')||(!english&&phase==='pinyin'&&!options.meaningOnPinyin)),hidePinyin=hidden('pinyin')||(english&&drawing)
   // The outer card has no frame (more room for the answers); a wrong stroke flashes the drawing box red.

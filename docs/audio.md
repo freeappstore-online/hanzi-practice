@@ -69,9 +69,9 @@ The ten audio-cmn syllable MP3s are unchanged, including their original format.
 The versioned `/audio/v2/` paths avoid reusing cached old synthetic recordings.
 All production MP3s are precached for offline use.
 
-Keep the 604 MB source archive outside the repository. Python requires numpy and
-pypinyin; ffmpeg and ffprobe must be on PATH. The import does not run in the app
-build or in the browser.
+Keep the 604 MB source archive outside the repository. Python requires numpy; ffmpeg and ffprobe must be on PATH. The import does not run in the app
+build or in the browser. Characters with no recording of the same syllable and tone are listed under
+`unrecorded` in the manifest and keep the next audio source.
 
 ```sh
 curl -fL 'https://www.dropbox.com/s/bh3ctzsgwbagbw0/fc_mandarin_audio_pack.zip?dl=1' -o /tmp/hanzi-human-recordings.zip

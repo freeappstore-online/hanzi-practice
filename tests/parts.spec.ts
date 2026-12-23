@@ -18,7 +18,7 @@ async function drawOnCard(page:Page) {
 }
 
 test('the drawing board takes nearly the full width, with no stroke count or question label, and is never smaller than on the questions',async({page})=>{
-  await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({meaning:true})))
+  await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({meaning:true,outline:true})))
   await page.setViewportSize({width:390,height:844});await page.goto('/')
   const board=page.getByRole('img',{name:/Draw the character/})
   await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-strokes',/^0\/[1-9]/)
@@ -34,7 +34,7 @@ test('the drawing board takes nearly the full width, with no stroke count or que
 
 // A right answer goes straight on: no "done" message, and nothing of the next card shows before its own question.
 test('after the last right answer the next card appears with its pinyin and meaning already hidden',async({page})=>{
-  await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({meaning:true,pinyin:true,first:'meaning'})))
+  await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({meaning:true,pinyin:true,first:'meaning',outline:true})))
   await page.setViewportSize({width:390,height:844});await page.goto('/')
   const screen=page.getByTestId('practice-screen')
   const first=(await screen.getAttribute('data-character'))!
@@ -140,4 +140,17 @@ test('Weakest and Strongest rows never overlap at the largest text size on a sma
     })
     expect(clashes,view).toEqual([])
   }
+})
+
+// A new character with no parts of its own and no outline still gets a cue: its meaning.
+test('a character with no parts shows its meaning while drawing when the outline is off',async({page})=>{
+  await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({meaning:true,pinyin:true})))
+  await page.setViewportSize({width:390,height:844});await page.goto('/')
+  const screen=page.getByTestId('practice-screen')
+  await expect(screen).toHaveAttribute('data-character','一')
+  await expect(screen).toHaveAttribute('data-prompt','sound')
+  await expect(page.getByTestId('card-meaning')).toHaveText('one')
+  await drawOnCard(page)
+  await expect(page.getByRole('group',{name:'How is it pronounced?'})).toBeVisible()
+  await expect(page.getByRole('group',{name:'What does it mean?'})).toHaveCount(0)
 })

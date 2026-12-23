@@ -15,8 +15,9 @@ export const partsToShow=(setting:number,fraction:number)=>Math.max(0,Math.round
  * the one clue Settings asks for. `seed` is picked once per attempt, so the clue can change each time.
  * A character with no parts of its own (一, 人) gets its meaning instead.
  */
-export function drawClue(parts:Part[],shown:number,clue:'part'|'meaning'|'either'|'off',seed:number):{parts:Part[];meaning:boolean} {
-  if(shown>0)return {parts:parts.slice(0,shown),meaning:false}
+export function drawClue(parts:Part[],shown:number,clue:'part'|'meaning'|'either'|'off',seed:number,outline=false):{parts:Part[];meaning:boolean} {
+  // A character with no parts (一, 人) has nothing to show here, so without the outline it takes the clue at every level.
+  if(shown>0&&(parts.length||outline))return {parts:parts.slice(0,shown),meaning:false}
   if(clue==='off')return {parts:[],meaning:false}
   const n=Math.abs(Math.floor(seed))
   const kind=clue==='either'?(n%2?'meaning':'part'):clue
