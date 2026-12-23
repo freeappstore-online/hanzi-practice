@@ -326,33 +326,39 @@ test('reopening the app does not show the last character again',async({page})=>{
   await expect(page.getByTestId('practice-screen')).not.toHaveAttribute('data-character','一')
 })
 
-// #18: English to Chinese — the meaning is the prompt, the character is written with no outline, then the tone is picked.
-test('English to Chinese shows the meaning, hides the sound until the right tone, and keeps a wrong tone on screen',async({page})=>{
-  await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({direction:'english'})))
+// One adaptive mode: once writing is strong and the meaning known, some cards show the meaning instead of the sound.
+test('a strong character is sometimes written from its meaning, with the sound kept until the pronunciation is right',async({page})=>{
+  await page.addInitScript(()=>{
+    Math.random=()=>0
+    localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({meaning:true,pinyin:true}))
+    if(!localStorage.getItem('hanzi-practice:skills:v1'))localStorage.setItem('hanzi-practice:skills:v1',JSON.stringify({'一':{write:{run:3,right:3,wrong:0},meaning:{run:3,right:3,wrong:0},pinyin:{run:0,right:0,wrong:0}}}))
+  })
   await spyAudio(page);await page.setViewportSize({width:390,height:844});await page.goto('/')
+  const screen=page.getByTestId('practice-screen')
+  await expect(screen).toHaveAttribute('data-character','一')
+  await expect(screen).toHaveAttribute('data-prompt','meaning')
   await expect(page.getByRole('img',{name:'Draw the character for one'})).toBeVisible()
+  await expect(page.getByTestId('card-pinyin')).toHaveCount(0)
   await expect(page.getByRole('button',{name:'Play sound'})).toBeDisabled()
   await page.waitForTimeout(400)
   expect(await played(page)).toBe(0)
   await drawOnCard(page,'一')
-  const tones=page.getByRole('group',{name:'Which tone?'})
-  await expect(tones).toBeVisible()
-  await expect(tones.getByRole('button')).toHaveText(['yī','yí','yǐ','yì'].map(t=>new RegExp(`^${t}`)))
-  await tones.getByRole('button',{name:'yí',exact:true}).click()
-  await expect(tones.getByRole('button',{name:'yí, wrong'})).toBeDisabled()
-  await page.waitForTimeout(1200)
-  await expect(tones).toBeVisible()
+  const answers=page.getByRole('group',{name:'How is it pronounced?'})
+  await expect(answers).toBeVisible()
+  await expect(page.getByRole('group',{name:'What does it mean?'})).toHaveCount(0)
+  const wrong=answers.getByRole('button').filter({hasNotText:/^yī$/}).first()
+  await wrong.click()
+  await expect(answers.getByRole('button',{name:/, wrong$/})).toBeDisabled()
   expect(await played(page)).toBe(0)
-  await tones.getByRole('button',{name:'yī',exact:true}).click()
+  await answers.getByRole('button',{name:'yī',exact:true}).click()
   await expect.poll(()=>played(page)).toBe(1)
+  expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:skills:v1')!)['一'].pinyin)).toEqual({run:0,right:0,wrong:1})
   expect(await noVerticalScroll(page)).toBe(true)
 })
-test('Settings saves the practice mode',async({page})=>{
+test('Settings has one practice mode and says how each part is scored',async({page})=>{
   await page.setViewportSize({width:390,height:844});await page.goto('/profile')
-  await page.getByRole('group',{name:'Practice mode'}).getByText('English to Chinese').click()
-  await expect.poll(()=>page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:cards-options')??'{}').direction)).toBe('english')
-  await page.getByRole('navigation',{name:'Main'}).getByRole('link',{name:'Practice'}).click()
-  await expect(page.getByRole('img',{name:'Draw the character for one'})).toBeVisible()
+  await expect(page.getByRole('group',{name:'Practice mode'})).toHaveCount(0)
+  await expect(page.getByText(/scored on its own for every character/)).toBeVisible()
 })
 
 // #21: one scroll area at most on every screen, nothing scrolls sideways, also after Practice → Progress → Practice.
@@ -421,15 +427,15 @@ const fitsWidth=(page:import('@playwright/test').Page)=>page.evaluate(()=>{
   return wide
 })
 for(const size of [{width:375,height:667},{width:390,height:844},{width:430,height:932}]){
-  for(const direction of ['sound','english'] as const){
+  for(const direction of ['sound'] as const){
     test(`Practice card fits the width at ${size.width}x${size.height} in ${direction} mode`,async({page})=>{
       test.setTimeout(120_000)
       await page.setViewportSize(size)
       for(const answerSize of ['s','xl'])for(const answerCount of [2,3,4]){
         await page.goto('/')
-        await page.evaluate(([direction,answerSize,answerCount])=>{
+        await page.evaluate(([_direction,answerSize,answerCount])=>{
           localStorage.setItem('hanzi-practice:appearance',JSON.stringify({answerSize,answerCount}))
-          localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({direction,outline:true,meaning:true,pinyin:false}))
+          localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({outline:true,meaning:true,pinyin:false}))
         },[direction,answerSize,answerCount] as const)
         await page.reload()
         // Go through Progress and back, as on the phone (#21).
@@ -438,7 +444,7 @@ for(const size of [{width:375,height:667},{width:390,height:844},{width:430,heig
         await expect(page.getByTestId('practice-screen')).toBeVisible()
         expect(await fitsWidth(page),`${answerSize} ${answerCount} before drawing`).toEqual([])
         await drawOnCard(page,(await page.getByTestId('practice-screen').getAttribute('data-character'))!)
-        await expect(page.getByRole('group',{name:direction==='english'?'Which tone?':'What does it mean?'})).toBeVisible()
+        await expect(page.getByRole('group',{name:'What does it mean?'})).toBeVisible()
         expect(await fitsWidth(page),`${answerSize} ${answerCount} answers`).toEqual([])
         expect(await noVerticalScroll(page)).toBe(true)
       }

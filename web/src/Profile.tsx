@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Choice } from './Choice'
-import { CLUE_CHOICES, FADE_OPTIONS, MASTERY_OPTIONS, MODES, PARTS_CHOICES, PARTS_SIZES, PRECISIONS, usePracticeOptions, type PartsShown, type RetireAfter } from './practice-options'
+import { KNOWN } from './skills'
+import { CLUE_CHOICES, FADE_OPTIONS, MASTERY_OPTIONS, PARTS_CHOICES, PARTS_SIZES, PRECISIONS, usePracticeOptions, type PartsShown, type RetireAfter } from './practice-options'
 import type { FadeOver } from './hint-fade'
 import { ANSWER_COUNTS, ANSWER_SIZES, useAppearance, type AnswerCount } from './appearance'
 import { Avatar, PageHeader, ProfilePage, ThemeToggle, TextSizeToggle, useDocumentTitle } from '@freeappstore/sdk/ui'
@@ -59,10 +60,9 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
     </nav>
     <div className="grid min-w-0 grid-cols-1 gap-4">
     <Section id="practice" title="Practice" note="What each card asks after you draw the character.">
-      <Choice legend="Practice mode" value={practice.direction} options={MODES} onChange={direction=>setPractice({direction})}/>
-      {practice.direction==='english'&&<p className="text-xs text-muted">English to Chinese shows the meaning, you write the character with no outline, then pick the tone. The choices below apply to Write what you hear.</p>}
       <fieldset className="grid min-w-0 grid-cols-1 gap-1">
         <legend className="mb-1 text-sm font-semibold">After drawing, also ask</legend>
+        <p className="text-xs text-muted">Each is scored on its own for every character. Once you get one right {KNOWN} times in a row it stops being asked, and comes back now and then to check. When writing a character is going well, some cards show the meaning instead of the sound and you write it from the meaning.</p>
         <Toggle label="Meaning" checked={practice.meaning} onChange={()=>setPractice({meaning:!practice.meaning})}/>
         <Toggle label="Pronunciation (pinyin)" checked={practice.pinyin} onChange={()=>setPractice({pinyin:!practice.pinyin})}/>
       </fieldset>

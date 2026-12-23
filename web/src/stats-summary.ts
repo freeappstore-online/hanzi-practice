@@ -2,6 +2,7 @@ import type { StudyItem, StudyStats } from './catalog'
 import { isRetired, type CardStats } from './card-stats'
 import { localDay, type Progress } from './progress'
 import { hskOf } from './progression'
+import { KNOWN, skillsOf, type AllSkills, type Skill } from './skills'
 
 /**
  * Everything the Stats tab shows, worked out in one place so it can be tested.
@@ -18,6 +19,8 @@ export type Summary={
   today:{cards:number;drawings:number};week:{cards:number;days:number};streak:number;bestStreak:number;bestDay:{day:string;count:number}|null
   practiceDays:number;drawings:number;cleanDrawings:number
   words:{total:number;practised:number}
+  /** Writing, meaning and pronunciation, scored apart: how many characters have each one practised, known, and how often right. */
+  skills:{skill:Skill;label:string;practised:number;known:number;accuracy:number}[]
   groups:Record<GroupBy,GroupRow[]>
 }
 const DAY=86400000
@@ -34,14 +37,14 @@ export function dayStreaks(days:Set<string>,now=Date.now()) {
   return {current,best}
 }
 
-export function summarize({chars,words,cards,stats,progress,retireAfter,fadeOver,now=Date.now()}:{
-  chars:StudyItem[];words:StudyItem[];cards:CardStats;stats:StudyStats;progress:Progress;retireAfter:number;fadeOver:number;now?:number
+export function summarize({chars,words,cards,stats,progress,retireAfter,fadeOver,skills={},now=Date.now()}:{
+  chars:StudyItem[];words:StudyItem[];cards:CardStats;stats:StudyStats;progress:Progress;retireAfter:number;fadeOver:number;skills?:AllSkills;now?:number
 }):Summary {
   const rows=chars.map(item=>{
     const s=cards[item.text],correct=s?.correct??0,wrong=s?.wrong??0,total=correct+wrong
     const mastered=isRetired(cards,item.text,retireAfter)
     const seen=total>0||!!stats.counts[item.text]
-    return {item,correct,total,pct:total?correct/total*100:-1,mastered,state:mastered?'mastered':seen?'learning':'ahead' as 'mastered'|'learning'|'ahead',run:s?.run??0}
+    return {item,correct,total,pct:total?correct/total*100:-1,mastered,state:mastered?'mastered':seen?'learning':'ahead' as 'mastered'|'learning'|'ahead',run:skills[item.text]?skills[item.text].write.run:s?.run??0}
   })
   const count=(state:string)=>rows.filter(r=>r.state===state).length
   const tried=rows.filter(r=>r.total>0)
@@ -49,6 +52,12 @@ export function summarize({chars,words,cards,stats,progress,retireAfter,fadeOver
   const struggling=tried.filter(r=>r.pct<50)
   const levels=Array.from({length:(fadeOver||0)+1},()=>0)
   for(const r of rows)if(r.total>0)levels[Math.min(r.run,fadeOver)]++
+  const skillRows=(['write','meaning','pinyin'] as Skill[]).map(skill=>{
+    const scores=chars.map(i=>skillsOf(skills,i.text)[skill]).filter(x=>x.right+x.wrong>0)
+    const right=scores.reduce((n,x)=>n+x.right,0),all=scores.reduce((n,x)=>n+x.right+x.wrong,0)
+    const known=scores.filter(x=>x.run>=(skill==='write'&&fadeOver?fadeOver:KNOWN)).length
+    return {skill,label:skill==='write'?'Writing':skill==='meaning'?'Meaning':'Pronunciation',practised:scores.length,known,accuracy:all?Math.round(right/all*100):0}
+  })
   const today=localDay(new Date(now).toISOString())
   const weekAgo=now-6*DAY
   const days=new Map<string,number>()
@@ -77,6 +86,7 @@ export function summarize({chars,words,cards,stats,progress,retireAfter,fadeOver
     streak:current,bestStreak:best,bestDay:bestDay&&bestDay[1]>0?{day:bestDay[0],count:bestDay[1]}:null,
     practiceDays:[...days.values()].filter(n=>n>0).length,drawings:progress.length,cleanDrawings:progress.filter(a=>!a.mistakes&&!a.hints).length,
     words:{total:words.length,practised:words.filter(w=>stats.counts[w.text]).length},
+    skills:skillRows,
     groups:{
       hsk:group(i=>{const h=hskOf(i.text);return {id:String(h),label:h===99?'Unlisted':`HSK ${h===7?'7–9':h}`,order:h}}),
       set:group(i=>{const l=label(i,'set');return {id:l,label:l.replace(/^Set (\d+) · /,'$1 · '),order:Number(l.match(/^Set (\d+)/)?.[1]??99)}}),

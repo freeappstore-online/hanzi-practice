@@ -33,6 +33,12 @@ export function StatsPanel({s,retireAfter,currentLevel,onBringBack,onSelect}:{
       </div>
       <p data-testid="current-level" className="text-xs text-muted">{currentLevel}</p>
     </Section>
+    <Section title="Writing, meaning and pronunciation">
+      <div data-testid="stats-skills" className="grid grid-cols-3 gap-2">
+        {s.skills.map(k=><Tile key={k.skill} testId={`stat-skill-${k.skill}`} label={k.label} value={String(k.known)} color="var(--success)" detail={`known · ${k.practised} practised · ${k.accuracy}% right`}/>)}
+      </div>
+      <p className="text-xs text-muted">Each is scored on its own. A known meaning or pronunciation stops being asked, apart from a check now and then; writing is known once its hints are fully gone.</p>
+    </Section>
     <Section title="How you're doing">
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
         <Tile label="Accuracy" value={`${s.accuracy}%`} color={tone(s.accuracy)} detail={`${s.right}/${s.answers} cards right`}/>

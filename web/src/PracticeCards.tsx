@@ -4,7 +4,8 @@ import { playPronunciation } from './playback'
 import { Button } from './Button'
 import { audioPath } from './audio'
 import { answerText, useAppearance } from './appearance'
-import { cardOptions, roundOrder, toneChoices, usePracticeOptions, type PracticeOptions } from './practice-options'
+import { roundOrder, usePracticeOptions, type PracticeOptions } from './practice-options'
+import { planCard, readSkills, recordSkill, skillsOf, type CardPlan } from './skills'
 import { DictionaryPopup } from './DictionaryPopup'
 import { drawClue, partsOf, partsToShow } from './parts'
 import { CATALOG, type StudyItem, type StudyStats } from './catalog'
@@ -57,7 +58,7 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
 }) {
   const recent=useRef<string[]>(readRecent())
   const [saved]=usePracticeOptions()
-  const options=cardOptions(saved),english=options.direction==='english'
+  const options=saved
   const [item,setItem]=useState<StudyItem>(()=>pick(stats,recent.current,options.retireAfter,options.words))
   const chars=[...item.text],word=chars.length>1
   const {settings:audioSettings}=useAudioSettings(),player=useRef<HTMLAudioElement>(null)
@@ -79,9 +80,14 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
   const [score,setScore]=useState({cards:0,clean:0,streak:0})
   const [failed,setFailed]=useState(false)
   const [dictionary,setDictionary]=useState(false)
-  const restartKey=`${item.id}:${options.outline}:${options.direction}:${options.fadeOver}:${round}`
+  const restartKey=`${item.id}:${options.outline}:${options.meaning}:${options.pinyin}:${options.fadeOver}:${round}`
   // Each fully right card in a row makes this character harder (see hint-fade.ts).
-  const fade=useMemo<HintFade>(()=>hintFade(readCardStats()[item.text]?.run,options.fadeOver),[restartKey])
+  // Writing, meaning and pronunciation are scored apart (skills.ts): writing's right-in-a-row count sets the
+  // hints, and the card asks only what still needs work, sometimes writing from the meaning instead of the sound.
+  const fade=useMemo<HintFade>(()=>hintFade(skillsOf(readSkills(),item.text).write.run,options.fadeOver),[restartKey])
+  const plan=useMemo<CardPlan>(()=>planCard(skillsOf(readSkills(),item.text),{meaning:options.meaning,pinyin:options.pinyin},options.fadeOver),[restartKey])
+  const planRef=useRef(plan);planRef.current=plan
+  const english=plan.prompt==='meaning'
   const fadeRef=useRef(fade);fadeRef.current=fade
   // Picked once per attempt, so the clue that stays at the hardest level can change each time.
   const clueSeed=useMemo(()=>Math.floor(Math.random()*1000),[restartKey])
@@ -117,10 +123,13 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
   const nextRound=(from:Phase,delay:number)=>{
     const o=live.current.options,cur=live.current.item
     const order:Phase[]=roundOrder(o)
-    const upcoming=order.slice(from==='draw'?0:order.indexOf(from)+1).find(p=>o[p as 'meaning'|'pinyin']&&!(p==='meaning'&&meaningGiven.current))
-    if(!upcoming){finish(delay);return}
+    const upcoming=order.slice(from==='draw'?0:order.indexOf(from)+1).find(p=>planRef.current.ask[p as 'meaning'|'pinyin']&&!(p==='meaning'&&meaningGiven.current))
+    // Written from the meaning with no question after it: say the word as the card ends.
+    if(!upcoming){if(planRef.current.prompt==='meaning'&&from==='draw')play(cur.text);finish(delay);return}
     clearTimeout(advanceTimer.current)
-    const show=()=>{setResult(null);setChoice({list:o.direction==='english'?toneChoices(cur.pinyin):choices(cur,upcoming as 'meaning'|'pinyin',live.current.appearance.answerCount,fadeRef.current.fraction),wrong:[],picked:null});setPhase(upcoming)}
+    // The wrong answers get closer as this question gets known for the character.
+    const closeness=hintFade(skillsOf(readSkills(),cur.text)[upcoming as 'meaning'|'pinyin'].run,o.fadeOver).fraction
+    const show=()=>{setResult(null);setChoice({list:choices(cur,upcoming as 'meaning'|'pinyin',live.current.appearance.answerCount,closeness),wrong:[],picked:null});setPhase(upcoming)}
     if(delay>0)advanceTimer.current=setTimeout(show,delay);else show()
   }
   // A character plays its recording if it has one; a word goes through the audio sources in Settings (recording, then the browser voice).
@@ -137,7 +146,8 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
   useEffect(()=>{setPracticeBusy(phase!=='done'&&(strokes.done>0||part>0||phase!=='draw'));return ()=>setPracticeBusy(false)},[phase,strokes.done,part])
   // Pronounce each card once (#9, #12): as it appears, or, if asked, once the meaning is shown.
   // English to Chinese (#18) keeps the sound until the tone is right.
-  useEffect(()=>{const o=live.current.options;if(o.direction!=='english'&&(o.sound==='start'||!o.meaning))play(item.text)},[item.id,round,options.direction])
+  // A card shown by its meaning keeps the sound until the end.
+  useEffect(()=>{const o=live.current.options,p=planRef.current;if(p.prompt!=='meaning'&&(o.sound==='start'||!p.ask.meaning))play(item.text)},[restartKey])
   // A fresh card: clear the last one's state before its drawing quiz starts.
   useEffect(()=>{
     setPhase('draw');setResult(null);setTiles(NO_TILES);setPart(0);setFailed(false);setChoice(NO_CHOICE)
@@ -164,6 +174,7 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
       if(p+1<[...live.current.item.text].length){setResult(null);setPart(p+1);return}
       const done={...attempt.current,mistakes:partMistakes.current[0]+partMistakes.current[1],hints:hints.current,completed:true,at:new Date().toISOString()}
       attempt.current=null;lastDraw.current={clean:!done.mistakes&&!done.hints,mode:done.mode}
+      recordSkill(done.character,'write',lastDraw.current.clean)
       clearTimeout(flashTimer.current);setResult(null);setDrawn(n=>n+1)
       live.current.onReviewEvent(done)
       if(live.current.item.kind==='word')wordDone.current(done.character)
@@ -180,7 +191,9 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
   const answer=(value:string)=>{
     if(choice.picked||choice.wrong.includes(value)||(phase!=='meaning'&&phase!=='pinyin'))return
     // A wrong pick stays on screen in red; the card waits until the right answer is tapped (#16).
-    if(value!==item[phase]){missed.current=true;setChoice(c=>({...c,wrong:[...c.wrong,value]}));setResult('wrong');return}
+    // Only the first pick counts toward the score for this question.
+    if(value!==item[phase]){if(!choice.wrong.length)recordSkill(item.text,phase,false);missed.current=true;setChoice(c=>({...c,wrong:[...c.wrong,value]}));setResult('wrong');return}
+    if(!choice.wrong.length)recordSkill(item.text,phase,true)
     if((phase==='meaning'&&options.sound==='meaning')||english)play()
     setChoice(c=>({...c,picked:value}));setResult(null)
     nextRound(phase,0)
@@ -198,17 +211,17 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
   const drawing=phase==='draw'
   // A guessed item stays hidden until its own question has been answered, in the chosen order.
   const order=roundOrder(options)
-  const hidden=(f:'meaning'|'pinyin')=>options[f]&&phase!=='done'&&(drawing||order.indexOf(f)>=order.indexOf(phase as 'meaning'|'pinyin'))
+  const hidden=(f:'meaning'|'pinyin')=>plan.ask[f]&&phase!=='done'&&(drawing||order.indexOf(f)>=order.indexOf(phase as 'meaning'|'pinyin'))
   // During the pronunciation question the meaning above the board is hidden too, unless Settings shows it.
   // Once the parts have faded out, one clue stays (Settings > Practice), so a character that sounds like
   // others can still be told apart: a part, or the meaning if it is hidden while drawing.
   const needsClue=!english&&hidden('meaning')
   const clue=drawClue(partsOf(chars[part]??item.text),partsToShow(options.parts,fade.fraction),needsClue?options.clue:'off',clueSeed+part)
   meaningGiven.current=needsClue&&clue.meaning
-  const hideMeaning=!meaningGiven.current&&(hidden('meaning')||(!english&&phase==='pinyin'&&!options.meaningOnPinyin)),hidePinyin=hidden('pinyin')
+  const hideMeaning=!meaningGiven.current&&(hidden('meaning')||(!english&&phase==='pinyin'&&!options.meaningOnPinyin)),hidePinyin=hidden('pinyin')||(english&&drawing)
   // The outer card has no frame (more room for the answers); a wrong stroke flashes the drawing box red.
   const tone=result==='wrong'?'border-danger bg-danger-soft ring-2 ring-danger':'border-line bg-paper'
-  const question=phase==='meaning'?'What does it mean?':phase==='pinyin'?(english?'Which tone?':'How is it pronounced?'):''
+  const question=phase==='meaning'?'What does it mean?':phase==='pinyin'?'How is it pronounced?':''
   // While drawing, the board takes all the room left (only the small parts row sits under it);
   // the question screens give part of it to the answers.
   const showPinyin=!hidePinyin&&!!item.pinyin,showMeaning=!hideMeaning&&!!item.meaning
@@ -218,7 +231,7 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
     <p className="text-sm text-muted">Each one has been right {options.retireAfter} time{options.retireAfter>1?'s':''} at its hardest level. Bring them back, or change this in Settings.</p>
     <Button onClick={()=>{unretire(retired.map(i=>i.text));setItem(pick(stats,[],0,options.words));setRound(r=>r+1)}}>Bring them all back</Button>
   </div>
-  return <div ref={rootRef} data-testid="practice-screen" data-character={item.text} data-viewport={viewport} data-precision={options.precision} data-hint-fade={fade.level} data-hardest={fade.fraction>=1} data-phase={phase} data-strokes={`${strokes.done}/${strokes.total}`} data-part={part} data-drawn={drawn} className="mx-auto flex w-full min-w-0 max-w-md flex-1 flex-col gap-2 short:grid short:max-w-none short:grid-cols-[auto_minmax(0,1fr)] short:grid-rows-[auto_minmax(0,1fr)_auto_auto] short:items-center short:gap-x-4">
+  return <div ref={rootRef} data-testid="practice-screen" data-character={item.text} data-prompt={plan.prompt} data-ask={[plan.ask.meaning&&'meaning',plan.ask.pinyin&&'pinyin'].filter(Boolean).join(' ')} data-viewport={viewport} data-precision={options.precision} data-hint-fade={fade.level} data-hardest={fade.fraction>=1} data-phase={phase} data-strokes={`${strokes.done}/${strokes.total}`} data-part={part} data-drawn={drawn} className="mx-auto flex w-full min-w-0 max-w-md flex-1 flex-col gap-2 short:grid short:max-w-none short:grid-cols-[auto_minmax(0,1fr)] short:grid-rows-[auto_minmax(0,1fr)_auto_auto] short:items-center short:gap-x-4">
     <h1 className="sr-only">Practice</h1>
     <p className="sr-only" aria-live="polite">{score.cards} done, {score.clean} clean, streak {score.streak}</p>
     <div data-testid="practice-card" className="flex w-full min-w-0 flex-col items-center gap-1 text-center sm:gap-1.5 short:contents">

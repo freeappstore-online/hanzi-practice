@@ -6,6 +6,7 @@ import { isRetired, unretire, useCardStats } from './card-stats'
 import { usePracticeOptions } from './practice-options'
 import { currentLevel } from './progression'
 import { summarize } from './stats-summary'
+import { useSkills } from './skills'
 import { StatsPanel } from './StatsPanel'
 
 /**
@@ -19,7 +20,7 @@ const tone=(pct:number)=>pct>=70?'var(--success)':pct>=40?'var(--warning)':'var(
 
 export function StudyProgress({progress,stats,practice,selectStatus}:{progress:Progress;stats:StudyStats;practice:(items:StudyItem[],mode:Mode)=>void;selectStatus:(status:string)=>void}) {
   const [view,setView]=useState<SortKey|'stats'>('worst'),sort=view==='stats'?'worst':view
-  const cards=useCardStats()
+  const cards=useCardStats(),skills=useSkills()
   const [{retireAfter,fadeOver}]=usePracticeOptions()
   const lastMode=new Map(progress.map(a=>[a.character,a.mode]))
 
@@ -44,7 +45,7 @@ export function StudyProgress({progress,stats,practice,selectStatus}:{progress:P
     <div role="group" aria-label="Progress view" className="flex shrink-0 flex-wrap gap-1">
       {[{key:'stats' as const,label:'Stats'},...SORTS].map(({key,label})=><button key={key} type="button" aria-pressed={view===key} className={`shrink-0 rounded-full px-2.5 py-1 text-xs font-semibold ${view===key?'bg-ink text-paper':'text-muted'}`} onClick={()=>setView(key)}>{label}</button>)}
     </div>
-    {view==='stats'?<StatsPanel s={summarize({chars:CHARS,words:WORD_ITEMS,cards,stats,progress,retireAfter,fadeOver})} retireAfter={retireAfter}
+    {view==='stats'?<StatsPanel s={summarize({chars:CHARS,words:WORD_ITEMS,cards,stats,progress,retireAfter,fadeOver,skills})} retireAfter={retireAfter}
       currentLevel={level?`Now learning: ${level.label} · ${level.known} of ${level.total} known`:'Every level known'}
       onBringBack={retired.length?()=>unretire(retired.map(r=>r.item.text)):undefined} onSelect={selectStatus}/>:
     <ul aria-label="Characters" data-testid="character-stats" className="min-h-0 flex-1 overflow-y-auto overflow-x-hidden overscroll-contain rounded border border-line bg-panel">

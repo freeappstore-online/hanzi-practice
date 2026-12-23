@@ -22,13 +22,22 @@ const run=(page:Page,c:string)=>page.evaluate(ch=>JSON.parse(localStorage.getIte
 
 const stat=(page:Page,c:string)=>page.evaluate(ch=>JSON.parse(localStorage.getItem('hanzi-practice:card-stats:v1')??'{}')[ch],c)
 
+/** Writing's right-in-a-row count sets the hints (skills.ts); the card's own count stays in step. */
+async function setRun(page:Page,c:string,count:number,fresh=false) {
+  await page.evaluate(({c,count,fresh})=>{
+    const cards=fresh?{}:JSON.parse(localStorage.getItem('hanzi-practice:card-stats:v1')??'{}'),skills=fresh?{}:JSON.parse(localStorage.getItem('hanzi-practice:skills:v1')??'{}')
+    cards[c]={correct:0,wrong:0,lastSeen:1,run:count,clean:0}
+    skills[c]={write:{run:count,right:count,wrong:0},meaning:{run:0,right:0,wrong:0},pinyin:{run:0,right:0,wrong:0}}
+    localStorage.setItem('hanzi-practice:card-stats:v1',JSON.stringify(cards));localStorage.setItem('hanzi-practice:skills:v1',JSON.stringify(skills))
+  },{c,count,fresh})
+}
 /** Give the card on screen a right-in-a-row count, then start it again so it reads the count. */
 async function seedRun(page:Page,count=3) {
   await page.goto('/')
   const screen=page.getByTestId('practice-screen')
   await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-strokes',/^0\/[1-9]/)
   const c=(await screen.getAttribute('data-character'))!
-  await page.evaluate(ch=>localStorage.setItem('hanzi-practice:card-stats:v1',JSON.stringify({[ch.c]:{correct:0,wrong:0,lastSeen:1,run:ch.count,clean:0}})),{c,count})
+  await setRun(page,c,count,true)
   await page.getByRole('button',{name:'Start this card again'}).click()
   await expect(screen).toHaveAttribute('data-character',c)
   return c
@@ -104,7 +113,7 @@ test('at the hardest level the part clue shows one part of a character that has 
   await expect(screen).toHaveAttribute('data-strokes',/^0\/[1-9]/)
   const next=(await screen.getAttribute('data-character'))!
   expect(JSON.parse(readFileSync('web/src/parts.json','utf8')).parts[next].length).toBeGreaterThan(0)
-  await page.evaluate(ch=>localStorage.setItem('hanzi-practice:card-stats:v1',JSON.stringify({...JSON.parse(localStorage.getItem('hanzi-practice:card-stats:v1')??'{}'),[ch]:{correct:0,wrong:0,lastSeen:1,run:5,clean:0}})),next)
+  await setRun(page,next,5)
   await page.getByRole('button',{name:'Start this card again'}).click()
   await expect(screen).toHaveAttribute('data-character',next)
   await expect(screen).toHaveAttribute('data-hardest','true')
