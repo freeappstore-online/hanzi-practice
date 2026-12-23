@@ -154,3 +154,12 @@ test('a character with no parts shows its meaning while drawing when the outline
   await expect(page.getByRole('group',{name:'How is it pronounced?'})).toBeVisible()
   await expect(page.getByRole('group',{name:'What does it mean?'})).toHaveCount(0)
 })
+
+// The Progress list draws a page of rows at a time and adds more as it scrolls.
+test('the Progress list opens with a page of rows and adds more on scroll',async({page})=>{
+  await page.setViewportSize({width:390,height:844});await page.goto('/progress')
+  const rows=page.getByTestId('character-stats').locator(':scope > li:not([data-testid="stats-more"])')
+  await expect(rows).toHaveCount(80)
+  await page.getByTestId('character-stats').evaluate(el=>el.scrollTo(0,el.scrollHeight))
+  await expect.poll(()=>rows.count()).toBeGreaterThan(80)
+})

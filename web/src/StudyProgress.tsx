@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { PageHeader } from '@freeappstore/sdk/ui'
 import { CATALOG, type StudyItem, type StudyStats } from './catalog'
 import type { Mode, Progress } from './progress'
@@ -16,10 +16,20 @@ import { StatsPanel } from './StatsPanel'
 type SortKey='worst'|'best'|'most'|'least'|'new'
 const SORTS:{key:SortKey;label:string}[]=[{key:'worst',label:'Weakest'},{key:'best',label:'Strongest'},{key:'most',label:'Most seen'},{key:'least',label:'Least seen'},{key:'new',label:'New'}]
 const CHARS=CATALOG.filter(i=>i.kind==='character'),WORD_ITEMS=CATALOG.filter(i=>i.kind==='word')
+const PAGE=80
 const tone=(pct:number)=>pct>=70?'var(--success)':pct>=40?'var(--warning)':'var(--danger)'
 
 export function StudyProgress({progress,stats,practice,selectStatus}:{progress:Progress;stats:StudyStats;practice:(items:StudyItem[],mode:Mode)=>void;selectStatus:(status:string)=>void}) {
   const [view,setView]=useState<SortKey|'stats'>('worst'),sort=view==='stats'?'worst':view
+  // With about 1,900 characters the list draws a page at a time as it scrolls, so it opens quickly on a phone.
+  const [shown,setShown]=useState(PAGE),more=useRef<HTMLLIElement|null>(null),list=useRef<HTMLUListElement|null>(null)
+  useEffect(()=>{setShown(PAGE);list.current?.scrollTo(0,0)},[view])
+  useEffect(()=>{
+    const target=more.current
+    if(!target||typeof IntersectionObserver==='undefined')return
+    const watch=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting))setShown(n=>n+PAGE*2)},{root:list.current,rootMargin:'400px'})
+    watch.observe(target);return ()=>watch.disconnect()
+  },[view,shown])
   const cards=useCardStats(),skills=useSkills()
   const [{retireAfter,fadeOver}]=usePracticeOptions()
   const lastMode=new Map(progress.map(a=>[a.character,a.mode]))
@@ -48,8 +58,8 @@ export function StudyProgress({progress,stats,practice,selectStatus}:{progress:P
     {view==='stats'?<StatsPanel s={summarize({chars:CHARS,words:WORD_ITEMS,cards,stats,progress,retireAfter,fadeOver,skills})} retireAfter={retireAfter}
       currentLevel={level?`Now learning: ${level.label} · ${level.known} of ${level.total} known`:'Every level known'}
       onBringBack={retired.length?()=>unretire(retired.map(r=>r.item.text)):undefined} onSelect={selectStatus}/>:
-    <ul aria-label="Characters" data-testid="character-stats" className="min-h-0 flex-1 overflow-y-auto overflow-x-hidden overscroll-contain rounded border border-line bg-panel">
-      {sorted.map(r=><li key={r.item.id} data-testid={`stats-${r.item.text}`} className="flex items-center gap-2 border-b border-line pr-2 last:border-b-0">
+    <ul ref={list} aria-label="Characters" data-testid="character-stats" className="min-h-0 flex-1 overflow-y-auto overflow-x-hidden overscroll-contain rounded border border-line bg-panel">
+      {sorted.slice(0,shown).map(r=><li key={r.item.id} data-testid={`stats-${r.item.text}`} className="flex items-center gap-2 border-b border-line pr-2 last:border-b-0">
         <button type="button" aria-label={`Practice ${r.item.text}`} className="flex min-w-0 flex-1 items-center gap-3 px-3 py-1.5 text-left hover:bg-paper-deep" onClick={()=>practice([r.item],lastMode.get(r.item.text)??'guided')}>
           <span className="min-w-9 shrink-0 text-center text-3xl leading-none" lang="zh-Hans">{r.item.text}</span>
           {/* The bar sits under the name and the two numbers stack, so at a large text size nothing lands on top of anything else. */}
@@ -62,6 +72,7 @@ export function StudyProgress({progress,stats,practice,selectStatus}:{progress:P
         </button>
         {r.retired&&<button type="button" aria-label={`Bring back ${r.item.text}`} title="Mastered: bring back into Practice" className="shrink-0 rounded-full border border-success px-2 py-0.5 text-[0.65rem] font-semibold text-success" onClick={()=>unretire([r.item.text])}>Mastered ↺</button>}
       </li>)}
+      {shown<sorted.length&&<li ref={more} aria-hidden="true" data-testid="stats-more" className="h-8"/>}
     </ul>}
   </div>
 }
