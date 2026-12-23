@@ -187,7 +187,7 @@ test('pronunciation can be asked first and the word can wait until the meaning i
   await expect.poll(()=>played(page)).toBe(1)
 })
 test('the meaning above the board stays hidden during the pronunciation question unless Settings shows it',async({page})=>{
-  await page.addInitScript(()=>{if(!localStorage.getItem('hanzi-practice:cards-options'))localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({outline:true,meaning:true,pinyin:true,first:'meaning'}))})
+  await page.addInitScript(()=>{if(!sessionStorage.getItem('seeded')){sessionStorage.setItem('seeded','1');localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({outline:true,meaning:true,pinyin:true,first:'meaning'}))}})
   await page.setViewportSize({width:390,height:844});await page.goto('/')
   await drawOnCard(page,'一')
   await page.getByRole('group',{name:'What does it mean?'}).getByRole('button',{name:'one',exact:true}).click()
@@ -351,7 +351,8 @@ test('a strong character is sometimes written from its meaning, with the sound k
   await expect(answers.getByRole('button',{name:/, wrong$/})).toBeDisabled()
   expect(await played(page)).toBe(0)
   await answers.getByRole('button',{name:'yī',exact:true}).click()
-  await expect.poll(()=>played(page)).toBe(1)
+  // The sound comes with the right pronunciation (the next card may then play its own).
+  await expect.poll(()=>played(page)).toBeGreaterThanOrEqual(1)
   expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:skills:v1')!)['一'].pinyin)).toEqual({run:0,right:0,wrong:1})
   expect(await noVerticalScroll(page)).toBe(true)
 })
