@@ -26,3 +26,8 @@ test('every word is made only of characters in the list, with a dictionary entry
     assert.ok(dictionary[item.text],`${item.text} has no dictionary entry`)
   }
 })
+test('the library covers the HSK 1–6 characters and 唐',()=>{
+  assert.ok(CHARACTERS.length>=1900)
+  assert.ok(CHARACTERS.some(c=>c.hanzi==='唐'&&c.pinyin==='táng'))
+  assert.equal(new Set(CHARACTERS.map(c=>c.hanzi)).size,CHARACTERS.length)
+})

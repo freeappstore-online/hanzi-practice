@@ -33,7 +33,7 @@ for (const hanzi of [...new Set(texts.join('').replace(/\s/g, ''))]) {
   if (have.has(hanzi)) { console.log(`${hanzi}: already in the collection`); continue }
   const entry = cedict.find(e => e.simplified === hanzi && usable(e))
   if (!entry) { console.log(`${hanzi}: no CC-CEDICT entry, skipped`); continue }
-  const meaning = entry.english.filter(m => !/^(CL|abbr\.|also written|variant):?/i.test(m)).slice(0, 2).map(m => m.replace(/\(.*?\)\s*/g, '').trim()).filter(Boolean).join('; ')
+  const meaning = entry.english.filter(m => !/^CL:/.test(m) && !/^(abbr\.|also written|variant)/i.test(m)).slice(0, 2).map(m => m.replace(/\(.*?\)\s*/g, '').trim()).filter(Boolean).join('; ')
   const item = { hanzi, pinyin: mark(entry.pinyin), meaning, group, level: set }
   list.push(item); have.add(hanzi); added.push(item)
   console.log(`${hanzi}: ${item.pinyin} · ${item.meaning}`)

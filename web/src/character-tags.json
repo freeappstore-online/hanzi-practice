@@ -126,7 +126,7 @@
     "strokes": 4
   },
   "火": {
-    "hsk": 4,
+    "hsk": 1,
     "types": [
       "Adjective",
       "Noun",
@@ -136,7 +136,7 @@
     "strokes": 4
   },
   "木": {
-    "hsk": null,
+    "hsk": 5,
     "types": [],
     "topic": "Nature",
     "strokes": 4
@@ -193,7 +193,7 @@
     "strokes": 3
   },
   "手": {
-    "hsk": 2,
+    "hsk": 1,
     "types": [
       "Measure word",
       "Noun"
@@ -202,13 +202,13 @@
     "strokes": 4
   },
   "目": {
-    "hsk": null,
+    "hsk": 3,
     "types": [],
     "topic": "People & family",
     "strokes": 5
   },
   "心": {
-    "hsk": 4,
+    "hsk": 3,
     "types": [
       "Noun"
     ],
@@ -224,7 +224,7 @@
     "strokes": 3
   },
   "子": {
-    "hsk": 3,
+    "hsk": 1,
     "types": [
       "Measure word"
     ],
@@ -278,7 +278,7 @@
     "strokes": 3
   },
   "中": {
-    "hsk": 3,
+    "hsk": 1,
     "types": [
       "Adjective",
       "Location",
@@ -328,7 +328,7 @@
     "strokes": 8
   },
   "生": {
-    "hsk": 4,
+    "hsk": 1,
     "types": [
       "Adjective",
       "Verb"
@@ -345,7 +345,7 @@
     "strokes": 8
   },
   "爸": {
-    "hsk": null,
+    "hsk": 1,
     "types": [
       "Noun"
     ],
@@ -353,7 +353,7 @@
     "strokes": 8
   },
   "妈": {
-    "hsk": null,
+    "hsk": 1,
     "types": [
       "Noun"
     ],
@@ -361,7 +361,7 @@
     "strokes": 6
   },
   "哥": {
-    "hsk": null,
+    "hsk": 1,
     "types": [
       "Noun"
     ],
@@ -369,7 +369,7 @@
     "strokes": 10
   },
   "姐": {
-    "hsk": null,
+    "hsk": 1,
     "types": [
       "Noun"
     ],
@@ -377,7 +377,7 @@
     "strokes": 8
   },
   "弟": {
-    "hsk": null,
+    "hsk": 1,
     "types": [
       "Noun"
     ],
@@ -385,7 +385,7 @@
     "strokes": 7
   },
   "妹": {
-    "hsk": null,
+    "hsk": 1,
     "types": [
       "Noun"
     ],
@@ -402,7 +402,7 @@
     "strokes": 10
   },
   "友": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "People & family",
     "strokes": 4
@@ -416,7 +416,7 @@
     "strokes": 7
   },
   "名": {
-    "hsk": 2,
+    "hsk": 1,
     "types": [
       "Measure word"
     ],
@@ -592,19 +592,19 @@
     "strokes": 11
   },
   "今": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Time",
     "strokes": 4
   },
   "明": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Time",
     "strokes": 8
   },
   "昨": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Time",
     "strokes": 9
@@ -619,7 +619,7 @@
     "strokes": 6
   },
   "时": {
-    "hsk": 2,
+    "hsk": 1,
     "types": [
       "Time word"
     ],
@@ -654,7 +654,7 @@
     "strokes": 11
   },
   "午": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Time",
     "strokes": 4
@@ -668,7 +668,7 @@
     "strokes": 5
   },
   "米": {
-    "hsk": 3,
+    "hsk": 1,
     "types": [
       "Measure word",
       "Noun"
@@ -701,7 +701,7 @@
     "strokes": 9
   },
   "果": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Food & drink",
     "strokes": 8
@@ -723,7 +723,7 @@
     "strokes": 8
   },
   "蛋": {
-    "hsk": null,
+    "hsk": 1,
     "types": [
       "Noun"
     ],
@@ -739,7 +739,7 @@
     "strokes": 16
   },
   "面": {
-    "hsk": 2,
+    "hsk": 1,
     "types": [
       "Measure word",
       "Noun",
@@ -758,19 +758,19 @@
     "strokes": 3
   },
   "窗": {
-    "hsk": null,
+    "hsk": 4,
     "types": [],
     "topic": "Home & daily life",
     "strokes": 12
   },
   "房": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Home & daily life",
     "strokes": 8
   },
   "床": {
-    "hsk": 2,
+    "hsk": 1,
     "types": [
       "Measure word",
       "Noun"
@@ -779,13 +779,13 @@
     "strokes": 7
   },
   "桌": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Home & daily life",
     "strokes": 10
   },
   "椅": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Home & daily life",
     "strokes": 12
@@ -825,7 +825,7 @@
     "strokes": 6
   },
   "校": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Travel & places",
     "strokes": 10
@@ -866,7 +866,7 @@
     "strokes": 10
   },
   "市": {
-    "hsk": 3,
+    "hsk": 1,
     "types": [
       "Noun"
     ],
@@ -888,7 +888,7 @@
     "strokes": 7
   },
   "院": {
-    "hsk": null,
+    "hsk": 1,
     "types": [
       "Noun"
     ],
@@ -896,7 +896,7 @@
     "strokes": 9
   },
   "室": {
-    "hsk": 3,
+    "hsk": 2,
     "types": [
       "Noun"
     ],
@@ -925,7 +925,7 @@
     "strokes": 4
   },
   "高": {
-    "hsk": 2,
+    "hsk": 1,
     "types": [
       "Adjective",
       "Verb"
@@ -1082,7 +1082,7 @@
     "strokes": 3
   },
   "东": {
-    "hsk": 3,
+    "hsk": 1,
     "types": [
       "Adjective",
       "Location"
@@ -1091,7 +1091,7 @@
     "strokes": 5
   },
   "西": {
-    "hsk": 3,
+    "hsk": 1,
     "types": [
       "Adjective",
       "Location"
@@ -1170,7 +1170,7 @@
     "strokes": 7
   },
   "文": {
-    "hsk": 7,
+    "hsk": 1,
     "types": [
       "Verb"
     ],
@@ -1186,19 +1186,19 @@
     "strokes": 6
   },
   "语": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Study & language",
     "strokes": 9
   },
   "汉": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Study & language",
     "strokes": 5
   },
   "英": {
-    "hsk": null,
+    "hsk": 6,
     "types": [],
     "topic": "Study & language",
     "strokes": 8
@@ -1212,19 +1212,19 @@
     "strokes": 10
   },
   "师": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Study & language",
     "strokes": 6
   },
   "习": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Study & language",
     "strokes": 3
   },
   "题": {
-    "hsk": 2,
+    "hsk": 1,
     "types": [
       "Noun",
       "Verb"
@@ -1233,7 +1233,7 @@
     "strokes": 15
   },
   "答": {
-    "hsk": 4,
+    "hsk": 3,
     "types": [
       "Verb"
     ],
@@ -1266,13 +1266,13 @@
     "strokes": 10
   },
   "工": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Home & daily life",
     "strokes": 3
   },
   "作": {
-    "hsk": null,
+    "hsk": 1,
     "types": [
       "Verb"
     ],
@@ -1289,7 +1289,7 @@
     "strokes": 4
   },
   "关": {
-    "hsk": 3,
+    "hsk": 1,
     "types": [
       "Noun",
       "Proper noun",
@@ -1331,7 +1331,7 @@
     "strokes": 10
   },
   "谢": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Conversation",
     "strokes": 12
@@ -1345,7 +1345,7 @@
     "strokes": 6
   },
   "话": {
-    "hsk": null,
+    "hsk": 1,
     "types": [
       "Noun",
       "Verb"
@@ -1354,7 +1354,7 @@
     "strokes": 8
   },
   "告": {
-    "hsk": 7,
+    "hsk": 2,
     "types": [
       "Verb"
     ],
@@ -1362,13 +1362,13 @@
     "strokes": 7
   },
   "诉": {
-    "hsk": null,
+    "hsk": 2,
     "types": [],
     "topic": "Conversation",
     "strokes": 7
   },
   "认": {
-    "hsk": 5,
+    "hsk": 1,
     "types": [
       "Verb"
     ],
@@ -1376,7 +1376,7 @@
     "strokes": 4
   },
   "识": {
-    "hsk": 6,
+    "hsk": 1,
     "types": [
       "Verb"
     ],
@@ -1393,13 +1393,13 @@
     "strokes": 9
   },
   "息": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Conversation",
     "strokes": 10
   },
   "医": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Thoughts & society",
     "strokes": 7
@@ -1422,7 +1422,7 @@
     "strokes": 9
   },
   "电": {
-    "hsk": 3,
+    "hsk": 1,
     "types": [
       "Noun"
     ],
@@ -1430,7 +1430,7 @@
     "strokes": 5
   },
   "网": {
-    "hsk": 6,
+    "hsk": 2,
     "types": [
       "Noun",
       "Verb"
@@ -1439,7 +1439,7 @@
     "strokes": 6
   },
   "机": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Thoughts & society",
     "strokes": 6
@@ -1454,7 +1454,7 @@
     "strokes": 6
   },
   "社": {
-    "hsk": 6,
+    "hsk": 4,
     "types": [
       "Noun"
     ],
@@ -1462,13 +1462,13 @@
     "strokes": 7
   },
   "民": {
-    "hsk": null,
+    "hsk": 4,
     "types": [],
     "topic": "Thoughts & society",
     "strokes": 5
   },
   "世": {
-    "hsk": null,
+    "hsk": 3,
     "types": [],
     "topic": "Thoughts & society",
     "strokes": 5
@@ -1482,19 +1482,19 @@
     "strokes": 13
   },
   "思": {
-    "hsk": null,
+    "hsk": 2,
     "types": [],
     "topic": "Thoughts & society",
     "strokes": 9
   },
   "知": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Thoughts & society",
     "strokes": 8
   },
   "道": {
-    "hsk": 4,
+    "hsk": 1,
     "types": [
       "Noun",
       "Verb"
@@ -1503,19 +1503,19 @@
     "strokes": 12
   },
   "意": {
-    "hsk": null,
+    "hsk": 2,
     "types": [],
     "topic": "Thoughts & society",
     "strokes": 13
   },
   "义": {
-    "hsk": null,
+    "hsk": 5,
     "types": [],
     "topic": "Thoughts & society",
     "strokes": 3
   },
   "理": {
-    "hsk": 6,
+    "hsk": 3,
     "types": [
       "Noun",
       "Verb"
@@ -1533,7 +1533,7 @@
     "strokes": 10
   },
   "情": {
-    "hsk": null,
+    "hsk": 2,
     "types": [
       "Noun"
     ],
@@ -1626,7 +1626,7 @@
     "strokes": 7
   },
   "出": {
-    "hsk": 2,
+    "hsk": 1,
     "types": [
       "Measure word",
       "Verb"
@@ -1654,7 +1654,7 @@
     "strokes": 11
   },
   "眼": {
-    "hsk": 5,
+    "hsk": 2,
     "types": [
       "Measure word",
       "Noun"
@@ -1663,13 +1663,13 @@
     "strokes": 11
   },
   "耳": {
-    "hsk": null,
+    "hsk": 3,
     "types": [],
     "topic": "Body & health",
     "strokes": 6
   },
   "鼻": {
-    "hsk": null,
+    "hsk": 4,
     "types": [],
     "topic": "Body & health",
     "strokes": 14
@@ -1683,13 +1683,13 @@
     "strokes": 4
   },
   "舌": {
-    "hsk": null,
+    "hsk": 6,
     "types": [],
     "topic": "Body & health",
     "strokes": 6
   },
   "足": {
-    "hsk": 6,
+    "hsk": 2,
     "types": [
       "Adjective",
       "Adverb"
@@ -1715,13 +1715,13 @@
     "strokes": 9
   },
   "衣": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Clothing & colours",
     "strokes": 6
   },
   "服": {
-    "hsk": 6,
+    "hsk": 1,
     "types": [
       "Measure word",
       "Verb"
@@ -1730,7 +1730,7 @@
     "strokes": 8
   },
   "帽": {
-    "hsk": null,
+    "hsk": 4,
     "types": [],
     "topic": "Clothing & colours",
     "strokes": 12
@@ -1744,25 +1744,25 @@
     "strokes": 15
   },
   "袜": {
-    "hsk": null,
+    "hsk": 4,
     "types": [],
     "topic": "Clothing & colours",
     "strokes": 10
   },
   "裤": {
-    "hsk": null,
+    "hsk": 2,
     "types": [],
     "topic": "Clothing & colours",
     "strokes": 12
   },
   "裙": {
-    "hsk": null,
+    "hsk": 3,
     "types": [],
     "topic": "Clothing & colours",
     "strokes": 12
   },
   "衫": {
-    "hsk": null,
+    "hsk": 3,
     "types": [],
     "topic": "Clothing & colours",
     "strokes": 8
@@ -1784,7 +1784,7 @@
     "strokes": 11
   },
   "红": {
-    "hsk": 5,
+    "hsk": 2,
     "types": [
       "Adjective",
       "Verb"
@@ -1793,7 +1793,7 @@
     "strokes": 6
   },
   "黄": {
-    "hsk": 6,
+    "hsk": 3,
     "types": [
       "Adjective",
       "Proper noun"
@@ -1810,7 +1810,7 @@
     "strokes": 13
   },
   "绿": {
-    "hsk": null,
+    "hsk": 2,
     "types": [
       "Adjective"
     ],
@@ -1818,7 +1818,7 @@
     "strokes": 11
   },
   "白": {
-    "hsk": 5,
+    "hsk": 1,
     "types": [
       "Adjective",
       "Adverb",
@@ -1829,7 +1829,7 @@
     "strokes": 5
   },
   "黑": {
-    "hsk": 5,
+    "hsk": 2,
     "types": [
       "Adjective"
     ],
@@ -1837,7 +1837,7 @@
     "strokes": 12
   },
   "色": {
-    "hsk": null,
+    "hsk": 2,
     "types": [
       "Measure word",
       "Noun"
@@ -1863,7 +1863,7 @@
     "strokes": 6
   },
   "金": {
-    "hsk": null,
+    "hsk": 4,
     "types": [
       "Adjective",
       "Proper noun"
@@ -1889,7 +1889,7 @@
     "strokes": 8
   },
   "牛": {
-    "hsk": 3,
+    "hsk": 1,
     "types": [
       "Noun",
       "Proper noun"
@@ -1914,7 +1914,7 @@
     "strokes": 11
   },
   "鸡": {
-    "hsk": 3,
+    "hsk": 1,
     "types": [
       "Noun"
     ],
@@ -1922,19 +1922,19 @@
     "strokes": 7
   },
   "鸭": {
-    "hsk": null,
+    "hsk": 5,
     "types": [],
     "topic": "Animals",
     "strokes": 10
   },
   "兔": {
-    "hsk": null,
+    "hsk": 5,
     "types": [],
     "topic": "Animals",
     "strokes": 8
   },
   "虫": {
-    "hsk": null,
+    "hsk": 5,
     "types": [],
     "topic": "Animals",
     "strokes": 6
@@ -1949,7 +1949,7 @@
     "strokes": 5
   },
   "飞": {
-    "hsk": 2,
+    "hsk": 1,
     "types": [
       "Verb"
     ],
@@ -1965,13 +1965,13 @@
     "strokes": 11
   },
   "汽": {
-    "hsk": null,
+    "hsk": 3,
     "types": [],
     "topic": "Travel & places",
     "strokes": 7
   },
   "铁": {
-    "hsk": 7,
+    "hsk": 2,
     "types": [
       "Noun",
       "Verb"
@@ -1989,7 +1989,7 @@
     "strokes": 11
   },
   "旅": {
-    "hsk": null,
+    "hsk": 2,
     "types": [],
     "topic": "Travel & places",
     "strokes": 10
@@ -2011,25 +2011,25 @@
     "strokes": 7
   },
   "宿": {
-    "hsk": null,
+    "hsk": 5,
     "types": [],
     "topic": "Travel & places",
     "strokes": 11
   },
   "馆": {
-    "hsk": null,
+    "hsk": 2,
     "types": [],
     "topic": "Travel & places",
     "strokes": 11
   },
   "商": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Shopping & work",
     "strokes": 11
   },
   "价": {
-    "hsk": null,
+    "hsk": 4,
     "types": [
       "Noun"
     ],
@@ -2106,7 +2106,7 @@
     "strokes": 3
   },
   "奶": {
-    "hsk": null,
+    "hsk": 1,
     "types": [
       "Noun",
       "Verb"
@@ -2234,7 +2234,7 @@
     "strokes": 7
   },
   "城": {
-    "hsk": 4,
+    "hsk": 3,
     "types": [
       "Noun"
     ],
@@ -2242,7 +2242,7 @@
     "strokes": 9
   },
   "乡": {
-    "hsk": 5,
+    "hsk": 4,
     "types": [
       "Noun"
     ],
@@ -2250,13 +2250,13 @@
     "strokes": 3
   },
   "场": {
-    "hsk": 4,
+    "hsk": 2,
     "types": [],
     "topic": "Travel & places",
     "strokes": 6
   },
   "港": {
-    "hsk": 7,
+    "hsk": 6,
     "types": [
       "Noun"
     ],
@@ -2272,7 +2272,7 @@
     "strokes": 7
   },
   "打": {
-    "hsk": 2,
+    "hsk": 1,
     "types": [
       "Verb"
     ],
@@ -2313,7 +2313,7 @@
     "strokes": 8
   },
   "起": {
-    "hsk": 3,
+    "hsk": 1,
     "types": [
       "Location",
       "Measure word",
@@ -2363,7 +2363,7 @@
     "strokes": 11
   },
   "跳": {
-    "hsk": 3,
+    "hsk": 2,
     "types": [
       "Measure word",
       "Verb"
@@ -2372,7 +2372,7 @@
     "strokes": 13
   },
   "舞": {
-    "hsk": 7,
+    "hsk": 2,
     "types": [
       "Noun",
       "Verb"
@@ -2399,7 +2399,7 @@
     "strokes": 11
   },
   "赛": {
-    "hsk": 7,
+    "hsk": 3,
     "types": [
       "Verb"
     ],
@@ -2407,7 +2407,7 @@
     "strokes": 14
   },
   "运": {
-    "hsk": 5,
+    "hsk": 2,
     "types": [
       "Verb"
     ],
@@ -2483,7 +2483,7 @@
     "strokes": 10
   },
   "易": {
-    "hsk": null,
+    "hsk": 3,
     "types": [],
     "topic": "Descriptions",
     "strokes": 8
@@ -2498,7 +2498,7 @@
     "strokes": 3
   },
   "净": {
-    "hsk": 6,
+    "hsk": 3,
     "types": [
       "Adjective",
       "Adverb"
@@ -2507,7 +2507,7 @@
     "strokes": 8
   },
   "轻": {
-    "hsk": 4,
+    "hsk": 3,
     "types": [
       "Adjective",
       "Verb"
@@ -2516,7 +2516,7 @@
     "strokes": 9
   },
   "重": {
-    "hsk": 4,
+    "hsk": 3,
     "types": [
       "Adjective",
       "Adverb",
@@ -2527,13 +2527,13 @@
     "strokes": 9
   },
   "喜": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Feelings & descriptions",
     "strokes": 12
   },
   "乐": {
-    "hsk": null,
+    "hsk": 2,
     "types": [
       "Adjective",
       "Verb"
@@ -2542,7 +2542,7 @@
     "strokes": 5
   },
   "怒": {
-    "hsk": null,
+    "hsk": 6,
     "types": [],
     "topic": "Feelings & descriptions",
     "strokes": 9
@@ -2565,7 +2565,7 @@
     "strokes": 9
   },
   "安": {
-    "hsk": 5,
+    "hsk": 3,
     "types": [
       "Adjective",
       "Pronoun",
@@ -2576,7 +2576,7 @@
     "strokes": 6
   },
   "静": {
-    "hsk": 5,
+    "hsk": 3,
     "types": [
       "Adjective",
       "Verb"
@@ -2593,7 +2593,7 @@
     "strokes": 9
   },
   "丽": {
-    "hsk": null,
+    "hsk": 4,
     "types": [],
     "topic": "Feelings & descriptions",
     "strokes": 7
@@ -2607,13 +2607,13 @@
     "strokes": 12
   },
   "春": {
-    "hsk": null,
+    "hsk": 3,
     "types": [],
     "topic": "Time",
     "strokes": 9
   },
   "夏": {
-    "hsk": null,
+    "hsk": 3,
     "types": [
       "Proper noun"
     ],
@@ -2621,13 +2621,13 @@
     "strokes": 10
   },
   "秋": {
-    "hsk": null,
+    "hsk": 3,
     "types": [],
     "topic": "Time",
     "strokes": 9
   },
   "冬": {
-    "hsk": null,
+    "hsk": 3,
     "types": [],
     "topic": "Time",
     "strokes": 5
@@ -2651,13 +2651,13 @@
     "strokes": 8
   },
   "星": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Time",
     "strokes": 9
   },
   "期": {
-    "hsk": 4,
+    "hsk": 1,
     "types": [],
     "topic": "Time",
     "strokes": 12
@@ -2695,7 +2695,7 @@
     "strokes": 6
   },
   "试": {
-    "hsk": 3,
+    "hsk": 2,
     "types": [
       "Verb"
     ],
@@ -2703,7 +2703,7 @@
     "strokes": 8
   },
   "数": {
-    "hsk": 4,
+    "hsk": 3,
     "types": [
       "Noun",
       "Number",
@@ -2713,7 +2713,7 @@
     "strokes": 13
   },
   "算": {
-    "hsk": 4,
+    "hsk": 3,
     "types": [
       "Adverb",
       "Verb"
@@ -2722,7 +2722,7 @@
     "strokes": 14
   },
   "班": {
-    "hsk": 2,
+    "hsk": 1,
     "types": [
       "Measure word",
       "Noun",
@@ -2764,13 +2764,13 @@
     "strokes": 7
   },
   "职": {
-    "hsk": null,
+    "hsk": 4,
     "types": [],
     "topic": "Shopping & work",
     "strokes": 11
   },
   "业": {
-    "hsk": 6,
+    "hsk": 3,
     "types": [],
     "topic": "Shopping & work",
     "strokes": 5
@@ -2785,7 +2785,7 @@
     "strokes": 7
   },
   "司": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Shopping & work",
     "strokes": 5
@@ -2807,13 +2807,13 @@
     "strokes": 8
   },
   "务": {
-    "hsk": null,
+    "hsk": 3,
     "types": [],
     "topic": "Shopping & work",
     "strokes": 5
   },
   "公": {
-    "hsk": 6,
+    "hsk": 1,
     "types": [
       "Adjective"
     ],
@@ -2829,7 +2829,7 @@
     "strokes": 2
   },
   "产": {
-    "hsk": 5,
+    "hsk": 4,
     "types": [
       "Verb"
     ],
@@ -2837,19 +2837,19 @@
     "strokes": 6
   },
   "脑": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Technology",
     "strokes": 10
   },
   "屏": {
-    "hsk": null,
+    "hsk": 5,
     "types": [],
     "topic": "Technology",
     "strokes": 9
   },
   "键": {
-    "hsk": 5,
+    "hsk": 4,
     "types": [
       "Noun"
     ],
@@ -2857,7 +2857,7 @@
     "strokes": 13
   },
   "鼠": {
-    "hsk": null,
+    "hsk": 5,
     "types": [
       "Noun"
     ],
@@ -2875,7 +2875,7 @@
     "strokes": 13
   },
   "相": {
-    "hsk": null,
+    "hsk": 3,
     "types": [],
     "topic": "Technology",
     "strokes": 9
@@ -2900,25 +2900,25 @@
     "strokes": 13
   },
   "视": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Technology",
     "strokes": 8
   },
   "频": {
-    "hsk": null,
+    "hsk": 4,
     "types": [],
     "topic": "Technology",
     "strokes": 13
   },
   "林": {
-    "hsk": null,
+    "hsk": 4,
     "types": [],
     "topic": "Nature",
     "strokes": 8
   },
   "森": {
-    "hsk": null,
+    "hsk": 4,
     "types": [],
     "topic": "Nature",
     "strokes": 12
@@ -2942,19 +2942,19 @@
     "strokes": 6
   },
   "洋": {
-    "hsk": null,
+    "hsk": 4,
     "types": [],
     "topic": "Nature",
     "strokes": 9
   },
   "石": {
-    "hsk": null,
+    "hsk": 5,
     "types": [],
     "topic": "Nature",
     "strokes": 5
   },
   "沙": {
-    "hsk": null,
+    "hsk": 3,
     "types": [],
     "topic": "Nature",
     "strokes": 7
@@ -2979,7 +2979,7 @@
     "strokes": 6
   },
   "气": {
-    "hsk": 4,
+    "hsk": 1,
     "types": [
       "Noun",
       "Verb"
@@ -2988,7 +2988,7 @@
     "strokes": 4
   },
   "记": {
-    "hsk": 3,
+    "hsk": 2,
     "types": [
       "Measure word",
       "Verb"
@@ -3013,7 +3013,7 @@
     "strokes": 15
   },
   "觉": {
-    "hsk": null,
+    "hsk": 1,
     "types": [
       "Measure word",
       "Verb"
@@ -3030,7 +3030,7 @@
     "strokes": 11
   },
   "望": {
-    "hsk": 6,
+    "hsk": 2,
     "types": [
       "Verb"
     ],
@@ -3038,13 +3038,13 @@
     "strokes": 11
   },
   "希": {
-    "hsk": null,
+    "hsk": 2,
     "types": [],
     "topic": "Thoughts & society",
     "strokes": 7
   },
   "愿": {
-    "hsk": 5,
+    "hsk": 3,
     "types": [
       "Verb"
     ],
@@ -3052,13 +3052,13 @@
     "strokes": 14
   },
   "决": {
-    "hsk": null,
+    "hsk": 3,
     "types": [],
     "topic": "Thoughts & society",
     "strokes": 6
   },
   "定": {
-    "hsk": 4,
+    "hsk": 3,
     "types": [
       "Adverb",
       "Verb"
@@ -3067,7 +3067,7 @@
     "strokes": 8
   },
   "法": {
-    "hsk": 4,
+    "hsk": 3,
     "types": [
       "Adjective",
       "Noun"
@@ -3076,13 +3076,13 @@
     "strokes": 8
   },
   "规": {
-    "hsk": null,
+    "hsk": 4,
     "types": [],
     "topic": "Thoughts & society",
     "strokes": 8
   },
   "则": {
-    "hsk": 6,
+    "hsk": 4,
     "types": [
       "Adverb",
       "Conjunction",
@@ -3100,7 +3100,7 @@
     "strokes": 6
   },
   "利": {
-    "hsk": null,
+    "hsk": 4,
     "types": [
       "Noun"
     ],
@@ -3108,7 +3108,7 @@
     "strokes": 7
   },
   "自": {
-    "hsk": 4,
+    "hsk": 2,
     "types": [
       "Adverb",
       "Preposition",
@@ -3127,7 +3127,7 @@
     "strokes": 5
   },
   "平": {
-    "hsk": 5,
+    "hsk": 3,
     "types": [
       "Adjective",
       "Verb"
@@ -3136,7 +3136,7 @@
     "strokes": 5
   },
   "全": {
-    "hsk": 4,
+    "hsk": 3,
     "types": [
       "Adjective",
       "Adverb"
@@ -3155,7 +3155,7 @@
     "strokes": 9
   },
   "因": {
-    "hsk": 6,
+    "hsk": 2,
     "types": [
       "Conjunction",
       "Preposition"
@@ -3164,7 +3164,7 @@
     "strokes": 6
   },
   "所": {
-    "hsk": 5,
+    "hsk": 2,
     "types": [
       "Measure word",
       "Noun",
@@ -3174,7 +3174,7 @@
     "strokes": 8
   },
   "以": {
-    "hsk": 5,
+    "hsk": 1,
     "types": [
       "Adjective",
       "Conjunction",
@@ -3256,7 +3256,7 @@
     "strokes": 3
   },
   "为": {
-    "hsk": 3,
+    "hsk": 2,
     "types": [
       "Preposition",
       "Verb"
@@ -3265,7 +3265,7 @@
     "strokes": 4
   },
   "亮": {
-    "hsk": 4,
+    "hsk": 1,
     "types": [
       "Adjective",
       "Verb"
@@ -3282,13 +3282,13 @@
     "strokes": 8
   },
   "兴": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "Feelings & descriptions",
     "strokes": 6
   },
   "具": {
-    "hsk": null,
+    "hsk": 4,
     "types": [],
     "topic": "Home & daily life",
     "strokes": 8
@@ -3304,7 +3304,7 @@
     "strokes": 7
   },
   "原": {
-    "hsk": 5,
+    "hsk": 4,
     "types": [
       "Adjective",
       "Adverb"
@@ -3322,7 +3322,7 @@
     "strokes": 5
   },
   "可": {
-    "hsk": 3,
+    "hsk": 1,
     "types": [
       "Adverb",
       "Conjunction",
@@ -3332,13 +3332,13 @@
     "strokes": 5
   },
   "叶": {
-    "hsk": null,
+    "hsk": 4,
     "types": [],
     "topic": "Nature",
     "strokes": 5
   },
   "品": {
-    "hsk": 5,
+    "hsk": 4,
     "types": [
       "Verb"
     ],
@@ -3355,7 +3355,7 @@
     "strokes": 7
   },
   "图": {
-    "hsk": 4,
+    "hsk": 3,
     "types": [
       "Noun",
       "Verb"
@@ -3383,13 +3383,13 @@
     "strokes": 11
   },
   "孩": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "People & family",
     "strokes": 9
   },
   "害": {
-    "hsk": 6,
+    "hsk": 3,
     "types": [
       "Noun",
       "Verb"
@@ -3398,19 +3398,19 @@
     "strokes": 10
   },
   "容": {
-    "hsk": null,
+    "hsk": 3,
     "types": [],
     "topic": "Descriptions",
     "strokes": 10
   },
   "己": {
-    "hsk": null,
+    "hsk": 2,
     "types": [],
     "topic": "Conversation",
     "strokes": 3
   },
   "幕": {
-    "hsk": 7,
+    "hsk": 5,
     "types": [
       "Measure word",
       "Noun"
@@ -3419,7 +3419,7 @@
     "strokes": 13
   },
   "广": {
-    "hsk": 5,
+    "hsk": 4,
     "types": [
       "Adjective"
     ],
@@ -3427,7 +3427,7 @@
     "strokes": 3
   },
   "庭": {
-    "hsk": null,
+    "hsk": 4,
     "types": [],
     "topic": "Home & daily life",
     "strokes": 9
@@ -3442,7 +3442,7 @@
     "strokes": 9
   },
   "得": {
-    "hsk": 2,
+    "hsk": 1,
     "types": [
       "Particle",
       "Verb"
@@ -3451,7 +3451,7 @@
     "strokes": 11
   },
   "力": {
-    "hsk": 5,
+    "hsk": 3,
     "types": [
       "Noun"
     ],
@@ -3459,13 +3459,13 @@
     "strokes": 2
   },
   "愤": {
-    "hsk": null,
+    "hsk": 6,
     "types": [],
     "topic": "Feelings & descriptions",
     "strokes": 12
   },
   "户": {
-    "hsk": 6,
+    "hsk": 4,
     "types": [
       "Measure word"
     ],
@@ -3473,7 +3473,7 @@
     "strokes": 4
   },
   "方": {
-    "hsk": 5,
+    "hsk": 3,
     "types": [
       "Adjective",
       "Adverb",
@@ -3484,7 +3484,7 @@
     "strokes": 4
   },
   "已": {
-    "hsk": 4,
+    "hsk": 2,
     "types": [
       "Adverb"
     ],
@@ -3500,13 +3500,13 @@
     "strokes": 6
   },
   "朋": {
-    "hsk": null,
+    "hsk": 1,
     "types": [],
     "topic": "People & family",
     "strokes": 8
   },
   "末": {
-    "hsk": 4,
+    "hsk": 3,
     "types": [
       "Location"
     ],
@@ -3525,7 +3525,7 @@
     "strokes": 5
   },
   "朵": {
-    "hsk": 5,
+    "hsk": 3,
     "types": [
       "Measure word"
     ],
@@ -3533,7 +3533,7 @@
     "strokes": 6
   },
   "条": {
-    "hsk": 2,
+    "hsk": 1,
     "types": [
       "Measure word"
     ],
@@ -3541,7 +3541,7 @@
     "strokes": 7
   },
   "标": {
-    "hsk": 7,
+    "hsk": 4,
     "types": [
       "Measure word",
       "Noun",
@@ -3551,7 +3551,7 @@
     "strokes": 9
   },
   "格": {
-    "hsk": null,
+    "hsk": 4,
     "types": [
       "Adjective",
       "Noun"
@@ -3560,13 +3560,13 @@
     "strokes": 10
   },
   "椒": {
-    "hsk": null,
+    "hsk": 6,
     "types": [],
     "topic": "Food & drink",
     "strokes": 12
   },
   "正": {
-    "hsk": 2,
+    "hsk": 1,
     "types": [
       "Adjective",
       "Adverb",
@@ -3584,7 +3584,7 @@
     "strokes": 14
   },
   "步": {
-    "hsk": 4,
+    "hsk": 2,
     "types": [
       "Noun",
       "Verb"
@@ -3593,7 +3593,7 @@
     "strokes": 7
   },
   "活": {
-    "hsk": 4,
+    "hsk": 3,
     "types": [
       "Adjective",
       "Noun",
@@ -3613,7 +3613,7 @@
     "strokes": 9
   },
   "片": {
-    "hsk": 4,
+    "hsk": 3,
     "types": [
       "Measure word"
     ],
@@ -3621,13 +3621,13 @@
     "strokes": 4
   },
   "物": {
-    "hsk": null,
+    "hsk": 3,
     "types": [],
     "topic": "Nature",
     "strokes": 8
   },
   "瓜": {
-    "hsk": null,
+    "hsk": 3,
     "types": [
       "Noun"
     ],
@@ -3635,7 +3635,7 @@
     "strokes": 5
   },
   "界": {
-    "hsk": 7,
+    "hsk": 3,
     "types": [
       "Noun"
     ],
@@ -3643,13 +3643,13 @@
     "strokes": 9
   },
   "益": {
-    "hsk": null,
+    "hsk": 5,
     "types": [],
     "topic": "Thoughts & society",
     "strokes": 10
   },
   "盘": {
-    "hsk": 6,
+    "hsk": 3,
     "types": [
       "Verb"
     ],
@@ -3668,13 +3668,13 @@
     "strokes": 11
   },
   "睛": {
-    "hsk": null,
+    "hsk": 2,
     "types": [],
     "topic": "Body & health",
     "strokes": 13
   },
   "老": {
-    "hsk": 3,
+    "hsk": 1,
     "types": [
       "Adjective",
       "Adverb"
@@ -3683,7 +3683,7 @@
     "strokes": 6
   },
   "舍": {
-    "hsk": null,
+    "hsk": 5,
     "types": [],
     "topic": "Home & daily life",
     "strokes": 8
@@ -3707,7 +3707,7 @@
     "strokes": 12
   },
   "蔬": {
-    "hsk": null,
+    "hsk": 5,
     "types": [],
     "topic": "Food & drink",
     "strokes": 15
@@ -3724,7 +3724,7 @@
     "strokes": 6
   },
   "衬": {
-    "hsk": null,
+    "hsk": 3,
     "types": [],
     "topic": "Clothing & colours",
     "strokes": 8
@@ -3746,13 +3746,13 @@
     "strokes": 4
   },
   "言": {
-    "hsk": null,
+    "hsk": 3,
     "types": [],
     "topic": "Conversation",
     "strokes": 7
   },
   "计": {
-    "hsk": 7,
+    "hsk": 4,
     "types": [
       "Verb"
     ],
@@ -3760,19 +3760,19 @@
     "strokes": 4
   },
   "豆": {
-    "hsk": null,
+    "hsk": 5,
     "types": [],
     "topic": "Food & drink",
     "strokes": 7
   },
   "蹈": {
-    "hsk": null,
+    "hsk": 5,
     "types": [],
     "topic": "Activities",
     "strokes": 17
   },
   "较": {
-    "hsk": 5,
+    "hsk": 3,
     "types": [
       "Adverb",
       "Preposition"
@@ -3799,7 +3799,7 @@
     "strokes": 10
   },
   "钟": {
-    "hsk": 7,
+    "hsk": 1,
     "types": [
       "Noun",
       "Proper noun"
@@ -3808,7 +3808,7 @@
     "strokes": 9
   },
   "铅": {
-    "hsk": null,
+    "hsk": 3,
     "types": [
       "Noun"
     ],
@@ -3816,7 +3816,7 @@
     "strokes": 10
   },
   "间": {
-    "hsk": 2,
+    "hsk": 1,
     "types": [
       "Location",
       "Measure word",
@@ -3826,13 +3826,13 @@
     "strokes": 7
   },
   "阳": {
-    "hsk": null,
+    "hsk": 3,
     "types": [],
     "topic": "Nature",
     "strokes": 6
   },
   "附": {
-    "hsk": 7,
+    "hsk": 3,
     "types": [
       "Verb"
     ],
@@ -3840,7 +3840,7 @@
     "strokes": 7
   },
   "需": {
-    "hsk": 5,
+    "hsk": 3,
     "types": [
       "Verb"
     ],
@@ -3848,31 +3848,31 @@
     "strokes": 14
   },
   "音": {
-    "hsk": null,
+    "hsk": 3,
     "types": [],
     "topic": "Conversation",
     "strokes": 9
   },
   "颜": {
-    "hsk": null,
+    "hsk": 2,
     "types": [],
     "topic": "Clothing & colours",
     "strokes": 15
   },
   "食": {
-    "hsk": null,
+    "hsk": 4,
     "types": [],
     "topic": "Food & drink",
     "strokes": 9
   },
   "齿": {
-    "hsk": null,
+    "hsk": 5,
     "types": [],
     "topic": "Body & health",
     "strokes": 8
   },
   "常": {
-    "hsk": 3,
+    "hsk": 1,
     "types": [
       "Adverb",
       "Proper noun"
@@ -3887,5 +3887,10658 @@
     ],
     "topic": "Time",
     "strokes": 7
+  },
+  "这": {
+    "hsk": 1,
+    "types": [
+      "Pronoun"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "都": {
+    "hsk": 1,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "对": {
+    "hsk": 1,
+    "types": [
+      "Adjective",
+      "Measure word",
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "没": {
+    "hsk": 1,
+    "types": [
+      "Adverb",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "那": {
+    "hsk": 1,
+    "types": [
+      "Conjunction",
+      "Pronoun"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "么": {
+    "hsk": 1,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 3
+  },
+  "什": {
+    "hsk": 1,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "吧": {
+    "hsk": 1,
+    "types": [
+      "Particle"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "里": {
+    "hsk": 1,
+    "types": [
+      "Location",
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "现": {
+    "hsk": 1,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "太": {
+    "hsk": 1,
+    "types": [
+      "Adjective",
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "只": {
+    "hsk": 1,
+    "types": [
+      "Adverb",
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "候": {
+    "hsk": 1,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "它": {
+    "hsk": 1,
+    "types": [
+      "Pronoun"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "怎": {
+    "hsk": 1,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "欢": {
+    "hsk": 1,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "谁": {
+    "hsk": 1,
+    "types": [
+      "Pronoun"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "几": {
+    "hsk": 1,
+    "types": [
+      "Adverb",
+      "Number"
+    ],
+    "topic": "More characters",
+    "strokes": 2
+  },
+  "叫": {
+    "hsk": 1,
+    "types": [
+      "Noun",
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "岁": {
+    "hsk": 1,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "号": {
+    "hsk": 1,
+    "types": [
+      "Measure word",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "件": {
+    "hsk": 1,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "先": {
+    "hsk": 1,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "您": {
+    "hsk": 1,
+    "types": [
+      "Pronoun"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "同": {
+    "hsk": 1,
+    "types": [
+      "Adverb",
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "外": {
+    "hsk": 1,
+    "types": [
+      "Location"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "影": {
+    "hsk": 1,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "哪": {
+    "hsk": 1,
+    "types": [
+      "Particle",
+      "Pronoun"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "些": {
+    "hsk": 1,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "超": {
+    "hsk": 1,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "儿": {
+    "hsk": 1,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 2
+  },
+  "包": {
+    "hsk": 1,
+    "types": [
+      "Measure word",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "便": {
+    "hsk": 1,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "非": {
+    "hsk": 1,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "第": {
+    "hsk": 1,
+    "types": [
+      "Number"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "客": {
+    "hsk": 1,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "休": {
+    "hsk": 1,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "喂": {
+    "hsk": 1,
+    "types": [
+      "Interjection",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "系": {
+    "hsk": 1,
+    "types": [
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "样": {
+    "hsk": 1,
+    "types": [
+      "Measure word",
+      "Particle"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "士": {
+    "hsk": 1,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 3
+  },
+  "租": {
+    "hsk": 1,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "苹": {
+    "hsk": 1,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "宜": {
+    "hsk": 1,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "零": {
+    "hsk": 1,
+    "types": [
+      "Number",
+      "Time word"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "杯": {
+    "hsk": 1,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "漂": {
+    "hsk": 1,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "饺": {
+    "hsk": 1,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "就": {
+    "hsk": 2,
+    "types": [
+      "Adverb",
+      "Conjunction",
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "啊": {
+    "hsk": 2,
+    "types": [
+      "Interjection",
+      "Particle"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "让": {
+    "hsk": 2,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "过": {
+    "hsk": 2,
+    "types": [
+      "Adverb",
+      "Particle",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "从": {
+    "hsk": 2,
+    "types": [
+      "Preposition"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "次": {
+    "hsk": 2,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "始": {
+    "hsk": 2,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "跟": {
+    "hsk": 2,
+    "types": [
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "位": {
+    "hsk": 2,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "然": {
+    "hsk": 2,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "备": {
+    "hsk": 2,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "帮": {
+    "hsk": 2,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "完": {
+    "hsk": 2,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "错": {
+    "hsk": 2,
+    "types": [
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "交": {
+    "hsk": 2,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "身": {
+    "hsk": 2,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "体": {
+    "hsk": 2,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "往": {
+    "hsk": 2,
+    "types": [
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "介": {
+    "hsk": 2,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "绍": {
+    "hsk": 2,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "酒": {
+    "hsk": 2,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "离": {
+    "hsk": 2,
+    "types": [
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "妻": {
+    "hsk": 2,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "坏": {
+    "hsk": 2,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "表": {
+    "hsk": 2,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "夫": {
+    "hsk": 2,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "丈": {
+    "hsk": 2,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 3
+  },
+  "准": {
+    "hsk": 2,
+    "types": [
+      "Adjective",
+      "Adverb",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "经": {
+    "hsk": 2,
+    "types": [
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "疼": {
+    "hsk": 2,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "咖": {
+    "hsk": 2,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "啡": {
+    "hsk": 2,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "旁": {
+    "hsk": 2,
+    "types": [
+      "Location"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "踢": {
+    "hsk": 2,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "舒": {
+    "hsk": 2,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "爷": {
+    "hsk": 2,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "姓": {
+    "hsk": 2,
+    "types": [
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "篮": {
+    "hsk": 2,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "泳": {
+    "hsk": 2,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "阴": {
+    "hsk": 2,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "虽": {
+    "hsk": 2,
+    "types": [
+      "Conjunction"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "晴": {
+    "hsk": 2,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "而": {
+    "hsk": 3,
+    "types": [
+      "Particle"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "又": {
+    "hsk": 3,
+    "types": [
+      "Adverb",
+      "Conjunction"
+    ],
+    "topic": "More characters",
+    "strokes": 2
+  },
+  "该": {
+    "hsk": 3,
+    "types": [
+      "Pronoun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "更": {
+    "hsk": 3,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "才": {
+    "hsk": 3,
+    "types": [
+      "Adverb",
+      "Conjunction",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 3
+  },
+  "当": {
+    "hsk": 3,
+    "types": [
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "向": {
+    "hsk": 3,
+    "types": [
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "种": {
+    "hsk": 3,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "成": {
+    "hsk": 3,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "于": {
+    "hsk": 3,
+    "types": [
+      "Preposition"
+    ],
+    "topic": "More characters",
+    "strokes": 3
+  },
+  "或": {
+    "hsk": 3,
+    "types": [
+      "Adverb",
+      "Conjunction"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "张": {
+    "hsk": 3,
+    "types": [
+      "Measure word",
+      "Proper noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "参": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "择": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "受": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "如": {
+    "hsk": 3,
+    "types": [
+      "Conjunction",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "实": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "接": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "刚": {
+    "hsk": 3,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "求": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "助": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "者": {
+    "hsk": 3,
+    "types": [
+      "Noun",
+      "Particle",
+      "Pronoun"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "变": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "加": {
+    "hsk": 3,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "处": {
+    "hsk": 3,
+    "types": [
+      "Measure word",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "努": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "其": {
+    "hsk": 3,
+    "types": [
+      "Particle",
+      "Pronoun"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "讲": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "拍": {
+    "hsk": 3,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "越": {
+    "hsk": 3,
+    "types": [
+      "Adjective",
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "选": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "换": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "终": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "区": {
+    "hsk": 3,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "双": {
+    "hsk": 3,
+    "types": [
+      "Measure word",
+      "Number"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "突": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "检": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "卡": {
+    "hsk": 3,
+    "types": [
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "特": {
+    "hsk": 3,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "辆": {
+    "hsk": 3,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "留": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "简": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "挺": {
+    "hsk": 3,
+    "types": [
+      "Adverb",
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "坚": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "楚": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "般": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "收": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "展": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "历": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "史": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "哭": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "提": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "单": {
+    "hsk": 3,
+    "types": [
+      "Adjective",
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "感": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "健": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "康": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "满": {
+    "hsk": 3,
+    "types": [
+      "Adjective",
+      "Adverb",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "报": {
+    "hsk": 3,
+    "types": [
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "差": {
+    "hsk": 3,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "婚": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "乎": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "应": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "据": {
+    "hsk": 3,
+    "types": [
+      "Preposition"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "查": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "清": {
+    "hsk": 3,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "脚": {
+    "hsk": 3,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "主": {
+    "hsk": 3,
+    "types": [
+      "Adjective",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "假": {
+    "hsk": 3,
+    "types": [
+      "Adjective",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "嘴": {
+    "hsk": 3,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "遇": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "居": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "久": {
+    "hsk": 3,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 3
+  },
+  "境": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "根": {
+    "hsk": 3,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "板": {
+    "hsk": 3,
+    "types": [
+      "Adjective",
+      "Measure word",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "育": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "适": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "复": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "共": {
+    "hsk": 3,
+    "types": [
+      "Adjective",
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "毛": {
+    "hsk": 3,
+    "types": [
+      "Measure word",
+      "Noun",
+      "Proper noun"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "怪": {
+    "hsk": 3,
+    "types": [
+      "Adjective",
+      "Adverb",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "空": {
+    "hsk": 3,
+    "types": [
+      "Adjective",
+      "Adverb",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "养": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "遍": {
+    "hsk": 3,
+    "types": [
+      "Adjective",
+      "Adverb",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "极": {
+    "hsk": 3,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "咱": {
+    "hsk": 3,
+    "types": [
+      "Pronoun"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "直": {
+    "hsk": 3,
+    "types": [
+      "Adjective",
+      "Adverb",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "级": {
+    "hsk": 3,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "调": {
+    "hsk": 3,
+    "types": [
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "烧": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "借": {
+    "hsk": 3,
+    "types": [
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "封": {
+    "hsk": 3,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "概": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "演": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "合": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "奇": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "丢": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "礼": {
+    "hsk": 3,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "戏": {
+    "hsk": 3,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "趣": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "初": {
+    "hsk": 3,
+    "types": [
+      "Adverb",
+      "Location"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "绩": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "聪": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "香": {
+    "hsk": 3,
+    "types": [
+      "Adjective",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "解": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "爬": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "化": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "结": {
+    "hsk": 3,
+    "types": [
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "且": {
+    "hsk": 3,
+    "types": [
+      "Adverb",
+      "Conjunction"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "注": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "骑": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "响": {
+    "hsk": 3,
+    "types": [
+      "Adjective",
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "搬": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "聊": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "角": {
+    "hsk": 3,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "冒": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "胖": {
+    "hsk": 3,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "除": {
+    "hsk": 3,
+    "types": [
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "典": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "闻": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "必": {
+    "hsk": 3,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "银": {
+    "hsk": 3,
+    "types": [
+      "Adjective",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "瘦": {
+    "hsk": 3,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "啤": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "料": {
+    "hsk": 3,
+    "types": [
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "糕": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "环": {
+    "hsk": 3,
+    "types": [
+      "Measure word",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "熊": {
+    "hsk": 3,
+    "types": [
+      "Noun",
+      "Proper noun"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "码": {
+    "hsk": 3,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "碗": {
+    "hsk": 3,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "护": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "卫": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 3
+  },
+  "刷": {
+    "hsk": 3,
+    "types": [
+      "Interjection",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "尝": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "邻": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "饮": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "持": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "叔": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "澡": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "屋": {
+    "hsk": 3,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "锻": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "梯": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "刮": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "矮": {
+    "hsk": 3,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "邮": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "迟": {
+    "hsk": 3,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "凉": {
+    "hsk": 3,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "箱": {
+    "hsk": 3,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "阿": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "须": {
+    "hsk": 3,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "扫": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "脏": {
+    "hsk": 3,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "李": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "宾": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "顾": {
+    "hsk": 3,
+    "types": [
+      "Proper noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "担": {
+    "hsk": 3,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "蕉": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "矿": {
+    "hsk": 3,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "故": {
+    "hsk": 3,
+    "types": [
+      "Conjunction",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "鲜": {
+    "hsk": 3,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "伞": {
+    "hsk": 3,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "束": {
+    "hsk": 3,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "瓶": {
+    "hsk": 3,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "泉": {
+    "hsk": 3,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "迎": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "惯": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "渴": {
+    "hsk": 3,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "议": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "炼": {
+    "hsk": 3,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "筷": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "姨": {
+    "hsk": 3,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "勺": {
+    "hsk": 3,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 3
+  },
+  "羽": {
+    "hsk": 3,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "将": {
+    "hsk": 4,
+    "types": [
+      "Adverb",
+      "Preposition"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "与": {
+    "hsk": 4,
+    "types": [
+      "Preposition"
+    ],
+    "topic": "More characters",
+    "strokes": 3
+  },
+  "并": {
+    "hsk": 4,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "之": {
+    "hsk": 4,
+    "types": [
+      "Particle",
+      "Pronoun"
+    ],
+    "topic": "More characters",
+    "strokes": 3
+  },
+  "死": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Adverb",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "却": {
+    "hsk": 4,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "况": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "内": {
+    "hsk": 4,
+    "types": [
+      "Location"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "无": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "何": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "此": {
+    "hsk": 4,
+    "types": [
+      "Pronoun"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "连": {
+    "hsk": 4,
+    "types": [
+      "Adverb",
+      "Noun",
+      "Particle",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "队": {
+    "hsk": 4,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "甚": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "拉": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "转": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "强": {
+    "hsk": 4,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "另": {
+    "hsk": 4,
+    "types": [
+      "Adverb",
+      "Pronoun"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "管": {
+    "hsk": 4,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "掉": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "否": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "组": {
+    "hsk": 4,
+    "types": [
+      "Measure word",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "研": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "究": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "永": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "虑": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "份": {
+    "hsk": 4,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "指": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "确": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "首": {
+    "hsk": 4,
+    "types": [
+      "Measure word",
+      "Number"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "联": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "按": {
+    "hsk": 4,
+    "types": [
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "及": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 3
+  },
+  "台": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "获": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "伤": {
+    "hsk": 4,
+    "types": [
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "套": {
+    "hsk": 4,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "血": {
+    "hsk": 4,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "克": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "座": {
+    "hsk": 4,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "入": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 2
+  },
+  "技": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "术": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "性": {
+    "hsk": 4,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "倒": {
+    "hsk": 4,
+    "types": [
+      "Adverb",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "约": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Adverb",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "律": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "父": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "项": {
+    "hsk": 4,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "底": {
+    "hsk": 4,
+    "types": [
+      "Location",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "示": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "谈": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "释": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "责": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "敢": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "随": {
+    "hsk": 4,
+    "types": [
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "支": {
+    "hsk": 4,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "度": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "幸": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "至": {
+    "hsk": 4,
+    "types": [
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "失": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "弄": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "赢": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 17
+  },
+  "弃": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "程": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "深": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "各": {
+    "hsk": 4,
+    "types": [
+      "Pronoun"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "亲": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "论": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "仍": {
+    "hsk": 4,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "兄": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "址": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "改": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "省": {
+    "hsk": 4,
+    "types": [
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "夜": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "仅": {
+    "hsk": 4,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "陪": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "挂": {
+    "hsk": 4,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "基": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "专": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "警": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 19
+  },
+  "察": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "资": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "通": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "态": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "排": {
+    "hsk": 4,
+    "types": [
+      "Measure word",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "祝": {
+    "hsk": 4,
+    "types": [
+      "Proper noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "取": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "危": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "乱": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Adverb",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "棒": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "志": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "尽": {
+    "hsk": 4,
+    "types": [
+      "Adverb",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "际": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "达": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "抱": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "观": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "众": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "导": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "破": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "推": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "刀": {
+    "hsk": 4,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 2
+  },
+  "反": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Adverb",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "整": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Number",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "彩": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "值": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "速": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "流": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "效": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "普": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "济": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "翻": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 18
+  },
+  "嗯": {
+    "hsk": 4,
+    "types": [
+      "Interjection"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "倍": {
+    "hsk": 4,
+    "types": [
+      "Adverb",
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "醒": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "厌": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "输": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "皮": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "牌": {
+    "hsk": 4,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "俩": {
+    "hsk": 4,
+    "types": [
+      "Number"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "著": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "拒": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "帅": {
+    "hsk": 4,
+    "types": [
+      "Proper noun"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "式": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "姑": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "命": {
+    "hsk": 4,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "艺": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "申": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "招": {
+    "hsk": 4,
+    "types": [
+      "Measure word",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "即": {
+    "hsk": 4,
+    "types": [
+      "Adverb",
+      "Conjunction",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "科": {
+    "hsk": 4,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "竞": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "估": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "味": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "保": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "纪": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "紧": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "证": {
+    "hsk": 4,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "象": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "允": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "授": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "案": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "顿": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "恐": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "货": {
+    "hsk": 4,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "幅": {
+    "hsk": 4,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "压": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "建": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "秀": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "优": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "篇": {
+    "hsk": 4,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "童": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "既": {
+    "hsk": 4,
+    "types": [
+      "Adverb",
+      "Conjunction"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "断": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "毕": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "切": {
+    "hsk": 4,
+    "types": [
+      "Adverb",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "疑": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "怀": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "垃": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "圾": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "修": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "戴": {
+    "hsk": 4,
+    "types": [
+      "Proper noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 17
+  },
+  "奋": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "忆": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "付": {
+    "hsk": 4,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "符": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "吹": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "躺": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "肤": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "浪": {
+    "hsk": 4,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "厉": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "尊": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "激": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "任": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "擦": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 17
+  },
+  "费": {
+    "hsk": 4,
+    "types": [
+      "Noun",
+      "Proper noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "呼": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "龄": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "惜": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "许": {
+    "hsk": 4,
+    "types": [
+      "Number",
+      "Proper noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "喊": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "材": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "悉": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "印": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "烦": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "互": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "烟": {
+    "hsk": 4,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "赶": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "存": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "迷": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "娘": {
+    "hsk": 4,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "础": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "量": {
+    "hsk": 4,
+    "types": [
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "闹": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "赚": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "猜": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "奖": {
+    "hsk": 4,
+    "types": [
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "微": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "列": {
+    "hsk": 4,
+    "types": [
+      "Measure word",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "惊": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "签": {
+    "hsk": 4,
+    "types": [
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "供": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "仔": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "举": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "吸": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "母": {
+    "hsk": 4,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "质": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "批": {
+    "hsk": 4,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "尤": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "负": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Number",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "扔": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "景": {
+    "hsk": 4,
+    "types": [
+      "Proper noun"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "博": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "缺": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "辛": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "剩": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "弹": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "庆": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "镜": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "晨": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "绝": {
+    "hsk": 4,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "稍": {
+    "hsk": 4,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "操": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "励": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "悔": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "丰": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "温": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "谅": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "肚": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "松": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "青": {
+    "hsk": 4,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "顺": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "登": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "围": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "愉": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "寄": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "福": {
+    "hsk": 4,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "族": {
+    "hsk": 4,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "详": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "引": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "禁": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "降": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "购": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "精": {
+    "hsk": 4,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "餐": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "勇": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "散": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "乘": {
+    "hsk": 4,
+    "types": [
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "争": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "针": {
+    "hsk": 4,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "订": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "划": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "富": {
+    "hsk": 4,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "骄": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "止": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "熟": {
+    "hsk": 4,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "厨": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "预": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "肯": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "厅": {
+    "hsk": 4,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "歉": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "趟": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "航": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "偶": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "聚": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "竟": {
+    "hsk": 4,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "烤": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "章": {
+    "hsk": 4,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "钥": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "匙": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "默": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "污": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "厕": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "险": {
+    "hsk": 4,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "折": {
+    "hsk": 4,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "判": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "例": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "贺": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "抬": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "堂": {
+    "hsk": 4,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "密": {
+    "hsk": 4,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "桶": {
+    "hsk": 4,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "播": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "剧": {
+    "hsk": 4,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "减": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "农": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "尔": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "细": {
+    "hsk": 4,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "厚": {
+    "hsk": 4,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "堵": {
+    "hsk": 4,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "谊": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "笨": {
+    "hsk": 4,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "账": {
+    "hsk": 4,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "暖": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "植": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "饼": {
+    "hsk": 4,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "免": {
+    "hsk": 4,
+    "types": [
+      "Adverb",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "敲": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "恼": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "伙": {
+    "hsk": 4,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "填": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "染": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "棵": {
+    "hsk": 4,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "粗": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "败": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "汗": {
+    "hsk": 4,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "阅": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "讨": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "巧": {
+    "hsk": 4,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "扰": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "忽": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "诚": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "羡": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "慕": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "巴": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "增": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "逛": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "幽": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "塑": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "误": {
+    "hsk": 4,
+    "types": [
+      "Adverb",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "傅": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "距": {
+    "hsk": 4,
+    "types": [
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "钢": {
+    "hsk": 4,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "麻": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "功": {
+    "hsk": 4,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "戚": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "琴": {
+    "hsk": 4,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "耐": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "胳": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "膊": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "消": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "虎": {
+    "hsk": 4,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "鼓": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "孙": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "严": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Proper noun"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "继": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "扬": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "杂": {
+    "hsk": 4,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "懒": {
+    "hsk": 4,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "盒": {
+    "hsk": 4,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "积": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "貌": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "葡": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "萄": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "巾": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 3
+  },
+  "邀": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "寒": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "评": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "羞": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "嗽": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "傲": {
+    "hsk": 4,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "暑": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "递": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "续": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "咸": {
+    "hsk": 4,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "咳": {
+    "hsk": 4,
+    "types": [
+      "Interjection",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "漫": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "拾": {
+    "hsk": 4,
+    "types": [
+      "Time word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "汁": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "郊": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "验": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "泼": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "暂": {
+    "hsk": 4,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "籍": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 20
+  },
+  "硕": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "膏": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "乒": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "乓": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "聘": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "柿": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "序": {
+    "hsk": 4,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "译": {
+    "hsk": 4,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "脾": {
+    "hsk": 4,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "馒": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "哦": {
+    "hsk": 5,
+    "types": [
+      "Interjection"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "搞": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "呀": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "政": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "府": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "曾": {
+    "hsk": 5,
+    "types": [
+      "Adverb",
+      "Proper noun"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "统": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "控": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "靠": {
+    "hsk": 5,
+    "types": [
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "哈": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "线": {
+    "hsk": 5,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "疗": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "拥": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "局": {
+    "hsk": 5,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "派": {
+    "hsk": 5,
+    "types": [
+      "Measure word",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "未": {
+    "hsk": 5,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "令": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "神": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "括": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "抓": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "某": {
+    "hsk": 5,
+    "types": [
+      "Pronoun"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "似": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "贝": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "投": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "类": {
+    "hsk": 5,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "称": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "析": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "冠": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "军": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "状": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "群": {
+    "hsk": 5,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "集": {
+    "hsk": 5,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "抢": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "傻": {
+    "hsk": 5,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "救": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "恢": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "媒": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "追": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "战": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "构": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "传": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "冲": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "朝": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Measure word",
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "旦": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "范": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "副": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "承": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "执": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "架": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "伟": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "颗": {
+    "hsk": 5,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "疯": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "代": {
+    "hsk": 5,
+    "types": [
+      "Measure word",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "络": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "宣": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "伍": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "器": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "武": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "巨": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "藏": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 17
+  },
+  "版": {
+    "hsk": 5,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "协": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "唯": {
+    "hsk": 5,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "配": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "威": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "胁": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "婆": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "占": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "秘": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "团": {
+    "hsk": 5,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "抽": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "殊": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "彻": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "胜": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "布": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Noun",
+      "Proper noun"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "摄": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "域": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "敌": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "墙": {
+    "hsk": 5,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "退": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "绪": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "替": {
+    "hsk": 5,
+    "types": [
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "掌": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "佳": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "升": {
+    "hsk": 5,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "营": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "访": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "宝": {
+    "hsk": 5,
+    "types": [
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "遗": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "憾": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "触": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "损": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "骗": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "阶": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "贴": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "售": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "防": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "灵": {
+    "hsk": 5,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "领": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "滚": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "撞": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "势": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "卷": {
+    "hsk": 5,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "哎": {
+    "hsk": 5,
+    "types": [
+      "Interjection"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "治": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "措": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "施": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "狂": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "形": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "欠": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "拖": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "彼": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "荐": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "盖": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "炒": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "录": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "烈": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "洞": {
+    "hsk": 5,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "制": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "疾": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "凭": {
+    "hsk": 5,
+    "types": [
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "娱": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "企": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "欣": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "挑": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "碎": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "阻": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "源": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "躲": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "醉": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "念": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "扣": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "辑": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "私": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "拼": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "硬": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "恭": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "恋": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "模": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "闭": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "曲": {
+    "hsk": 5,
+    "types": [
+      "Measure word",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "唉": {
+    "hsk": 5,
+    "types": [
+      "Interjection"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "设": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "档": {
+    "hsk": 5,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "维": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "迅": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "拨": {
+    "hsk": 5,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "玻": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "璃": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "古": {
+    "hsk": 5,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "咬": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "刺": {
+    "hsk": 5,
+    "types": [
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "肥": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "湿": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "款": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "乏": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "暗": {
+    "hsk": 5,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "诗": {
+    "hsk": 5,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "型": {
+    "hsk": 5,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "锁": {
+    "hsk": 5,
+    "types": [
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "造": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "素": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "立": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "骂": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "守": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "滑": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "魅": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "忍": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "摸": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "袋": {
+    "hsk": 5,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "库": {
+    "hsk": 5,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "吵": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "齐": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Adverb",
+      "Proper noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "询": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "咨": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "率": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "妇": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "盾": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "矛": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "碰": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "煮": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "补": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "插": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "索": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "圆": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "臭": {
+    "hsk": 5,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "违": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "堆": {
+    "hsk": 5,
+    "types": [
+      "Measure word",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "斗": {
+    "hsk": 5,
+    "types": [
+      "Measure word",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "寓": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "弱": {
+    "hsk": 5,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "驶": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "甲": {
+    "hsk": 5,
+    "types": [
+      "Noun",
+      "Number"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "革": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "贡": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "暴": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "移": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "测": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "诊": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "剪": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "衡": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "挤": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "炸": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "胃": {
+    "hsk": 5,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "置": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "固": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "摇": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "培": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "软": {
+    "hsk": 5,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "述": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "描": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "挡": {
+    "hsk": 5,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "届": {
+    "hsk": 5,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "亿": {
+    "hsk": 5,
+    "types": [
+      "Number"
+    ],
+    "topic": "More characters",
+    "strokes": 3
+  },
+  "敏": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "智": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "慧": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "含": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "创": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "致": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "摔": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "艰": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "稳": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "绕": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "腰": {
+    "hsk": 5,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "迹": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "渐": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "逐": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "罚": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "拆": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "蛇": {
+    "hsk": 5,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "隔": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "宽": {
+    "hsk": 5,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "善": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "均": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "县": {
+    "hsk": 5,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "伴": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "显": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "肃": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "肌": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "慰": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "寻": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "税": {
+    "hsk": 5,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "独": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "搜": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "荣": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "佛": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "晒": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "依": {
+    "hsk": 5,
+    "types": [
+      "Preposition",
+      "Proper noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "属": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "劝": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "扇": {
+    "hsk": 5,
+    "types": [
+      "Measure word",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "珍": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "匹": {
+    "hsk": 5,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "饰": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "锅": {
+    "hsk": 5,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "丑": {
+    "hsk": 5,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "陆": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "冻": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "遵": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "映": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "阵": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "返": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "瑰": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "玫": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "挥": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "池": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "涨": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "吨": {
+    "hsk": 5,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "沉": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "捡": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "薄": {
+    "hsk": 5,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "召": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "综": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "漏": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "尺": {
+    "hsk": 5,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "雾": {
+    "hsk": 5,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "伸": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "穷": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "驾": {
+    "hsk": 5,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "熬": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "姿": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "途": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "慎": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "谨": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "握": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "陌": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "祸": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "扶": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "载": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "膀": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "挣": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "催": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "胆": {
+    "hsk": 5,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "捐": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "燃": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "敬": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "眠": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "劳": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "献": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "淡": {
+    "hsk": 5,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "采": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "浓": {
+    "hsk": 5,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "沿": {
+    "hsk": 5,
+    "types": [
+      "Location",
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "逻": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "擅": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "弯": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "哲": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "嘉": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "浅": {
+    "hsk": 5,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "犹": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "豫": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "践": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "腐": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "厦": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "赔": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "摘": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "糟": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 17
+  },
+  "赞": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "玉": {
+    "hsk": 5,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "押": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "闲": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "震": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "限": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "览": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "猴": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "番": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "泪": {
+    "hsk": 5,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "汇": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "训": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "漠": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "虚": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "幼": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "删": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "织": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "席": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "缩": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "盆": {
+    "hsk": 5,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "避": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "辞": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "临": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "铃": {
+    "hsk": 5,
+    "types": [
+      "Interjection"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "征": {
+    "hsk": 5,
+    "types": [
+      "Proper noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "洒": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "桃": {
+    "hsk": 5,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "泛": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "币": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "沟": {
+    "hsk": 5,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "悄": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "粮": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "促": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "胡": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "惠": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "碌": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "蝴": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "蝶": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "趋": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "繁": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 17
+  },
+  "翅": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "扮": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "怨": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "充": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "尾": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "纷": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "润": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "厢": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "裹": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "延": {
+    "hsk": 5,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "缓": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "卧": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "橡": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "柜": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "享": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "浏": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "叉": {
+    "hsk": 5,
+    "types": [
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 3
+  },
+  "橘": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "斜": {
+    "hsk": 5,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "浇": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "乙": {
+    "hsk": 5,
+    "types": [
+      "Noun",
+      "Number"
+    ],
+    "topic": "More characters",
+    "strokes": 1
+  },
+  "梨": {
+    "hsk": 5,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "亏": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 3
+  },
+  "册": {
+    "hsk": 5,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "俗": {
+    "hsk": 5,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "赏": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "余": {
+    "hsk": 5,
+    "types": [
+      "Number",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "良": {
+    "hsk": 5,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "宠": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "窄": {
+    "hsk": 5,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "茄": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "喻": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "郎": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "奈": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "赠": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "糊": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "裁": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "悠": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "傍": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "筑": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "仿": {
+    "hsk": 5,
+    "types": [
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "勤": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "销": {
+    "hsk": 5,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "倡": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "昆": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "姥": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "扩": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "竹": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "浆": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "厘": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "啦": {
+    "hsk": 6,
+    "types": [
+      "Particle"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "杀": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "嘛": {
+    "hsk": 6,
+    "types": [
+      "Particle"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "哇": {
+    "hsk": 6,
+    "types": [
+      "Interjection",
+      "Particle"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "亡": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 3
+  },
+  "轮": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "逼": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "枪": {
+    "hsk": 6,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "呆": {
+    "hsk": 6,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "雷": {
+    "hsk": 6,
+    "types": [
+      "Noun",
+      "Proper noun"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "圈": {
+    "hsk": 6,
+    "types": [
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "雄": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "击": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "镇": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "俱": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "谓": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "顶": {
+    "hsk": 6,
+    "types": [
+      "Location",
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "犯": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "委": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "恨": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "射": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "股": {
+    "hsk": 6,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "剑": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "偷": {
+    "hsk": 6,
+    "types": [
+      "Adverb",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "官": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "混": {
+    "hsk": 6,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "摆": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "吓": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "编": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "怜": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "爆": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 19
+  },
+  "毒": {
+    "hsk": 6,
+    "types": [
+      "Adjective",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "吐": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "央": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "州": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "罪": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "诺": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "启": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "滴": {
+    "hsk": 6,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "逃": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "姻": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "透": {
+    "hsk": 6,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "酷": {
+    "hsk": 6,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "塞": {
+    "hsk": 6,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "塔": {
+    "hsk": 6,
+    "types": [
+      "Adjective",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "搭": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "毫": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "泡": {
+    "hsk": 6,
+    "types": [
+      "Measure word",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "归": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "胸": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "探": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "嫁": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "策": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "辈": {
+    "hsk": 6,
+    "types": [
+      "Measure word",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "仪": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "烂": {
+    "hsk": 6,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "端": {
+    "hsk": 6,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "狼": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "德": {
+    "hsk": 6,
+    "types": [
+      "Adjective",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "挖": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "兵": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "侧": {
+    "hsk": 6,
+    "types": [
+      "Location",
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "异": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "粉": {
+    "hsk": 6,
+    "types": [
+      "Adjective",
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "胞": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "托": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "症": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "艘": {
+    "hsk": 6,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "财": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "患": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "贷": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "凌": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "汰": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "撒": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "予": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "露": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 21
+  },
+  "嘿": {
+    "hsk": 6,
+    "types": [
+      "Interjection"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "液": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "埋": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "野": {
+    "hsk": 6,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "碍": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "障": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "闪": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "晕": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "孤": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "尴": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "尬": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "婴": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "瞧": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 17
+  },
+  "涉": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "踩": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "宫": {
+    "hsk": 6,
+    "types": [
+      "Proper noun"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "氛": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "踪": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "讶": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "核": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "纯": {
+    "hsk": 6,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "孕": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "撑": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "遭": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "喷": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "监": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "肺": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "栋": {
+    "hsk": 6,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "督": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "惧": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "砍": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "踏": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "夺": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "扎": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "柔": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "恶": {
+    "hsk": 6,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "偿": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "抛": {
+    "hsk": 6,
+    "types": [
+      "Proper noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "脖": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "寂": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "寞": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "王": {
+    "hsk": 6,
+    "types": [
+      "Noun",
+      "Proper noun"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "华": {
+    "hsk": 5,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "豪": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "井": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "粘": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "钻": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "誉": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "幻": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "悲": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "夹": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "械": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "瞬": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 17
+  },
+  "娶": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "潜": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "拔": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "讯": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "尚": {
+    "hsk": 6,
+    "types": [
+      "Adverb",
+      "Proper noun"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "隐": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "狠": {
+    "hsk": 6,
+    "types": [
+      "Adjective",
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "蹲": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 19
+  },
+  "牵": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "谐": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "呈": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "戒": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "摩": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "惑": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "倾": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "趁": {
+    "hsk": 6,
+    "types": [
+      "Preposition",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "抗": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "灭": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "秩": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "援": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "兼": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "娃": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "欺": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "贸": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "攻": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "痕": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "晰": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "循": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "鉴": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "铺": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "泥": {
+    "hsk": 6,
+    "types": [
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "欲": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "跌": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "妙": {
+    "hsk": 6,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "狮": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "祖": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "惩": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "寸": {
+    "hsk": 6,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 3
+  },
+  "抵": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "妆": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "奏": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "肿": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "径": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "轨": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "肩": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "弥": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "残": {
+    "hsk": 6,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "扑": {
+    "hsk": 6,
+    "types": [
+      "Interjection",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "肝": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "酱": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "迫": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "浮": {
+    "hsk": 6,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "仓": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "岗": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "洁": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "烫": {
+    "hsk": 6,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "蜜": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "闯": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "疫": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "骨": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "割": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "吊": {
+    "hsk": 6,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "臂": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 17
+  },
+  "携": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "粒": {
+    "hsk": 6,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "逗": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "飘": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "添": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "履": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "罐": {
+    "hsk": 6,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 23
+  },
+  "铜": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "尖": {
+    "hsk": 6,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "箭": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "扭": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "跃": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "焦": {
+    "hsk": 6,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "诞": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "串": {
+    "hsk": 6,
+    "types": [
+      "Measure word",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "横": {
+    "hsk": 6,
+    "types": [
+      "Adjective",
+      "Adverb",
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "帝": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "筹": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "掏": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "抑": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "略": {
+    "hsk": 6,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "撤": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "皇": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "宅": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "丧": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "旋": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "吞": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "壁": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "歪": {
+    "hsk": 6,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "跪": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "菌": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "棉": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "潮": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "矩": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "拜": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "崇": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "脂": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "肪": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "覆": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 18
+  },
+  "渠": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "睁": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "赋": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "纠": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "拦": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "奉": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "廊": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "珠": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "赖": {
+    "hsk": 6,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "奔": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "截": {
+    "hsk": 6,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "愁": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "披": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "迈": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "忧": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "嫌": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "牢": {
+    "hsk": 6,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "肠": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "壮": {
+    "hsk": 6,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "审": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "嘲": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "贫": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "遥": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "捧": {
+    "hsk": 6,
+    "types": [
+      "Measure word",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "吉": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "渡": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "勉": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "砖": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "捉": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "筒": {
+    "hsk": 6,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "额": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "劣": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "陷": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "罕": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "恰": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "庄": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "链": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "杰": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "抄": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "棍": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "佩": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "妨": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "凡": {
+    "hsk": 6,
+    "types": [
+      "Adverb"
+    ],
+    "topic": "More characters",
+    "strokes": 3
+  },
+  "盼": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "蜂": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "庞": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "储": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "券": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "盲": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "宴": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "岸": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "浴": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "榜": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "刹": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "歇": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "粥": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "盛": {
+    "hsk": 6,
+    "types": [
+      "Adjective",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "枕": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "拐": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "栏": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "腔": {
+    "hsk": 6,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "贯": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "辅": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "痒": {
+    "hsk": 6,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "崭": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "峰": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "耗": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "疲": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "涌": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "耽": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "淋": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "虹": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "胶": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "枝": {
+    "hsk": 6,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "旗": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "劲": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "薪": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "刊": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "昂": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "壶": {
+    "hsk": 6,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "垂": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "骤": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 17
+  },
+  "洪": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "醋": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "夸": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "燥": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 17
+  },
+  "嗓": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "徒": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "坡": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "融": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "煤": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "淘": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "仗": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "钓": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "捕": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "臣": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "馈": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "挫": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "蓄": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "涵": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "灾": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "麦": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "氧": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "裕": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "脆": {
+    "hsk": 6,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "株": {
+    "hsk": 6,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "鲨": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "壤": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 20
+  },
+  "眉": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "殖": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "饥": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "竖": {
+    "hsk": 6,
+    "types": [
+      "Noun",
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "帆": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "畅": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "诸": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "匆": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 5
+  },
+  "绘": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "舅": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "棕": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "衰": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "梁": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "谦": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "巩": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "阔": {
+    "hsk": 6,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "叙": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "顽": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "笼": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "尘": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "纳": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "拟": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "瓷": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "屈": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "寿": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "颖": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "捷": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "仰": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "亚": {
+    "hsk": 4,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "菊": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "匀": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 4
+  },
+  "柴": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "祥": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "朗": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "枯": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "淹": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "媳": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 13
+  },
+  "稿": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "碳": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "宏": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "噪": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "旱": {
+    "hsk": 6,
+    "types": [
+      "Adjective"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "晾": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "炎": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 8
+  },
+  "艳": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
+  },
+  "稼": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "棋": {
+    "hsk": 6,
+    "types": [
+      "Noun"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "旬": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "筛": {
+    "hsk": 6,
+    "types": [
+      "Verb"
+    ],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "稻": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 15
+  },
+  "朴": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 6
+  },
+  "坛": {
+    "hsk": 6,
+    "types": [
+      "Measure word"
+    ],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "颈": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "椎": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 12
+  },
+  "梅": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 11
+  },
+  "薯": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 16
+  },
+  "粽": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 14
+  },
+  "沃": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 7
+  },
+  "绒": {
+    "hsk": 6,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 9
+  },
+  "唐": {
+    "hsk": 7,
+    "types": [],
+    "topic": "More characters",
+    "strokes": 10
   }
 }

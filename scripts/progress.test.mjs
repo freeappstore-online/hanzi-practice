@@ -31,8 +31,12 @@ test('every curated character has complete local stroke and median data', () => 
 })
 
 test('legacy study sets partition the collection', () => {
-  for (const level of LEVELS) assert.equal(charactersForLevel(level.id).length,40)
-  assert.equal(LEVELS.length,12)
+  // The twelve named sets hold 40 each; later sets hold up to 40 of one HSK level, in study order.
+  for (const level of LEVELS.slice(0,12)) assert.equal(charactersForLevel(level.id).length,40)
+  for (const level of LEVELS) assert.ok(charactersForLevel(level.id).length>0 && charactersForLevel(level.id).length<=40,level.name)
+  assert.equal(LEVELS.reduce((n,l)=>n+charactersForLevel(l.id).length,0),CHARACTERS.length)
+  assert.equal(new Set(LEVELS.map(l=>l.name)).size,LEVELS.length)
+  assert.ok(LEVELS.some(l=>l.name==='HSK 3, part 1'))
 })
 
 test('old practice results still load after the collection expands', () => {

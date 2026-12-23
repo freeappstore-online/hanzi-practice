@@ -1,6 +1,9 @@
 # Pronunciation audio
 
-The default first source is a bundled human recording for each of the 480 characters. There are also 246
+The default first source is a bundled human recording for each of the first 480 characters
+(`web/src/recorded-characters.json` lists them). The 1,444 characters added from HSK 1–6 have no
+recording yet and use the next enabled source: Kokoro has none for them, so in the default order
+they use the device's Mandarin voice. There are also 246
 complete-word recordings out of 378 distinct example words, used by 326 of the 480 example entries. Of the 366 two-character words available for writing practice, 242 have human whole-word recordings. Tapping an
 example's word or pinyin tries the enabled sources in the saved order.
 

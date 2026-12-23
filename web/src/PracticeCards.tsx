@@ -119,11 +119,14 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
     const show=()=>{setResult(null);setChoice({list:o.direction==='english'?toneChoices(cur.pinyin):choices(cur,upcoming as 'meaning'|'pinyin',live.current.appearance.answerCount,fadeRef.current.fraction),wrong:[],picked:null});setPhase(upcoming)}
     if(delay>0)advanceTimer.current=setTimeout(show,delay);else show()
   }
-  // A character plays its recording; a word goes through the audio sources in Settings (recording, then the browser voice).
+  // A character plays its recording if it has one; a word goes through the audio sources in Settings (recording, then the browser voice).
   const play=(text=item.text)=>{
     const cur=live.current.item
     if(cur.kind==='word'&&cur.word&&player.current){playPronunciation(player.current,player,{kind:'word',text,example:cur.word},audioSettings,{started:()=>{},ended:()=>{},failed:()=>{}});return}
-    try{void new Audio(audioPath(text)).play().catch(()=>{})}catch{/* Audio is optional. */}
+    const path=audioPath(text)
+    // A character with no recording goes through the other audio sources (the phone's voice).
+    if(!path){if(player.current)playPronunciation(player.current,player,{kind:'character',text},audioSettings,{started:()=>{},ended:()=>{},failed:()=>{}});return}
+    try{void new Audio(path).play().catch(()=>{})}catch{/* Audio is optional. */}
   }
 
   // A half-done card holds back an app update (#19).

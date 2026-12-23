@@ -107,7 +107,7 @@ test('legacy character, word and review URLs become presets, and the old saved p
   await page.getByRole('button',{name:'Back to packs'}).click()
   await page.getByRole('region',{name:'Recent practice'}).getByRole('button',{name:/^Resume /}).first().click()
   await expect(page.getByRole('combobox',{name:'Practice item'})).toHaveValue('char:林')
-  await page.goto('/words');await expect(page.getByRole('button',{name:'Practice 366 matching items'})).toBeVisible()
+  await page.goto('/words');await expect(page.getByRole('button',{name:'Practice 1634 matching items'})).toBeVisible()
   await page.goto('/review');await expect(page.getByRole('button',{name:'Remove Ready to review filter'})).toBeVisible()
 })
 test('failed downloads retry; navigation cancels pending writers; storage failure keeps practice usable',async({page})=>{

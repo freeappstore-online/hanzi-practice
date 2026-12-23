@@ -11,16 +11,35 @@ Everything else the app needs for a character is built from that list and commit
    node scripts/add-characters.mjs /path/to/cedict.json --set 12 --group "More of the world" 猫 狗
    ```
 
-   `--set` is a set id from `LEVELS` in `web/src/characters.ts`; add a new set there first if you need one.
+   `--set` is a set id from `LEVELS` in `web/src/characters.ts`. Sets after the first 12 are named from
+   their group ("HSK 3, part 2"), so a new set id needs no code change.
    `cedict.json` is the cedict-json package's data file (CC BY-SA 4.0).
+
+   To add whole HSK levels at once (this is how the library grew from 480 to 1,924 characters: every
+   character used in HSK 3.0 levels 1–6, plus 唐), use the pinned HSK vocabulary from `docs/words.md`:
+
+   ```sh
+   node scripts/add-hsk-characters.mjs /tmp/hanzi-hsk-complete.json /path/to/cedict.json --up-to 6 --extra 唐
+   ```
+
+   It orders new characters by the lowest HSK level they appear at, then by how common they are, puts
+   40 in each new set, takes the reading a character has in most of its words, and gives each one an
+   example word (a two-character HSK word, which also becomes a practice word). `READINGS` and the
+   overrides at the top of the script fix the few readings the vote gets wrong.
 
 2. Build the data the app reads for every character:
    - `pnpm prepare:data` copies stroke data from the pinned hanzi-writer-data.
-   - `pnpm exec tsx scripts/prepare-character-tags.ts` adds HSK level, word type and topic
+   - `pnpm exec tsx scripts/prepare-character-tags.ts <complete.json>` adds HSK level (the lowest
+     level at which the character appears, on its own or in a word), word type and topic
      (topics come from `scripts/character-topics.json`; add the new characters there).
-   - `node scripts/build-parts.mjs` rebuilds the radicals/parts list.
+   - `texts.json` is `{chars, words}`, the list's characters and the practice words:
+     `pnpm exec tsx -e 'import {CHARACTERS} from "./web/src/characters.ts"; import {WORDS} from "./web/src/words.ts"; import {writeFileSync} from "node:fs"; writeFileSync("/tmp/texts.json",JSON.stringify({chars:CHARACTERS.map(c=>c.hanzi),words:WORDS.map(w=>w.word)}))'`
+   - `node scripts/build-parts.mjs <cjk-decomp.txt.js> <radicalListWithMeaning.js> <texts.json> <cedict.json>` rebuilds the radicals/parts list.
    - `node scripts/build-dictionary.mjs <cedict.json> <texts.json>` rebuilds the bundled dictionary.
-   - Add an example to `web/src/examples.json` and a recording, as `docs/audio.md` describes.
+   - `python3 scripts/prepare-word-tags.py <complete.json>` tags the example words.
+   - Add an example to `web/src/examples.json` (add-hsk-characters does this). A human recording is
+     optional: a character without one uses the next audio source in Settings (Kokoro, then the
+     phone's voice). `docs/audio.md` describes how to import recordings.
 
 3. Run `pnpm test`. `scripts/data-integrity.test.mjs` names every character that is still missing
    stroke data, tags, parts, an example or a dictionary entry.

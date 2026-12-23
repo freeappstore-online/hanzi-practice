@@ -5,7 +5,7 @@ import {createHash} from 'node:crypto'
 import {CHARACTERS} from '../web/src/characters.ts'
 import {toneFor} from '../web/src/tones.ts'
 import {EXAMPLES} from '../web/src/examples.ts'
-import {audioPath, exampleAudioPath} from '../web/src/audio.ts'
+import {audioPath, exampleAudioPath, RECORDED} from '../web/src/audio.ts'
 const manifest=JSON.parse(readFileSync('web/public/audio/v2/manifest.json','utf8'))
 const numbered=pinyin=>pinyin.split(' ').map(s=>s.normalize('NFD').replace(/u\u0308/g,'v').replace(/[\u0300-\u036f]/g,'')+toneFor(s).number).join('')
 const spoken=reading=>reading.replace(/3(?=[a-zv]+3)/g,'2')
@@ -22,11 +22,15 @@ function intact(clip) {
   }
 }
 test('all character audio has source provenance and matches displayed reading metadata', () => {
-  assert.equal(manifest.clips.length,CHARACTERS.length)
-  assert.equal(new Set(manifest.clips.map(c=>c.hanzi)).size,CHARACTERS.length)
-  assert.equal(manifest.clips.filter(c=>c.provider==='human').length,CHARACTERS.length)
+  // The first 480 characters have human recordings; characters added later fall back to the next source until recorded.
+  assert.ok(manifest.clips.length>=480)
+  assert.equal(new Set(manifest.clips.map(c=>c.hanzi)).size,manifest.clips.length)
+  assert.equal(manifest.clips.filter(c=>c.provider==='human').length,manifest.clips.length)
+  assert.deepEqual([...RECORDED].sort(),manifest.clips.map(c=>c.hanzi).sort())
+  for(const character of CHARACTERS.slice(0,480))assert.ok(RECORDED.has(character.hanzi),character.hanzi)
   for(const character of CHARACTERS) {
     const clip=manifest.clips.find(c=>c.hanzi===character.hanzi)
+    if(!clip){assert.equal(audioPath(character.hanzi),undefined);continue}
     assert.equal(clip.pinyin,character.pinyin)
     assert.equal(clip.tone,toneFor(character.pinyin).number)
     assert.equal(audioPath(character.hanzi),'/audio/v2/'+clip.file)

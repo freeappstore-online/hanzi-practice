@@ -11,12 +11,11 @@ import { Button } from './Button'
 import { PracticeIcon } from './PracticeIcon'
 import { SOURCE_NAMES, useAudioSettings, type AudioSource } from './audio-settings'
 import { MODEL_CHARACTERS, mandarinVoices, playPronunciation, stopPlayback } from './playback'
-import { CHARACTERS } from './characters'
 import { EXAMPLES } from './examples'
-import { exampleAudioPath } from './audio'
+import { exampleAudioPath, RECORDED } from './audio'
 import { OfflineStatus } from './OfflineStatus'
 const descriptions:Record<AudioSource,string>={
-  recordings:`${CHARACTERS.length} characters · ${new Set(Object.values(EXAMPLES).filter(exampleAudioPath).map(example=>example.word)).size} words`,
+  recordings:`${RECORDED.size} characters · ${new Set(Object.values(EXAMPLES).filter(exampleAudioPath).map(example=>example.word)).size} words`,
   kokoro:`${MODEL_CHARACTERS.size} character clips · experimental; some readings may be inaccurate`,
   browser:'Mandarin voice on this device; some voices need internet',
 }

@@ -2453,5 +2453,7225 @@
     "word": "正在",
     "pinyin": "zhèng zài",
     "meaning": "in the process of"
+  },
+  "这": {
+    "word": "这些",
+    "pinyin": "zhè xiē",
+    "meaning": "these"
+  },
+  "都": {
+    "word": "全都",
+    "pinyin": "quán dōu",
+    "meaning": "all; without exception"
+  },
+  "对": {
+    "word": "对话",
+    "pinyin": "duì huà",
+    "meaning": "to talk; dialogue"
+  },
+  "没": {
+    "word": "没有",
+    "pinyin": "méi yǒu",
+    "meaning": "haven't; hasn't"
+  },
+  "那": {
+    "word": "那些",
+    "pinyin": "nà xiē",
+    "meaning": "those"
+  },
+  "么": {
+    "word": "什么",
+    "pinyin": "shén me",
+    "meaning": "what?; something"
+  },
+  "什": {
+    "word": "什么",
+    "pinyin": "shén me",
+    "meaning": "what?; something"
+  },
+  "吧": {
+    "word": "酒吧",
+    "pinyin": "jiǔ bā",
+    "meaning": "bar; pub"
+  },
+  "里": {
+    "word": "里面",
+    "pinyin": "lǐ miàn",
+    "meaning": "inside; interior"
+  },
+  "现": {
+    "word": "现在",
+    "pinyin": "xiàn zài",
+    "meaning": "now; at present"
+  },
+  "太": {
+    "word": "太阳",
+    "pinyin": "tài yang",
+    "meaning": "sun"
+  },
+  "只": {
+    "word": "只是",
+    "pinyin": "zhǐ shì",
+    "meaning": "merely; only"
+  },
+  "候": {
+    "word": "气候",
+    "pinyin": "qì hòu",
+    "meaning": "climate; prevailing conditions"
+  },
+  "它": {
+    "word": "它们",
+    "pinyin": "tā men",
+    "meaning": "they"
+  },
+  "怎": {
+    "word": "怎样",
+    "pinyin": "zěn yàng",
+    "meaning": "how; what kind"
+  },
+  "欢": {
+    "word": "欢迎",
+    "pinyin": "huān yíng",
+    "meaning": "to welcome; welcome"
+  },
+  "谁": {
+    "word": "谁知道",
+    "pinyin": "shéi zhī dào",
+    "meaning": "God knows..."
+  },
+  "几": {
+    "word": "几乎",
+    "pinyin": "jī hū",
+    "meaning": "almost; nearly"
+  },
+  "叫": {
+    "word": "叫作",
+    "pinyin": "jiào zuò",
+    "meaning": "to call; to be called"
+  },
+  "岁": {
+    "word": "岁月",
+    "pinyin": "suì yuè",
+    "meaning": "years; time"
+  },
+  "号": {
+    "word": "号码",
+    "pinyin": "hào mǎ",
+    "meaning": "number"
+  },
+  "件": {
+    "word": "邮件",
+    "pinyin": "yóu jiàn",
+    "meaning": "mail; post"
+  },
+  "先": {
+    "word": "先生",
+    "pinyin": "xiān sheng",
+    "meaning": "teacher; gentleman"
+  },
+  "您": {
+    "word": "您好",
+    "pinyin": "nín hǎo",
+    "meaning": "hello"
+  },
+  "同": {
+    "word": "同学",
+    "pinyin": "tóng xué",
+    "meaning": "to study at the same school"
+  },
+  "外": {
+    "word": "外边",
+    "pinyin": "wài bian",
+    "meaning": "outside; outer surface"
+  },
+  "影": {
+    "word": "电影",
+    "pinyin": "diàn yǐng",
+    "meaning": "movie; film"
+  },
+  "哪": {
+    "word": "哪儿",
+    "pinyin": "nǎ r",
+    "meaning": "where?; wherever"
+  },
+  "些": {
+    "word": "这些",
+    "pinyin": "zhè xiē",
+    "meaning": "these"
+  },
+  "超": {
+    "word": "超市",
+    "pinyin": "chāo shì",
+    "meaning": "supermarket"
+  },
+  "儿": {
+    "word": "儿子",
+    "pinyin": "ér zi",
+    "meaning": "son"
+  },
+  "包": {
+    "word": "面包",
+    "pinyin": "miàn bāo",
+    "meaning": "bread"
+  },
+  "便": {
+    "word": "方便",
+    "pinyin": "fāng biàn",
+    "meaning": "convenient; suitable"
+  },
+  "非": {
+    "word": "非常",
+    "pinyin": "fēi cháng",
+    "meaning": "very; really"
+  },
+  "第": {
+    "word": "第一",
+    "pinyin": "dì yī",
+    "meaning": "first; number one"
+  },
+  "客": {
+    "word": "客人",
+    "pinyin": "kè rén",
+    "meaning": "visitor; guest"
+  },
+  "休": {
+    "word": "休息",
+    "pinyin": "xiū xi",
+    "meaning": "rest; to rest"
+  },
+  "喂": {
+    "word": "喂养",
+    "pinyin": "wèi yǎng",
+    "meaning": "to feed; to keep"
+  },
+  "系": {
+    "word": "系统",
+    "pinyin": "xì tǒng",
+    "meaning": "system"
+  },
+  "样": {
+    "word": "这样",
+    "pinyin": "zhè yàng",
+    "meaning": "this kind of; so"
+  },
+  "士": {
+    "word": "女士",
+    "pinyin": "nǚ shì",
+    "meaning": "lady; madam"
+  },
+  "租": {
+    "word": "出租",
+    "pinyin": "chū zū",
+    "meaning": "to rent"
+  },
+  "苹": {
+    "word": "苹果",
+    "pinyin": "píng guǒ",
+    "meaning": "apple"
+  },
+  "宜": {
+    "word": "不宜",
+    "pinyin": "bù yí",
+    "meaning": "not suitable; inadvisable"
+  },
+  "零": {
+    "word": "零食",
+    "pinyin": "líng shí",
+    "meaning": "between-meal nibbles; snacks"
+  },
+  "杯": {
+    "word": "杯子",
+    "pinyin": "bēi zi",
+    "meaning": "cup; glass"
+  },
+  "漂": {
+    "word": "漂亮",
+    "pinyin": "piào liang",
+    "meaning": "pretty; beautiful"
+  },
+  "饺": {
+    "word": "饺子",
+    "pinyin": "jiǎo zi",
+    "meaning": "dumpling; pot-sticker"
+  },
+  "就": {
+    "word": "就是",
+    "pinyin": "jiù shì",
+    "meaning": "exactly; precisely"
+  },
+  "啊": {
+    "word": "啊呀",
+    "pinyin": "ā yā",
+    "meaning": "interjection of surprise; Oh my!"
+  },
+  "让": {
+    "word": "转让",
+    "pinyin": "zhuǎn ràng",
+    "meaning": "to transfer"
+  },
+  "过": {
+    "word": "过年",
+    "pinyin": "guò nián",
+    "meaning": "to celebrate the Chinese New Year"
+  },
+  "从": {
+    "word": "从小",
+    "pinyin": "cóng xiǎo",
+    "meaning": "from childhood; from a young age"
+  },
+  "次": {
+    "word": "再次",
+    "pinyin": "zài cì",
+    "meaning": "one more time; again"
+  },
+  "始": {
+    "word": "开始",
+    "pinyin": "kāi shǐ",
+    "meaning": "to begin; beginning"
+  },
+  "跟": {
+    "word": "跟踪",
+    "pinyin": "gēn zōng",
+    "meaning": "to follow sb's tracks; to tail"
+  },
+  "位": {
+    "word": "各位",
+    "pinyin": "gè wèi",
+    "meaning": "everybody; all"
+  },
+  "然": {
+    "word": "虽然",
+    "pinyin": "suī rán",
+    "meaning": "although; even though"
+  },
+  "备": {
+    "word": "准备",
+    "pinyin": "zhǔn bèi",
+    "meaning": "preparation; to prepare"
+  },
+  "帮": {
+    "word": "帮忙",
+    "pinyin": "bāng máng",
+    "meaning": "to help; to lend a hand"
+  },
+  "完": {
+    "word": "完成",
+    "pinyin": "wán chéng",
+    "meaning": "to complete; to accomplish"
+  },
+  "错": {
+    "word": "不错",
+    "pinyin": "bù cuò",
+    "meaning": "correct; right"
+  },
+  "交": {
+    "word": "交通",
+    "pinyin": "jiāo tōng",
+    "meaning": "to be connected; traffic"
+  },
+  "身": {
+    "word": "身体",
+    "pinyin": "shēn tǐ",
+    "meaning": "the body; one's health"
+  },
+  "体": {
+    "word": "身体",
+    "pinyin": "shēn tǐ",
+    "meaning": "the body; one's health"
+  },
+  "往": {
+    "word": "往往",
+    "pinyin": "wǎng wǎng",
+    "meaning": "usually; in many cases"
+  },
+  "介": {
+    "word": "介绍",
+    "pinyin": "jiè shào",
+    "meaning": "to introduce; to give a presentation"
+  },
+  "绍": {
+    "word": "介绍",
+    "pinyin": "jiè shào",
+    "meaning": "to introduce; to give a presentation"
+  },
+  "酒": {
+    "word": "酒店",
+    "pinyin": "jiǔ diàn",
+    "meaning": "wine shop; pub"
+  },
+  "离": {
+    "word": "离开",
+    "pinyin": "lí kāi",
+    "meaning": "to depart; to leave"
+  },
+  "妻": {
+    "word": "夫妻",
+    "pinyin": "fū qī",
+    "meaning": "husband and wife; married couple"
+  },
+  "坏": {
+    "word": "坏处",
+    "pinyin": "huài chu",
+    "meaning": "harm; troubles"
+  },
+  "表": {
+    "word": "手表",
+    "pinyin": "shǒu biǎo",
+    "meaning": "wristwatch"
+  },
+  "夫": {
+    "word": "夫妻",
+    "pinyin": "fū qī",
+    "meaning": "husband and wife; married couple"
+  },
+  "丈": {
+    "word": "丈夫",
+    "pinyin": "zhàng fu",
+    "meaning": "husband"
+  },
+  "准": {
+    "word": "准备",
+    "pinyin": "zhǔn bèi",
+    "meaning": "preparation; to prepare"
+  },
+  "经": {
+    "word": "已经",
+    "pinyin": "yǐ jīng",
+    "meaning": "already"
+  },
+  "疼": {
+    "word": "疼痛",
+    "pinyin": "téng tòng",
+    "meaning": "pain; to be painful"
+  },
+  "咖": {
+    "word": "咖啡",
+    "pinyin": "kā fēi",
+    "meaning": "coffee"
+  },
+  "啡": {
+    "word": "咖啡",
+    "pinyin": "kā fēi",
+    "meaning": "coffee"
+  },
+  "旁": {
+    "word": "旁边",
+    "pinyin": "páng biān",
+    "meaning": "side; adjacent place"
+  },
+  "踢": {
+    "word": "踢爆",
+    "pinyin": "tī bào",
+    "meaning": "to reveal; to expose"
+  },
+  "舒": {
+    "word": "舒服",
+    "pinyin": "shū fu",
+    "meaning": "comfortable; feeling well"
+  },
+  "爷": {
+    "word": "爷爷",
+    "pinyin": "yé ye",
+    "meaning": "father's father; paternal grandfather"
+  },
+  "姓": {
+    "word": "姓氏",
+    "pinyin": "xìng shì",
+    "meaning": "family name"
+  },
+  "篮": {
+    "word": "篮球",
+    "pinyin": "lán qiú",
+    "meaning": "basketball"
+  },
+  "泳": {
+    "word": "游泳",
+    "pinyin": "yóu yǒng",
+    "meaning": "swimming; to swim"
+  },
+  "阴": {
+    "word": "阴影",
+    "pinyin": "yīn yǐng",
+    "meaning": "shadow"
+  },
+  "虽": {
+    "word": "虽然",
+    "pinyin": "suī rán",
+    "meaning": "although; even though"
+  },
+  "晴": {
+    "word": "晴朗",
+    "pinyin": "qíng lǎng",
+    "meaning": "sunny and cloudless"
+  },
+  "而": {
+    "word": "而且",
+    "pinyin": "ér qiě",
+    "meaning": "but also; moreover"
+  },
+  "又": {
+    "word": "重又",
+    "pinyin": "chóng yòu",
+    "meaning": "once again"
+  },
+  "该": {
+    "word": "应该",
+    "pinyin": "yīng gāi",
+    "meaning": "ought to; should"
+  },
+  "更": {
+    "word": "更加",
+    "pinyin": "gèng jiā",
+    "meaning": "more; even more"
+  },
+  "才": {
+    "word": "人才",
+    "pinyin": "rén cái",
+    "meaning": "talent; talented person"
+  },
+  "当": {
+    "word": "当然",
+    "pinyin": "dāng rán",
+    "meaning": "only natural; as it should be"
+  },
+  "向": {
+    "word": "方向",
+    "pinyin": "fāng xiàng",
+    "meaning": "direction; orientation"
+  },
+  "种": {
+    "word": "各种",
+    "pinyin": "gè zhǒng",
+    "meaning": "every kind of; all kinds of"
+  },
+  "成": {
+    "word": "完成",
+    "pinyin": "wán chéng",
+    "meaning": "to complete; to accomplish"
+  },
+  "于": {
+    "word": "关于",
+    "pinyin": "guān yú",
+    "meaning": "pertaining to; concerning"
+  },
+  "或": {
+    "word": "或者",
+    "pinyin": "huò zhě",
+    "meaning": "or; possibly"
+  },
+  "张": {
+    "word": "紧张",
+    "pinyin": "jǐn zhāng",
+    "meaning": "nervous; keyed up"
+  },
+  "参": {
+    "word": "参加",
+    "pinyin": "cān jiā",
+    "meaning": "to participate; to take part"
+  },
+  "择": {
+    "word": "选择",
+    "pinyin": "xuǎn zé",
+    "meaning": "to select; to pick"
+  },
+  "受": {
+    "word": "受到",
+    "pinyin": "shòu dào",
+    "meaning": "to receive; to be ...ed"
+  },
+  "如": {
+    "word": "如果",
+    "pinyin": "rú guǒ",
+    "meaning": "if; in case"
+  },
+  "实": {
+    "word": "其实",
+    "pinyin": "qí shí",
+    "meaning": "actually; in fact"
+  },
+  "接": {
+    "word": "接受",
+    "pinyin": "jiē shòu",
+    "meaning": "to accept; to receive"
+  },
+  "刚": {
+    "word": "刚刚",
+    "pinyin": "gāng gang",
+    "meaning": "just recently; just a moment ago"
+  },
+  "求": {
+    "word": "要求",
+    "pinyin": "yāo qiú",
+    "meaning": "to request; to require"
+  },
+  "助": {
+    "word": "帮助",
+    "pinyin": "bāng zhù",
+    "meaning": "assistance; aid"
+  },
+  "者": {
+    "word": "或者",
+    "pinyin": "huò zhě",
+    "meaning": "or; possibly"
+  },
+  "变": {
+    "word": "变成",
+    "pinyin": "biàn chéng",
+    "meaning": "to change into; to turn into"
+  },
+  "加": {
+    "word": "参加",
+    "pinyin": "cān jiā",
+    "meaning": "to participate; to take part"
+  },
+  "处": {
+    "word": "到处",
+    "pinyin": "dào chù",
+    "meaning": "everywhere"
+  },
+  "努": {
+    "word": "努力",
+    "pinyin": "nǔ lì",
+    "meaning": "to make an effort; to try hard"
+  },
+  "其": {
+    "word": "其他",
+    "pinyin": "qí tā",
+    "meaning": "other; else"
+  },
+  "讲": {
+    "word": "讲话",
+    "pinyin": "jiǎng huà",
+    "meaning": "a speech; to speak"
+  },
+  "拍": {
+    "word": "拍照",
+    "pinyin": "pāi zhào",
+    "meaning": "to take a picture"
+  },
+  "越": {
+    "word": "超越",
+    "pinyin": "chāo yuè",
+    "meaning": "to surpass; to exceed"
+  },
+  "选": {
+    "word": "选择",
+    "pinyin": "xuǎn zé",
+    "meaning": "to select; to pick"
+  },
+  "换": {
+    "word": "交换",
+    "pinyin": "jiāo huàn",
+    "meaning": "to exchange; to swap"
+  },
+  "终": {
+    "word": "终于",
+    "pinyin": "zhōng yú",
+    "meaning": "at last; in the end"
+  },
+  "区": {
+    "word": "小区",
+    "pinyin": "xiǎo qū",
+    "meaning": "neighborhood; district"
+  },
+  "双": {
+    "word": "双方",
+    "pinyin": "shuāng fāng",
+    "meaning": "bilateral; both sides"
+  },
+  "突": {
+    "word": "突然",
+    "pinyin": "tū rán",
+    "meaning": "sudden; abrupt"
+  },
+  "检": {
+    "word": "检查",
+    "pinyin": "jiǎn chá",
+    "meaning": "inspection; to examine"
+  },
+  "卡": {
+    "word": "卡片",
+    "pinyin": "kǎ piàn",
+    "meaning": "card"
+  },
+  "特": {
+    "word": "特别",
+    "pinyin": "tè bié",
+    "meaning": "unusual; special"
+  },
+  "辆": {
+    "word": "车辆",
+    "pinyin": "chē liàng",
+    "meaning": "vehicle"
+  },
+  "留": {
+    "word": "留学",
+    "pinyin": "liú xué",
+    "meaning": "to study abroad"
+  },
+  "简": {
+    "word": "简单",
+    "pinyin": "jiǎn dān",
+    "meaning": "simple; not complicated"
+  },
+  "挺": {
+    "word": "挺拔",
+    "pinyin": "tǐng bá",
+    "meaning": "tall and straight"
+  },
+  "坚": {
+    "word": "坚持",
+    "pinyin": "jiān chí",
+    "meaning": "to persevere with; to persist in"
+  },
+  "楚": {
+    "word": "清楚",
+    "pinyin": "qīng chu",
+    "meaning": "clear; distinct"
+  },
+  "般": {
+    "word": "一般",
+    "pinyin": "yī bān",
+    "meaning": "same; ordinary"
+  },
+  "收": {
+    "word": "收到",
+    "pinyin": "shōu dào",
+    "meaning": "to receive"
+  },
+  "展": {
+    "word": "发展",
+    "pinyin": "fā zhǎn",
+    "meaning": "development; growth"
+  },
+  "历": {
+    "word": "历史",
+    "pinyin": "lì shǐ",
+    "meaning": "history"
+  },
+  "史": {
+    "word": "历史",
+    "pinyin": "lì shǐ",
+    "meaning": "history"
+  },
+  "哭": {
+    "word": "哭泣",
+    "pinyin": "kū qì",
+    "meaning": "to weep"
+  },
+  "提": {
+    "word": "提高",
+    "pinyin": "tí gāo",
+    "meaning": "to raise; to increase"
+  },
+  "单": {
+    "word": "简单",
+    "pinyin": "jiǎn dān",
+    "meaning": "simple; not complicated"
+  },
+  "感": {
+    "word": "感到",
+    "pinyin": "gǎn dào",
+    "meaning": "to feel; to sense"
+  },
+  "健": {
+    "word": "健康",
+    "pinyin": "jiàn kāng",
+    "meaning": "health; healthy"
+  },
+  "康": {
+    "word": "健康",
+    "pinyin": "jiàn kāng",
+    "meaning": "health; healthy"
+  },
+  "满": {
+    "word": "满意",
+    "pinyin": "mǎn yì",
+    "meaning": "satisfied; pleased"
+  },
+  "报": {
+    "word": "报纸",
+    "pinyin": "bào zhǐ",
+    "meaning": "newspaper; newsprint"
+  },
+  "差": {
+    "word": "相差",
+    "pinyin": "xiāng chà",
+    "meaning": "to differ; discrepancy between"
+  },
+  "婚": {
+    "word": "结婚",
+    "pinyin": "jié hūn",
+    "meaning": "to marry; to get married"
+  },
+  "乎": {
+    "word": "几乎",
+    "pinyin": "jī hū",
+    "meaning": "almost; nearly"
+  },
+  "应": {
+    "word": "应该",
+    "pinyin": "yīng gāi",
+    "meaning": "ought to; should"
+  },
+  "据": {
+    "word": "根据",
+    "pinyin": "gēn jù",
+    "meaning": "according to; based on"
+  },
+  "查": {
+    "word": "检查",
+    "pinyin": "jiǎn chá",
+    "meaning": "inspection; to examine"
+  },
+  "清": {
+    "word": "清楚",
+    "pinyin": "qīng chu",
+    "meaning": "clear; distinct"
+  },
+  "脚": {
+    "word": "脚步",
+    "pinyin": "jiǎo bù",
+    "meaning": "footstep; step"
+  },
+  "主": {
+    "word": "主要",
+    "pinyin": "zhǔ yào",
+    "meaning": "main; principal"
+  },
+  "假": {
+    "word": "假期",
+    "pinyin": "jià qī",
+    "meaning": "vacation"
+  },
+  "嘴": {
+    "word": "嘴巴",
+    "pinyin": "zuǐ ba",
+    "meaning": "mouth; slap in the face"
+  },
+  "遇": {
+    "word": "遇到",
+    "pinyin": "yù dào",
+    "meaning": "to meet; to run into"
+  },
+  "居": {
+    "word": "邻居",
+    "pinyin": "lín jū",
+    "meaning": "neighbor; next door"
+  },
+  "久": {
+    "word": "不久",
+    "pinyin": "bù jiǔ",
+    "meaning": "not long; before too long"
+  },
+  "境": {
+    "word": "环境",
+    "pinyin": "huán jìng",
+    "meaning": "environment; circumstances"
+  },
+  "根": {
+    "word": "根据",
+    "pinyin": "gēn jù",
+    "meaning": "according to; based on"
+  },
+  "板": {
+    "word": "黑板",
+    "pinyin": "hēi bǎn",
+    "meaning": "blackboard"
+  },
+  "育": {
+    "word": "体育",
+    "pinyin": "tǐ yù",
+    "meaning": "sports; physical education"
+  },
+  "适": {
+    "word": "合适",
+    "pinyin": "hé shì",
+    "meaning": "suitable; fitting"
+  },
+  "复": {
+    "word": "复杂",
+    "pinyin": "fù zá",
+    "meaning": "complicated; complex"
+  },
+  "共": {
+    "word": "一共",
+    "pinyin": "yī gòng",
+    "meaning": "altogether"
+  },
+  "毛": {
+    "word": "毛衣",
+    "pinyin": "máo yī",
+    "meaning": "sweater"
+  },
+  "怪": {
+    "word": "奇怪",
+    "pinyin": "qí guài",
+    "meaning": "strange; odd"
+  },
+  "空": {
+    "word": "空调",
+    "pinyin": "kōng tiáo",
+    "meaning": "air conditioning; air conditioner"
+  },
+  "养": {
+    "word": "养成",
+    "pinyin": "yǎng chéng",
+    "meaning": "to cultivate; to raise"
+  },
+  "遍": {
+    "word": "普遍",
+    "pinyin": "pǔ biàn",
+    "meaning": "universal; general"
+  },
+  "极": {
+    "word": "积极",
+    "pinyin": "jī jí",
+    "meaning": "active; energetic"
+  },
+  "咱": {
+    "word": "咱们",
+    "pinyin": "zán men",
+    "meaning": "we or us spoken to); I or me"
+  },
+  "直": {
+    "word": "一直",
+    "pinyin": "yī zhí",
+    "meaning": "straight; continuously"
+  },
+  "级": {
+    "word": "年级",
+    "pinyin": "nián jí",
+    "meaning": "grade; year"
+  },
+  "调": {
+    "word": "空调",
+    "pinyin": "kōng tiáo",
+    "meaning": "air conditioning; air conditioner"
+  },
+  "烧": {
+    "word": "发烧",
+    "pinyin": "fā shāo",
+    "meaning": "to have a high temperature"
+  },
+  "借": {
+    "word": "凭借",
+    "pinyin": "píng jiè",
+    "meaning": "to rely on; to depend on"
+  },
+  "封": {
+    "word": "信封",
+    "pinyin": "xìn fēng",
+    "meaning": "envelope"
+  },
+  "概": {
+    "word": "大概",
+    "pinyin": "dà gài",
+    "meaning": "roughly; probably"
+  },
+  "演": {
+    "word": "表演",
+    "pinyin": "biǎo yǎn",
+    "meaning": "play; show"
+  },
+  "合": {
+    "word": "合适",
+    "pinyin": "hé shì",
+    "meaning": "suitable; fitting"
+  },
+  "奇": {
+    "word": "奇怪",
+    "pinyin": "qí guài",
+    "meaning": "strange; odd"
+  },
+  "丢": {
+    "word": "丢失",
+    "pinyin": "diū shī",
+    "meaning": "to lose; to misplace"
+  },
+  "礼": {
+    "word": "礼物",
+    "pinyin": "lǐ wù",
+    "meaning": "gift; present"
+  },
+  "戏": {
+    "word": "游戏",
+    "pinyin": "yóu xì",
+    "meaning": "game; to play"
+  },
+  "趣": {
+    "word": "兴趣",
+    "pinyin": "xìng qù",
+    "meaning": "interest; hobby"
+  },
+  "初": {
+    "word": "初中",
+    "pinyin": "chū zhōng",
+    "meaning": "junior high school"
+  },
+  "绩": {
+    "word": "成绩",
+    "pinyin": "chéng jì",
+    "meaning": "achievement; performance records"
+  },
+  "聪": {
+    "word": "聪明",
+    "pinyin": "cōng ming",
+    "meaning": "intelligent; clever"
+  },
+  "香": {
+    "word": "香蕉",
+    "pinyin": "xiāng jiāo",
+    "meaning": "banana"
+  },
+  "解": {
+    "word": "解决",
+    "pinyin": "jiě jué",
+    "meaning": "to solve; to resolve"
+  },
+  "爬": {
+    "word": "爬山",
+    "pinyin": "pá shān",
+    "meaning": "to climb a mountain; to mountaineer"
+  },
+  "化": {
+    "word": "变化",
+    "pinyin": "biàn huà",
+    "meaning": "to change; to vary"
+  },
+  "结": {
+    "word": "结束",
+    "pinyin": "jié shù",
+    "meaning": "termination; to finish"
+  },
+  "且": {
+    "word": "而且",
+    "pinyin": "ér qiě",
+    "meaning": "but also; moreover"
+  },
+  "注": {
+    "word": "注意",
+    "pinyin": "zhù yì",
+    "meaning": "to take note of; to pay attention to"
+  },
+  "骑": {
+    "word": "骑车",
+    "pinyin": "qí chē",
+    "meaning": "to ride a bike"
+  },
+  "响": {
+    "word": "影响",
+    "pinyin": "yǐng xiǎng",
+    "meaning": "influence; effect"
+  },
+  "搬": {
+    "word": "搬家",
+    "pinyin": "bān jiā",
+    "meaning": "to move house; to relocate"
+  },
+  "聊": {
+    "word": "无聊",
+    "pinyin": "wú liáo",
+    "meaning": "bored; boring"
+  },
+  "角": {
+    "word": "角度",
+    "pinyin": "jiǎo dù",
+    "meaning": "angle; point of view"
+  },
+  "冒": {
+    "word": "感冒",
+    "pinyin": "gǎn mào",
+    "meaning": "to catch cold; cold"
+  },
+  "胖": {
+    "word": "肥胖",
+    "pinyin": "féi pàng",
+    "meaning": "fat; obese"
+  },
+  "除": {
+    "word": "除了",
+    "pinyin": "chú le",
+    "meaning": "besides; apart from"
+  },
+  "典": {
+    "word": "字典",
+    "pinyin": "zì diǎn",
+    "meaning": "Chinese character dictionary; dictionary"
+  },
+  "闻": {
+    "word": "新闻",
+    "pinyin": "xīn wén",
+    "meaning": "news"
+  },
+  "必": {
+    "word": "必须",
+    "pinyin": "bì xū",
+    "meaning": "to have to; must"
+  },
+  "银": {
+    "word": "银行",
+    "pinyin": "yín háng",
+    "meaning": "bank"
+  },
+  "瘦": {
+    "word": "瘦长",
+    "pinyin": "shòu cháng",
+    "meaning": "slim"
+  },
+  "啤": {
+    "word": "啤酒",
+    "pinyin": "pí jiǔ",
+    "meaning": "beer"
+  },
+  "料": {
+    "word": "饮料",
+    "pinyin": "yǐn liào",
+    "meaning": "drink; beverage"
+  },
+  "糕": {
+    "word": "蛋糕",
+    "pinyin": "dàn gāo",
+    "meaning": "cake"
+  },
+  "环": {
+    "word": "环境",
+    "pinyin": "huán jìng",
+    "meaning": "environment; circumstances"
+  },
+  "熊": {
+    "word": "熊猫",
+    "pinyin": "xióng māo",
+    "meaning": "panda"
+  },
+  "码": {
+    "word": "号码",
+    "pinyin": "hào mǎ",
+    "meaning": "number"
+  },
+  "碗": {
+    "word": "饭碗",
+    "pinyin": "fàn wǎn",
+    "meaning": "rice bowl; fig. livelihood"
+  },
+  "护": {
+    "word": "护照",
+    "pinyin": "hù zhào",
+    "meaning": "passport"
+  },
+  "卫": {
+    "word": "卫生",
+    "pinyin": "wèi shēng",
+    "meaning": "health; hygiene"
+  },
+  "刷": {
+    "word": "牙刷",
+    "pinyin": "yá shuā",
+    "meaning": "toothbrush"
+  },
+  "尝": {
+    "word": "尝试",
+    "pinyin": "cháng shì",
+    "meaning": "to try; to attempt"
+  },
+  "邻": {
+    "word": "邻居",
+    "pinyin": "lín jū",
+    "meaning": "neighbor; next door"
+  },
+  "饮": {
+    "word": "饮料",
+    "pinyin": "yǐn liào",
+    "meaning": "drink; beverage"
+  },
+  "持": {
+    "word": "坚持",
+    "pinyin": "jiān chí",
+    "meaning": "to persevere with; to persist in"
+  },
+  "叔": {
+    "word": "叔叔",
+    "pinyin": "shū shu",
+    "meaning": "father's younger brother; uncle"
+  },
+  "澡": {
+    "word": "洗澡",
+    "pinyin": "xǐ zǎo",
+    "meaning": "to bathe; to take a shower"
+  },
+  "屋": {
+    "word": "屋子",
+    "pinyin": "wū zi",
+    "meaning": "house; room"
+  },
+  "锻": {
+    "word": "锻炼",
+    "pinyin": "duàn liàn",
+    "meaning": "to toughen; to temper"
+  },
+  "梯": {
+    "word": "电梯",
+    "pinyin": "diàn tī",
+    "meaning": "elevator; escalator"
+  },
+  "刮": {
+    "word": "刮风",
+    "pinyin": "guā fēng",
+    "meaning": "to be windy"
+  },
+  "矮": {
+    "word": "矮小",
+    "pinyin": "ǎi xiǎo",
+    "meaning": "short and small; low and small"
+  },
+  "邮": {
+    "word": "邮件",
+    "pinyin": "yóu jiàn",
+    "meaning": "mail; post"
+  },
+  "迟": {
+    "word": "迟到",
+    "pinyin": "chí dào",
+    "meaning": "to arrive late"
+  },
+  "凉": {
+    "word": "凉快",
+    "pinyin": "liáng kuai",
+    "meaning": "nice and cold; pleasantly cool"
+  },
+  "箱": {
+    "word": "冰箱",
+    "pinyin": "bīng xiāng",
+    "meaning": "icebox; freezer cabinet"
+  },
+  "阿": {
+    "word": "阿姨",
+    "pinyin": "ā yí",
+    "meaning": "maternal aunt; step-mother"
+  },
+  "须": {
+    "word": "必须",
+    "pinyin": "bì xū",
+    "meaning": "to have to; must"
+  },
+  "扫": {
+    "word": "打扫",
+    "pinyin": "dǎ sǎo",
+    "meaning": "to clean; to sweep"
+  },
+  "脏": {
+    "word": "心脏",
+    "pinyin": "xīn zàng",
+    "meaning": "heart"
+  },
+  "李": {
+    "word": "行李",
+    "pinyin": "xíng li",
+    "meaning": "luggage"
+  },
+  "宾": {
+    "word": "宾馆",
+    "pinyin": "bīn guǎn",
+    "meaning": "guesthouse; lodge"
+  },
+  "顾": {
+    "word": "顾客",
+    "pinyin": "gù kè",
+    "meaning": "customer; client"
+  },
+  "担": {
+    "word": "担心",
+    "pinyin": "dān xīn",
+    "meaning": "anxious; worried"
+  },
+  "蕉": {
+    "word": "香蕉",
+    "pinyin": "xiāng jiāo",
+    "meaning": "banana"
+  },
+  "矿": {
+    "word": "采矿",
+    "pinyin": "cǎi kuàng",
+    "meaning": "mining"
+  },
+  "故": {
+    "word": "故意",
+    "pinyin": "gù yì",
+    "meaning": "deliberately; on purpose"
+  },
+  "鲜": {
+    "word": "新鲜",
+    "pinyin": "xīn xiān",
+    "meaning": "fresh; freshness"
+  },
+  "伞": {
+    "word": "跳伞",
+    "pinyin": "tiào sǎn",
+    "meaning": "to parachute; to bail out"
+  },
+  "束": {
+    "word": "结束",
+    "pinyin": "jié shù",
+    "meaning": "termination; to finish"
+  },
+  "瓶": {
+    "word": "瓶子",
+    "pinyin": "píng zi",
+    "meaning": "bottle"
+  },
+  "泉": {
+    "word": "温泉",
+    "pinyin": "wēn quán",
+    "meaning": "hot spring; spa"
+  },
+  "迎": {
+    "word": "欢迎",
+    "pinyin": "huān yíng",
+    "meaning": "to welcome; welcome"
+  },
+  "惯": {
+    "word": "习惯",
+    "pinyin": "xí guàn",
+    "meaning": "habit; custom"
+  },
+  "渴": {
+    "word": "渴望",
+    "pinyin": "kě wàng",
+    "meaning": "to thirst for; to long for"
+  },
+  "议": {
+    "word": "会议",
+    "pinyin": "huì yì",
+    "meaning": "meeting; conference"
+  },
+  "炼": {
+    "word": "锻炼",
+    "pinyin": "duàn liàn",
+    "meaning": "to toughen; to temper"
+  },
+  "筷": {
+    "word": "筷子",
+    "pinyin": "kuài zi",
+    "meaning": "chopsticks"
+  },
+  "姨": {
+    "word": "阿姨",
+    "pinyin": "ā yí",
+    "meaning": "maternal aunt; step-mother"
+  },
+  "勺": {
+    "word": "勺子",
+    "pinyin": "sháo zi",
+    "meaning": "scoop; ladle"
+  },
+  "羽": {
+    "word": "羽毛球",
+    "pinyin": "yǔ máo qiú",
+    "meaning": "shuttlecock; badminton"
+  },
+  "将": {
+    "word": "将来",
+    "pinyin": "jiāng lái",
+    "meaning": "in the future; future"
+  },
+  "与": {
+    "word": "与其",
+    "pinyin": "yǔ qí",
+    "meaning": "rather than...; 与其 A 如 B"
+  },
+  "并": {
+    "word": "并且",
+    "pinyin": "bìng qiě",
+    "meaning": "and; besides"
+  },
+  "之": {
+    "word": "之后",
+    "pinyin": "zhī hòu",
+    "meaning": "after; behind"
+  },
+  "死": {
+    "word": "死亡",
+    "pinyin": "sǐ wáng",
+    "meaning": "to die; death"
+  },
+  "却": {
+    "word": "冷却",
+    "pinyin": "lěng què",
+    "meaning": "to cool"
+  },
+  "况": {
+    "word": "情况",
+    "pinyin": "qíng kuàng",
+    "meaning": "circumstances; state of affairs"
+  },
+  "内": {
+    "word": "内容",
+    "pinyin": "nèi róng",
+    "meaning": "content; substance"
+  },
+  "无": {
+    "word": "无法",
+    "pinyin": "wú fǎ",
+    "meaning": "unable; incapable"
+  },
+  "何": {
+    "word": "任何",
+    "pinyin": "rèn hé",
+    "meaning": "any; whatever"
+  },
+  "此": {
+    "word": "因此",
+    "pinyin": "yīn cǐ",
+    "meaning": "thus; consequently"
+  },
+  "连": {
+    "word": "连续",
+    "pinyin": "lián xù",
+    "meaning": "continuous; in a row"
+  },
+  "队": {
+    "word": "队员",
+    "pinyin": "duì yuán",
+    "meaning": "team member"
+  },
+  "甚": {
+    "word": "甚至",
+    "pinyin": "shèn zhì",
+    "meaning": "even; so much so that"
+  },
+  "拉": {
+    "word": "拉动",
+    "pinyin": "lā dòng",
+    "meaning": "to pull; to stimulate"
+  },
+  "转": {
+    "word": "转机",
+    "pinyin": "zhuǎn jī",
+    "meaning": "a turn for the better; to change planes"
+  },
+  "强": {
+    "word": "加强",
+    "pinyin": "jiā qiáng",
+    "meaning": "to reinforce; to strengthen"
+  },
+  "另": {
+    "word": "另外",
+    "pinyin": "lìng wài",
+    "meaning": "additional; in addition"
+  },
+  "管": {
+    "word": "不管",
+    "pinyin": "bù guǎn",
+    "meaning": "not to be concerned; regardless of"
+  },
+  "掉": {
+    "word": "掉头",
+    "pinyin": "diào tóu",
+    "meaning": "to turn one's head; to turn round"
+  },
+  "否": {
+    "word": "是否",
+    "pinyin": "shì fǒu",
+    "meaning": "whether; if"
+  },
+  "组": {
+    "word": "小组",
+    "pinyin": "xiǎo zǔ",
+    "meaning": "group"
+  },
+  "研": {
+    "word": "研究",
+    "pinyin": "yán jiū",
+    "meaning": "research; a study"
+  },
+  "究": {
+    "word": "研究",
+    "pinyin": "yán jiū",
+    "meaning": "research; a study"
+  },
+  "永": {
+    "word": "永远",
+    "pinyin": "yǒng yuǎn",
+    "meaning": "forever; eternal"
+  },
+  "虑": {
+    "word": "考虑",
+    "pinyin": "kǎo lǜ",
+    "meaning": "to think over; to consider"
+  },
+  "份": {
+    "word": "月份",
+    "pinyin": "yuè fèn",
+    "meaning": "month"
+  },
+  "指": {
+    "word": "指出",
+    "pinyin": "zhǐ chū",
+    "meaning": "to indicate; to point out"
+  },
+  "确": {
+    "word": "确实",
+    "pinyin": "què shí",
+    "meaning": "indeed; really"
+  },
+  "首": {
+    "word": "首先",
+    "pinyin": "shǒu xiān",
+    "meaning": "first; in the first place"
+  },
+  "联": {
+    "word": "联合",
+    "pinyin": "lián hé",
+    "meaning": "to combine; to join"
+  },
+  "按": {
+    "word": "按照",
+    "pinyin": "àn zhào",
+    "meaning": "according to; in accordance with"
+  },
+  "及": {
+    "word": "及时",
+    "pinyin": "jí shí",
+    "meaning": "timely; at the right time"
+  },
+  "台": {
+    "word": "舞台",
+    "pinyin": "wǔ tái",
+    "meaning": "stage; arena"
+  },
+  "获": {
+    "word": "获得",
+    "pinyin": "huò dé",
+    "meaning": "to obtain; to receive"
+  },
+  "伤": {
+    "word": "受伤",
+    "pinyin": "shòu shāng",
+    "meaning": "to sustain injuries; wounded"
+  },
+  "套": {
+    "word": "外套",
+    "pinyin": "wài tào",
+    "meaning": "coat; jacket"
+  },
+  "血": {
+    "word": "血液",
+    "pinyin": "xuè yè",
+    "meaning": "blood"
+  },
+  "克": {
+    "word": "千克",
+    "pinyin": "qiān kè",
+    "meaning": "kilogram"
+  },
+  "座": {
+    "word": "座位",
+    "pinyin": "zuò wèi",
+    "meaning": "seat"
+  },
+  "入": {
+    "word": "进入",
+    "pinyin": "jìn rù",
+    "meaning": "to enter; to join"
+  },
+  "技": {
+    "word": "技术",
+    "pinyin": "jì shù",
+    "meaning": "technology; technique"
+  },
+  "术": {
+    "word": "技术",
+    "pinyin": "jì shù",
+    "meaning": "technology; technique"
+  },
+  "性": {
+    "word": "女性",
+    "pinyin": "nǚ xìng",
+    "meaning": "woman; the female sex"
+  },
+  "倒": {
+    "word": "倒闭",
+    "pinyin": "dǎo bì",
+    "meaning": "to go bankrupt; to close down"
+  },
+  "约": {
+    "word": "大约",
+    "pinyin": "dà yuē",
+    "meaning": "approximately; probably"
+  },
+  "律": {
+    "word": "法律",
+    "pinyin": "fǎ lǜ",
+    "meaning": "law"
+  },
+  "父": {
+    "word": "父亲",
+    "pinyin": "fù qīn",
+    "meaning": "father"
+  },
+  "项": {
+    "word": "项目",
+    "pinyin": "xiàng mù",
+    "meaning": "item; project"
+  },
+  "底": {
+    "word": "到底",
+    "pinyin": "dào dǐ",
+    "meaning": "finally; in the end"
+  },
+  "示": {
+    "word": "表示",
+    "pinyin": "biǎo shì",
+    "meaning": "to express; to show"
+  },
+  "谈": {
+    "word": "谈话",
+    "pinyin": "tán huà",
+    "meaning": "to talk; to have a conversation"
+  },
+  "释": {
+    "word": "解释",
+    "pinyin": "jiě shì",
+    "meaning": "explanation; to explain"
+  },
+  "责": {
+    "word": "负责",
+    "pinyin": "fù zé",
+    "meaning": "to be in charge of"
+  },
+  "敢": {
+    "word": "勇敢",
+    "pinyin": "yǒng gǎn",
+    "meaning": "brave; courageous"
+  },
+  "随": {
+    "word": "随便",
+    "pinyin": "suí biàn",
+    "meaning": "as one wishes; as one pleases"
+  },
+  "支": {
+    "word": "支持",
+    "pinyin": "zhī chí",
+    "meaning": "to be in favor of; to support"
+  },
+  "度": {
+    "word": "速度",
+    "pinyin": "sù dù",
+    "meaning": "speed; rate"
+  },
+  "幸": {
+    "word": "幸福",
+    "pinyin": "xìng fú",
+    "meaning": "happiness; happy"
+  },
+  "至": {
+    "word": "甚至",
+    "pinyin": "shèn zhì",
+    "meaning": "even; so much so that"
+  },
+  "失": {
+    "word": "失去",
+    "pinyin": "shī qù",
+    "meaning": "to lose"
+  },
+  "弄": {
+    "word": "玩弄",
+    "pinyin": "wán nòng",
+    "meaning": "to play with; to toy with"
+  },
+  "赢": {
+    "word": "赢得",
+    "pinyin": "yíng dé",
+    "meaning": "to win; to gain"
+  },
+  "弃": {
+    "word": "放弃",
+    "pinyin": "fàng qì",
+    "meaning": "to renounce; to abandon"
+  },
+  "程": {
+    "word": "过程",
+    "pinyin": "guò chéng",
+    "meaning": "course of events; process"
+  },
+  "深": {
+    "word": "深刻",
+    "pinyin": "shēn kè",
+    "meaning": "profound; deep"
+  },
+  "各": {
+    "word": "各位",
+    "pinyin": "gè wèi",
+    "meaning": "everybody; all"
+  },
+  "亲": {
+    "word": "父亲",
+    "pinyin": "fù qīn",
+    "meaning": "father"
+  },
+  "论": {
+    "word": "讨论",
+    "pinyin": "tǎo lùn",
+    "meaning": "to discuss; to talk over"
+  },
+  "仍": {
+    "word": "仍然",
+    "pinyin": "réng rán",
+    "meaning": "still; as before"
+  },
+  "兄": {
+    "word": "兄弟",
+    "pinyin": "xiōng dì",
+    "meaning": "brothers; younger brother"
+  },
+  "址": {
+    "word": "地址",
+    "pinyin": "dì zhǐ",
+    "meaning": "address"
+  },
+  "改": {
+    "word": "改变",
+    "pinyin": "gǎi biàn",
+    "meaning": "to change; to alter"
+  },
+  "省": {
+    "word": "节省",
+    "pinyin": "jié shěng",
+    "meaning": "saving; to save"
+  },
+  "夜": {
+    "word": "夜晚",
+    "pinyin": "yè wǎn",
+    "meaning": "night"
+  },
+  "仅": {
+    "word": "不仅",
+    "pinyin": "bù jǐn",
+    "meaning": "not just; not limited to"
+  },
+  "陪": {
+    "word": "陪伴",
+    "pinyin": "péi bàn",
+    "meaning": "to accompany"
+  },
+  "挂": {
+    "word": "挂号",
+    "pinyin": "guà hào",
+    "meaning": "to register; to send by registered mail"
+  },
+  "基": {
+    "word": "基本",
+    "pinyin": "jī běn",
+    "meaning": "basic; fundamental"
+  },
+  "专": {
+    "word": "专业",
+    "pinyin": "zhuān yè",
+    "meaning": "specialty; specialized field"
+  },
+  "警": {
+    "word": "警察",
+    "pinyin": "jǐng chá",
+    "meaning": "police; police officer"
+  },
+  "察": {
+    "word": "警察",
+    "pinyin": "jǐng chá",
+    "meaning": "police; police officer"
+  },
+  "资": {
+    "word": "资料",
+    "pinyin": "zī liào",
+    "meaning": "material; resources"
+  },
+  "通": {
+    "word": "通过",
+    "pinyin": "tōng guò",
+    "meaning": "to pass through; to get through"
+  },
+  "态": {
+    "word": "态度",
+    "pinyin": "tài du",
+    "meaning": "manner; bearing"
+  },
+  "排": {
+    "word": "安排",
+    "pinyin": "ān pái",
+    "meaning": "to arrange; to plan"
+  },
+  "祝": {
+    "word": "庆祝",
+    "pinyin": "qìng zhù",
+    "meaning": "to celebrate"
+  },
+  "取": {
+    "word": "取得",
+    "pinyin": "qǔ dé",
+    "meaning": "to acquire; to get"
+  },
+  "危": {
+    "word": "危险",
+    "pinyin": "wēi xiǎn",
+    "meaning": "danger; dangerous"
+  },
+  "乱": {
+    "word": "混乱",
+    "pinyin": "hùn luàn",
+    "meaning": "confusion; chaos"
+  },
+  "棒": {
+    "word": "棒球",
+    "pinyin": "bàng qiú",
+    "meaning": "baseball"
+  },
+  "志": {
+    "word": "杂志",
+    "pinyin": "zá zhì",
+    "meaning": "magazine"
+  },
+  "尽": {
+    "word": "尽管",
+    "pinyin": "jǐn guǎn",
+    "meaning": "despite; although"
+  },
+  "际": {
+    "word": "国际",
+    "pinyin": "guó jì",
+    "meaning": "international"
+  },
+  "达": {
+    "word": "达到",
+    "pinyin": "dá dào",
+    "meaning": "to reach; to achieve"
+  },
+  "抱": {
+    "word": "抱歉",
+    "pinyin": "bào qiàn",
+    "meaning": "to be sorry; to feel apologetic"
+  },
+  "观": {
+    "word": "观众",
+    "pinyin": "guān zhòng",
+    "meaning": "spectators; audience"
+  },
+  "众": {
+    "word": "观众",
+    "pinyin": "guān zhòng",
+    "meaning": "spectators; audience"
+  },
+  "导": {
+    "word": "导游",
+    "pinyin": "dǎo yóu",
+    "meaning": "tour guide; guidebook"
+  },
+  "破": {
+    "word": "破坏",
+    "pinyin": "pò huài",
+    "meaning": "destruction; damage"
+  },
+  "推": {
+    "word": "推出",
+    "pinyin": "tuī chū",
+    "meaning": "to push out; to release"
+  },
+  "刀": {
+    "word": "剪刀",
+    "pinyin": "jiǎn dāo",
+    "meaning": "scissors"
+  },
+  "反": {
+    "word": "反对",
+    "pinyin": "fǎn duì",
+    "meaning": "to oppose; to be against"
+  },
+  "整": {
+    "word": "整个",
+    "pinyin": "zhěng gè",
+    "meaning": "whole; entire"
+  },
+  "彩": {
+    "word": "精彩",
+    "pinyin": "jīng cǎi",
+    "meaning": "wonderful; marvelous"
+  },
+  "值": {
+    "word": "值得",
+    "pinyin": "zhí de",
+    "meaning": "to be worth; to deserve"
+  },
+  "速": {
+    "word": "速度",
+    "pinyin": "sù dù",
+    "meaning": "speed; rate"
+  },
+  "流": {
+    "word": "交流",
+    "pinyin": "jiāo liú",
+    "meaning": "to exchange; exchange"
+  },
+  "效": {
+    "word": "效果",
+    "pinyin": "xiào guǒ",
+    "meaning": "result; effect"
+  },
+  "普": {
+    "word": "普通",
+    "pinyin": "pǔ tōng",
+    "meaning": "common; ordinary"
+  },
+  "济": {
+    "word": "经济",
+    "pinyin": "jīng jì",
+    "meaning": "economy; economic"
+  },
+  "翻": {
+    "word": "翻译",
+    "pinyin": "fān yì",
+    "meaning": "to translate; to interpret"
+  },
+  "嗯": {
+    "word": "嗯",
+    "pinyin": "èn",
+    "meaning": "OK, yeah; what?"
+  },
+  "倍": {
+    "word": "倍塔",
+    "pinyin": "bèi tǎ",
+    "meaning": "beta"
+  },
+  "醒": {
+    "word": "提醒",
+    "pinyin": "tí xǐng",
+    "meaning": "to remind; to call attention to"
+  },
+  "厌": {
+    "word": "讨厌",
+    "pinyin": "tǎo yàn",
+    "meaning": "to dislike; to loathe"
+  },
+  "输": {
+    "word": "运输",
+    "pinyin": "yùn shū",
+    "meaning": "to transport; to carry"
+  },
+  "皮": {
+    "word": "皮肤",
+    "pinyin": "pí fū",
+    "meaning": "skin"
+  },
+  "牌": {
+    "word": "牌子",
+    "pinyin": "pái zi",
+    "meaning": "sign; trademark"
+  },
+  "俩": {
+    "word": "咱俩",
+    "pinyin": "zán liǎ",
+    "meaning": "the two of us"
+  },
+  "著": {
+    "word": "著名",
+    "pinyin": "zhù míng",
+    "meaning": "famous; noted"
+  },
+  "拒": {
+    "word": "拒绝",
+    "pinyin": "jù jué",
+    "meaning": "to refuse; to decline"
+  },
+  "帅": {
+    "word": "帅哥",
+    "pinyin": "shuài gē",
+    "meaning": "handsome guy; lady-killer"
+  },
+  "式": {
+    "word": "方式",
+    "pinyin": "fāng shì",
+    "meaning": "way; manner"
+  },
+  "姑": {
+    "word": "姑娘",
+    "pinyin": "gū niang",
+    "meaning": "girl; young woman"
+  },
+  "命": {
+    "word": "生命",
+    "pinyin": "shēng mìng",
+    "meaning": "life; living being"
+  },
+  "艺": {
+    "word": "艺术",
+    "pinyin": "yì shù",
+    "meaning": "art"
+  },
+  "申": {
+    "word": "申请",
+    "pinyin": "shēn qǐng",
+    "meaning": "to apply for sth; application form"
+  },
+  "招": {
+    "word": "招聘",
+    "pinyin": "zhāo pìn",
+    "meaning": "to invite applications for a job"
+  },
+  "即": {
+    "word": "即使",
+    "pinyin": "jí shǐ",
+    "meaning": "even if; even though"
+  },
+  "科": {
+    "word": "科学",
+    "pinyin": "kē xué",
+    "meaning": "science; scientific knowledge"
+  },
+  "竞": {
+    "word": "竞争",
+    "pinyin": "jìng zhēng",
+    "meaning": "to compete; competition"
+  },
+  "估": {
+    "word": "估计",
+    "pinyin": "gū jì",
+    "meaning": "to estimate; to reckon"
+  },
+  "味": {
+    "word": "味道",
+    "pinyin": "wèi dao",
+    "meaning": "flavor; taste"
+  },
+  "保": {
+    "word": "保护",
+    "pinyin": "bǎo hù",
+    "meaning": "to protect; to defend"
+  },
+  "纪": {
+    "word": "世纪",
+    "pinyin": "shì jì",
+    "meaning": "century"
+  },
+  "紧": {
+    "word": "紧张",
+    "pinyin": "jǐn zhāng",
+    "meaning": "nervous; keyed up"
+  },
+  "证": {
+    "word": "保证",
+    "pinyin": "bǎo zhèng",
+    "meaning": "guarantee; to guarantee"
+  },
+  "象": {
+    "word": "印象",
+    "pinyin": "yìn xiàng",
+    "meaning": "impression; a memory"
+  },
+  "允": {
+    "word": "允许",
+    "pinyin": "yǔn xǔ",
+    "meaning": "to permit; to allow"
+  },
+  "授": {
+    "word": "教授",
+    "pinyin": "jiào shòu",
+    "meaning": "professor; to instruct"
+  },
+  "案": {
+    "word": "答案",
+    "pinyin": "dá àn",
+    "meaning": "answer; solution"
+  },
+  "顿": {
+    "word": "顿时",
+    "pinyin": "dùn shí",
+    "meaning": "immediately; suddenly"
+  },
+  "恐": {
+    "word": "恐怕",
+    "pinyin": "kǒng pà",
+    "meaning": "fear; to dread"
+  },
+  "货": {
+    "word": "货物",
+    "pinyin": "huò wù",
+    "meaning": "goods; commodity"
+  },
+  "幅": {
+    "word": "幅度",
+    "pinyin": "fú dù",
+    "meaning": "width; extent"
+  },
+  "压": {
+    "word": "压力",
+    "pinyin": "yā lì",
+    "meaning": "pressure"
+  },
+  "建": {
+    "word": "建议",
+    "pinyin": "jiàn yì",
+    "meaning": "to propose; to suggest"
+  },
+  "秀": {
+    "word": "优秀",
+    "pinyin": "yōu xiù",
+    "meaning": "outstanding; excellent"
+  },
+  "优": {
+    "word": "优秀",
+    "pinyin": "yōu xiù",
+    "meaning": "outstanding; excellent"
+  },
+  "篇": {
+    "word": "篇幅",
+    "pinyin": "piān fu",
+    "meaning": "length; space occupied on a printed page"
+  },
+  "童": {
+    "word": "儿童",
+    "pinyin": "ér tóng",
+    "meaning": "child"
+  },
+  "既": {
+    "word": "既然",
+    "pinyin": "jì rán",
+    "meaning": "since; as"
+  },
+  "断": {
+    "word": "不断",
+    "pinyin": "bù duàn",
+    "meaning": "unceasing; uninterrupted"
+  },
+  "毕": {
+    "word": "毕业",
+    "pinyin": "bì yè",
+    "meaning": "graduation; to graduate"
+  },
+  "切": {
+    "word": "一切",
+    "pinyin": "yī qiè",
+    "meaning": "everything; every"
+  },
+  "疑": {
+    "word": "怀疑",
+    "pinyin": "huái yí",
+    "meaning": "to doubt; to be skeptical of"
+  },
+  "怀": {
+    "word": "怀疑",
+    "pinyin": "huái yí",
+    "meaning": "to doubt; to be skeptical of"
+  },
+  "垃": {
+    "word": "垃圾",
+    "pinyin": "lā jī",
+    "meaning": "trash; refuse"
+  },
+  "圾": {
+    "word": "垃圾",
+    "pinyin": "lā jī",
+    "meaning": "trash; refuse"
+  },
+  "修": {
+    "word": "修理",
+    "pinyin": "xiū lǐ",
+    "meaning": "to repair; to fix"
+  },
+  "戴": {
+    "word": "爱戴",
+    "pinyin": "ài dài",
+    "meaning": "to love and respect; love and respect"
+  },
+  "奋": {
+    "word": "兴奋",
+    "pinyin": "xīng fèn",
+    "meaning": "excited; excitement"
+  },
+  "忆": {
+    "word": "回忆",
+    "pinyin": "huí yì",
+    "meaning": "to recall; memories"
+  },
+  "付": {
+    "word": "支付",
+    "pinyin": "zhī fù",
+    "meaning": "to pay"
+  },
+  "符": {
+    "word": "符合",
+    "pinyin": "fú hé",
+    "meaning": "in keeping with; in accordance with"
+  },
+  "吹": {
+    "word": "吹牛",
+    "pinyin": "chuī niú",
+    "meaning": "to talk big; to shoot off one's mouth"
+  },
+  "躺": {
+    "word": "斜躺",
+    "pinyin": "xié tǎng",
+    "meaning": "to recline"
+  },
+  "肤": {
+    "word": "皮肤",
+    "pinyin": "pí fū",
+    "meaning": "skin"
+  },
+  "浪": {
+    "word": "浪费",
+    "pinyin": "làng fèi",
+    "meaning": "to waste; to squander"
+  },
+  "厉": {
+    "word": "厉害",
+    "pinyin": "lì hai",
+    "meaning": "terrible; intense"
+  },
+  "尊": {
+    "word": "尊重",
+    "pinyin": "zūn zhòng",
+    "meaning": "to esteem; to respect"
+  },
+  "激": {
+    "word": "激动",
+    "pinyin": "jī dòng",
+    "meaning": "to move emotionally; to stir up"
+  },
+  "任": {
+    "word": "任何",
+    "pinyin": "rèn hé",
+    "meaning": "any; whatever"
+  },
+  "擦": {
+    "word": "摩擦",
+    "pinyin": "mó cā",
+    "meaning": "friction; rubbing"
+  },
+  "费": {
+    "word": "免费",
+    "pinyin": "miǎn fèi",
+    "meaning": "free"
+  },
+  "呼": {
+    "word": "呼吸",
+    "pinyin": "hū xī",
+    "meaning": "to breathe"
+  },
+  "龄": {
+    "word": "年龄",
+    "pinyin": "nián líng",
+    "meaning": "age"
+  },
+  "惜": {
+    "word": "可惜",
+    "pinyin": "kě xī",
+    "meaning": "it is a pity; what a pity"
+  },
+  "许": {
+    "word": "也许",
+    "pinyin": "yě xǔ",
+    "meaning": "perhaps; maybe"
+  },
+  "喊": {
+    "word": "呐喊",
+    "pinyin": "nà hǎn",
+    "meaning": "shout; rallying cry"
+  },
+  "材": {
+    "word": "材料",
+    "pinyin": "cái liào",
+    "meaning": "material; data"
+  },
+  "悉": {
+    "word": "熟悉",
+    "pinyin": "shú xī",
+    "meaning": "to be familiar with; to know well"
+  },
+  "印": {
+    "word": "印象",
+    "pinyin": "yìn xiàng",
+    "meaning": "impression; a memory"
+  },
+  "烦": {
+    "word": "烦恼",
+    "pinyin": "fán nǎo",
+    "meaning": "to be worried; to be distressed"
+  },
+  "互": {
+    "word": "互相",
+    "pinyin": "hù xiāng",
+    "meaning": "each other; mutually"
+  },
+  "烟": {
+    "word": "烟花",
+    "pinyin": "yān huā",
+    "meaning": "fireworks; prostitute"
+  },
+  "赶": {
+    "word": "赶紧",
+    "pinyin": "gǎn jǐn",
+    "meaning": "hurriedly; without delay"
+  },
+  "存": {
+    "word": "存在",
+    "pinyin": "cún zài",
+    "meaning": "to exist; to be"
+  },
+  "迷": {
+    "word": "球迷",
+    "pinyin": "qiú mí",
+    "meaning": "fan"
+  },
+  "娘": {
+    "word": "新娘",
+    "pinyin": "xīn niáng",
+    "meaning": "bride"
+  },
+  "础": {
+    "word": "基础",
+    "pinyin": "jī chǔ",
+    "meaning": "base; foundation"
+  },
+  "量": {
+    "word": "大量",
+    "pinyin": "dà liàng",
+    "meaning": "great amount; large quantity"
+  },
+  "闹": {
+    "word": "闹钟",
+    "pinyin": "nào zhōng",
+    "meaning": "alarm clock"
+  },
+  "赚": {
+    "word": "赚钱",
+    "pinyin": "zhuàn qián",
+    "meaning": "to earn money; moneymaking"
+  },
+  "猜": {
+    "word": "猜测",
+    "pinyin": "cāi cè",
+    "meaning": "to guess; to conjecture"
+  },
+  "奖": {
+    "word": "奖金",
+    "pinyin": "jiǎng jīn",
+    "meaning": "premium; award money"
+  },
+  "微": {
+    "word": "稍微",
+    "pinyin": "shāo wēi",
+    "meaning": "a little bit"
+  },
+  "列": {
+    "word": "列车",
+    "pinyin": "liè chē",
+    "meaning": "train"
+  },
+  "惊": {
+    "word": "吃惊",
+    "pinyin": "chī jīng",
+    "meaning": "to be startled; to be shocked"
+  },
+  "签": {
+    "word": "签证",
+    "pinyin": "qiān zhèng",
+    "meaning": "visa; to issue a visa"
+  },
+  "供": {
+    "word": "提供",
+    "pinyin": "tí gōng",
+    "meaning": "to offer; to supply"
+  },
+  "仔": {
+    "word": "仔细",
+    "pinyin": "zǐ xì",
+    "meaning": "careful; attentive"
+  },
+  "举": {
+    "word": "举行",
+    "pinyin": "jǔ xíng",
+    "meaning": "to hold"
+  },
+  "吸": {
+    "word": "吸引",
+    "pinyin": "xī yǐn",
+    "meaning": "to attract; to appeal to"
+  },
+  "母": {
+    "word": "父母",
+    "pinyin": "fù mǔ",
+    "meaning": "father and mother; parents"
+  },
+  "质": {
+    "word": "质量",
+    "pinyin": "zhì liàng",
+    "meaning": "quality; mass"
+  },
+  "批": {
+    "word": "批评",
+    "pinyin": "pī píng",
+    "meaning": "to criticize; criticism"
+  },
+  "尤": {
+    "word": "尤其",
+    "pinyin": "yóu qí",
+    "meaning": "especially; particularly"
+  },
+  "负": {
+    "word": "负责",
+    "pinyin": "fù zé",
+    "meaning": "to be in charge of"
+  },
+  "扔": {
+    "word": "互扔",
+    "pinyin": "hù rēng",
+    "meaning": "to throw at each other"
+  },
+  "景": {
+    "word": "风景",
+    "pinyin": "fēng jǐng",
+    "meaning": "scenery; landscape"
+  },
+  "博": {
+    "word": "博士",
+    "pinyin": "bó shì",
+    "meaning": "doctor; court academician"
+  },
+  "缺": {
+    "word": "缺少",
+    "pinyin": "quē shǎo",
+    "meaning": "lack; shortage of"
+  },
+  "辛": {
+    "word": "辛苦",
+    "pinyin": "xīn kǔ",
+    "meaning": "exhausting; hard"
+  },
+  "剩": {
+    "word": "剩余",
+    "pinyin": "shèng yú",
+    "meaning": "remainder; surplus"
+  },
+  "弹": {
+    "word": "炸弹",
+    "pinyin": "zhà dàn",
+    "meaning": "bomb"
+  },
+  "庆": {
+    "word": "庆祝",
+    "pinyin": "qìng zhù",
+    "meaning": "to celebrate"
+  },
+  "镜": {
+    "word": "眼镜",
+    "pinyin": "yǎn jìng",
+    "meaning": "spectacles; eyeglasses"
+  },
+  "晨": {
+    "word": "早晨",
+    "pinyin": "zǎo chén",
+    "meaning": "early morning"
+  },
+  "绝": {
+    "word": "拒绝",
+    "pinyin": "jù jué",
+    "meaning": "to refuse; to decline"
+  },
+  "稍": {
+    "word": "稍微",
+    "pinyin": "shāo wēi",
+    "meaning": "a little bit"
+  },
+  "操": {
+    "word": "操场",
+    "pinyin": "cāo chǎng",
+    "meaning": "playground; sports field"
+  },
+  "励": {
+    "word": "鼓励",
+    "pinyin": "gǔ lì",
+    "meaning": "to encourage"
+  },
+  "悔": {
+    "word": "后悔",
+    "pinyin": "hòu huǐ",
+    "meaning": "to regret; to feel remorse"
+  },
+  "丰": {
+    "word": "丰富",
+    "pinyin": "fēng fù",
+    "meaning": "to enrich; rich"
+  },
+  "温": {
+    "word": "温度",
+    "pinyin": "wēn dù",
+    "meaning": "temperature"
+  },
+  "谅": {
+    "word": "原谅",
+    "pinyin": "yuán liàng",
+    "meaning": "to excuse; to forgive"
+  },
+  "肚": {
+    "word": "肚子",
+    "pinyin": "dù zi",
+    "meaning": "belly; abdomen"
+  },
+  "松": {
+    "word": "轻松",
+    "pinyin": "qīng sōng",
+    "meaning": "light; gentle"
+  },
+  "青": {
+    "word": "青年",
+    "pinyin": "qīng nián",
+    "meaning": "youth; youthful years"
+  },
+  "顺": {
+    "word": "顺利",
+    "pinyin": "shùn lì",
+    "meaning": "smoothly; without a hitch"
+  },
+  "登": {
+    "word": "登机",
+    "pinyin": "dēng jī",
+    "meaning": "to board a plane"
+  },
+  "围": {
+    "word": "周围",
+    "pinyin": "zhōu wéi",
+    "meaning": "environs; surroundings"
+  },
+  "愉": {
+    "word": "愉快",
+    "pinyin": "yú kuài",
+    "meaning": "cheerful; cheerily"
+  },
+  "寄": {
+    "word": "寄托",
+    "pinyin": "jì tuō",
+    "meaning": "to entrust; to place in"
+  },
+  "福": {
+    "word": "幸福",
+    "pinyin": "xìng fú",
+    "meaning": "happiness; happy"
+  },
+  "族": {
+    "word": "民族",
+    "pinyin": "mín zú",
+    "meaning": "nationality; ethnic group"
+  },
+  "详": {
+    "word": "详细",
+    "pinyin": "xiáng xì",
+    "meaning": "detailed; in detail"
+  },
+  "引": {
+    "word": "引起",
+    "pinyin": "yǐn qǐ",
+    "meaning": "to give rise to; to lead to"
+  },
+  "禁": {
+    "word": "禁止",
+    "pinyin": "jìn zhǐ",
+    "meaning": "to prohibit; to forbid"
+  },
+  "降": {
+    "word": "下降",
+    "pinyin": "xià jiàng",
+    "meaning": "to decline; to drop"
+  },
+  "购": {
+    "word": "购物",
+    "pinyin": "gòu wù",
+    "meaning": "shopping"
+  },
+  "精": {
+    "word": "精彩",
+    "pinyin": "jīng cǎi",
+    "meaning": "wonderful; marvelous"
+  },
+  "餐": {
+    "word": "早餐",
+    "pinyin": "zǎo cān",
+    "meaning": "breakfast"
+  },
+  "勇": {
+    "word": "勇敢",
+    "pinyin": "yǒng gǎn",
+    "meaning": "brave; courageous"
+  },
+  "散": {
+    "word": "散步",
+    "pinyin": "sàn bù",
+    "meaning": "to take a walk; to go for a walk"
+  },
+  "乘": {
+    "word": "乘客",
+    "pinyin": "chéng kè",
+    "meaning": "passenger"
+  },
+  "争": {
+    "word": "竞争",
+    "pinyin": "jìng zhēng",
+    "meaning": "to compete; competition"
+  },
+  "针": {
+    "word": "打针",
+    "pinyin": "dǎ zhēn",
+    "meaning": "to give or have an injection"
+  },
+  "订": {
+    "word": "预订",
+    "pinyin": "yù dìng",
+    "meaning": "to place an order; to book ahead"
+  },
+  "划": {
+    "word": "计划",
+    "pinyin": "jì huà",
+    "meaning": "plan; project"
+  },
+  "富": {
+    "word": "丰富",
+    "pinyin": "fēng fù",
+    "meaning": "to enrich; rich"
+  },
+  "骄": {
+    "word": "骄傲",
+    "pinyin": "jiāo ào",
+    "meaning": "pride; arrogance"
+  },
+  "止": {
+    "word": "停止",
+    "pinyin": "tíng zhǐ",
+    "meaning": "to stop; to halt"
+  },
+  "熟": {
+    "word": "熟悉",
+    "pinyin": "shú xī",
+    "meaning": "to be familiar with; to know well"
+  },
+  "厨": {
+    "word": "厨房",
+    "pinyin": "chú fáng",
+    "meaning": "kitchen"
+  },
+  "预": {
+    "word": "预习",
+    "pinyin": "yù xí",
+    "meaning": "to prepare a lesson"
+  },
+  "肯": {
+    "word": "肯定",
+    "pinyin": "kěn dìng",
+    "meaning": "to be certain; to be positive"
+  },
+  "厅": {
+    "word": "餐厅",
+    "pinyin": "cān tīng",
+    "meaning": "dining hall; dining room"
+  },
+  "歉": {
+    "word": "道歉",
+    "pinyin": "dào qiàn",
+    "meaning": "to apologize"
+  },
+  "趟": {
+    "word": "单趟",
+    "pinyin": "dān tàng",
+    "meaning": "single trip"
+  },
+  "航": {
+    "word": "航班",
+    "pinyin": "háng bān",
+    "meaning": "flight; sailing"
+  },
+  "偶": {
+    "word": "偶尔",
+    "pinyin": "ǒu ěr",
+    "meaning": "occasionally; once in a while"
+  },
+  "聚": {
+    "word": "聚会",
+    "pinyin": "jù huì",
+    "meaning": "party; gathering"
+  },
+  "竟": {
+    "word": "竟然",
+    "pinyin": "jìng rán",
+    "meaning": "unexpectedly; to one's surprise"
+  },
+  "烤": {
+    "word": "烧烤",
+    "pinyin": "shāo kǎo",
+    "meaning": "barbecue; to roast"
+  },
+  "章": {
+    "word": "文章",
+    "pinyin": "wén zhāng",
+    "meaning": "article; essay"
+  },
+  "钥": {
+    "word": "钥匙",
+    "pinyin": "yào shi",
+    "meaning": "key"
+  },
+  "匙": {
+    "word": "钥匙",
+    "pinyin": "yào shi",
+    "meaning": "key"
+  },
+  "默": {
+    "word": "幽默",
+    "pinyin": "yōu mò",
+    "meaning": "humor; humorous"
+  },
+  "污": {
+    "word": "污染",
+    "pinyin": "wū rǎn",
+    "meaning": "to pollute; to contaminate"
+  },
+  "厕": {
+    "word": "厕所",
+    "pinyin": "cè suǒ",
+    "meaning": "toilet; lavatory"
+  },
+  "险": {
+    "word": "危险",
+    "pinyin": "wēi xiǎn",
+    "meaning": "danger; dangerous"
+  },
+  "折": {
+    "word": "打折",
+    "pinyin": "dǎ zhé",
+    "meaning": "to give a discount"
+  },
+  "判": {
+    "word": "判断",
+    "pinyin": "pàn duàn",
+    "meaning": "to judge; to determine"
+  },
+  "例": {
+    "word": "例如",
+    "pinyin": "lì rú",
+    "meaning": "for example; for instance"
+  },
+  "贺": {
+    "word": "祝贺",
+    "pinyin": "zhù hè",
+    "meaning": "to congratulate; congratulations"
+  },
+  "抬": {
+    "word": "抬头",
+    "pinyin": "tái tóu",
+    "meaning": "to raise one's head; to gain ground"
+  },
+  "堂": {
+    "word": "课堂",
+    "pinyin": "kè táng",
+    "meaning": "classroom"
+  },
+  "密": {
+    "word": "密码",
+    "pinyin": "mì mǎ",
+    "meaning": "cipher; secret code"
+  },
+  "桶": {
+    "word": "马桶",
+    "pinyin": "mǎ tǒng",
+    "meaning": "chamber pot; wooden pan used as toilet"
+  },
+  "播": {
+    "word": "广播",
+    "pinyin": "guǎng bō",
+    "meaning": "broadcast; broadcasting"
+  },
+  "剧": {
+    "word": "剧院",
+    "pinyin": "jù yuàn",
+    "meaning": "theater"
+  },
+  "减": {
+    "word": "减少",
+    "pinyin": "jiǎn shǎo",
+    "meaning": "to lessen; to decrease"
+  },
+  "农": {
+    "word": "农村",
+    "pinyin": "nóng cūn",
+    "meaning": "rural area; village"
+  },
+  "尔": {
+    "word": "偶尔",
+    "pinyin": "ǒu ěr",
+    "meaning": "occasionally; once in a while"
+  },
+  "细": {
+    "word": "仔细",
+    "pinyin": "zǐ xì",
+    "meaning": "careful; attentive"
+  },
+  "厚": {
+    "word": "深厚",
+    "pinyin": "shēn hòu",
+    "meaning": "deep; profound"
+  },
+  "堵": {
+    "word": "堵车",
+    "pinyin": "dǔ chē",
+    "meaning": "traffic jam; to get congested"
+  },
+  "谊": {
+    "word": "友谊",
+    "pinyin": "yǒu yì",
+    "meaning": "companionship; fellowship"
+  },
+  "笨": {
+    "word": "笨蛋",
+    "pinyin": "bèn dàn",
+    "meaning": "fool; idiot"
+  },
+  "账": {
+    "word": "结账",
+    "pinyin": "jié zhàng",
+    "meaning": "to pay the bill; to settle accounts"
+  },
+  "暖": {
+    "word": "暖和",
+    "pinyin": "nuǎn huo",
+    "meaning": "warm; nice and warm"
+  },
+  "植": {
+    "word": "植物",
+    "pinyin": "zhí wù",
+    "meaning": "plant; vegetation"
+  },
+  "饼": {
+    "word": "饼干",
+    "pinyin": "bǐng gān",
+    "meaning": "biscuit; cracker"
+  },
+  "免": {
+    "word": "免费",
+    "pinyin": "miǎn fèi",
+    "meaning": "free"
+  },
+  "敲": {
+    "word": "推敲",
+    "pinyin": "tuī qiāo",
+    "meaning": "to think over"
+  },
+  "恼": {
+    "word": "烦恼",
+    "pinyin": "fán nǎo",
+    "meaning": "to be worried; to be distressed"
+  },
+  "伙": {
+    "word": "伙伴",
+    "pinyin": "huǒ bàn",
+    "meaning": "partner; companion"
+  },
+  "填": {
+    "word": "填写",
+    "pinyin": "tián xiě",
+    "meaning": "to fill in a form"
+  },
+  "染": {
+    "word": "污染",
+    "pinyin": "wū rǎn",
+    "meaning": "to pollute; to contaminate"
+  },
+  "棵": {
+    "word": "发棵",
+    "pinyin": "fā kē",
+    "meaning": "budding"
+  },
+  "粗": {
+    "word": "粗心",
+    "pinyin": "cū xīn",
+    "meaning": "careless; thoughtless"
+  },
+  "败": {
+    "word": "失败",
+    "pinyin": "shī bài",
+    "meaning": "to be defeated; to lose"
+  },
+  "汗": {
+    "word": "汗水",
+    "pinyin": "hàn shuǐ",
+    "meaning": "sweat; perspiration"
+  },
+  "阅": {
+    "word": "阅读",
+    "pinyin": "yuè dú",
+    "meaning": "to read; reading"
+  },
+  "讨": {
+    "word": "讨论",
+    "pinyin": "tǎo lùn",
+    "meaning": "to discuss; to talk over"
+  },
+  "巧": {
+    "word": "技巧",
+    "pinyin": "jì qiǎo",
+    "meaning": "skill; technique"
+  },
+  "扰": {
+    "word": "打扰",
+    "pinyin": "dǎ rǎo",
+    "meaning": "to disturb; to bother"
+  },
+  "忽": {
+    "word": "忽然",
+    "pinyin": "hū rán",
+    "meaning": "suddenly; all of a sudden"
+  },
+  "诚": {
+    "word": "诚实",
+    "pinyin": "chéng shí",
+    "meaning": "honest"
+  },
+  "羡": {
+    "word": "羡慕",
+    "pinyin": "xiàn mù",
+    "meaning": "to envy; to admire"
+  },
+  "慕": {
+    "word": "羡慕",
+    "pinyin": "xiàn mù",
+    "meaning": "to envy; to admire"
+  },
+  "巴": {
+    "word": "大巴",
+    "pinyin": "dà bā",
+    "meaning": "large bus; coach"
+  },
+  "增": {
+    "word": "增加",
+    "pinyin": "zēng jiā",
+    "meaning": "to raise; to increase"
+  },
+  "逛": {
+    "word": "闲逛",
+    "pinyin": "xián guàng",
+    "meaning": "to stroll"
+  },
+  "幽": {
+    "word": "幽默",
+    "pinyin": "yōu mò",
+    "meaning": "humor; humorous"
+  },
+  "塑": {
+    "word": "塑料",
+    "pinyin": "sù liào",
+    "meaning": "plastics"
+  },
+  "误": {
+    "word": "错误",
+    "pinyin": "cuò wù",
+    "meaning": "mistaken; false"
+  },
+  "傅": {
+    "word": "师傅",
+    "pinyin": "shī fu",
+    "meaning": "master; qualified worker"
+  },
+  "距": {
+    "word": "距离",
+    "pinyin": "jù lí",
+    "meaning": "distance; to be apart from"
+  },
+  "钢": {
+    "word": "钢琴",
+    "pinyin": "gāng qín",
+    "meaning": "piano"
+  },
+  "麻": {
+    "word": "麻烦",
+    "pinyin": "má fan",
+    "meaning": "trouble; inconvenience"
+  },
+  "功": {
+    "word": "成功",
+    "pinyin": "chéng gōng",
+    "meaning": "success; to succeed"
+  },
+  "戚": {
+    "word": "亲戚",
+    "pinyin": "qīn qi",
+    "meaning": "a relative"
+  },
+  "琴": {
+    "word": "钢琴",
+    "pinyin": "gāng qín",
+    "meaning": "piano"
+  },
+  "耐": {
+    "word": "耐心",
+    "pinyin": "nài xīn",
+    "meaning": "to be patient; patience"
+  },
+  "胳": {
+    "word": "胳膊",
+    "pinyin": "gē bo",
+    "meaning": "arm"
+  },
+  "膊": {
+    "word": "胳膊",
+    "pinyin": "gē bo",
+    "meaning": "arm"
+  },
+  "消": {
+    "word": "消息",
+    "pinyin": "xiāo xi",
+    "meaning": "news; information"
+  },
+  "虎": {
+    "word": "老虎",
+    "pinyin": "lǎo hǔ",
+    "meaning": "tiger"
+  },
+  "鼓": {
+    "word": "鼓励",
+    "pinyin": "gǔ lì",
+    "meaning": "to encourage"
+  },
+  "孙": {
+    "word": "孙子",
+    "pinyin": "sūn zi",
+    "meaning": "grandson; son's son"
+  },
+  "严": {
+    "word": "严重",
+    "pinyin": "yán zhòng",
+    "meaning": "grave; serious"
+  },
+  "继": {
+    "word": "继续",
+    "pinyin": "jì xù",
+    "meaning": "to continue; to proceed with"
+  },
+  "扬": {
+    "word": "表扬",
+    "pinyin": "biǎo yáng",
+    "meaning": "to praise; to commend"
+  },
+  "杂": {
+    "word": "杂志",
+    "pinyin": "zá zhì",
+    "meaning": "magazine"
+  },
+  "懒": {
+    "word": "懒得",
+    "pinyin": "lǎn dé",
+    "meaning": "not to feel like; disinclined to"
+  },
+  "盒": {
+    "word": "盒子",
+    "pinyin": "hé zi",
+    "meaning": "box; case"
+  },
+  "积": {
+    "word": "积极",
+    "pinyin": "jī jí",
+    "meaning": "active; energetic"
+  },
+  "貌": {
+    "word": "礼貌",
+    "pinyin": "lǐ mào",
+    "meaning": "courtesy; politeness"
+  },
+  "葡": {
+    "word": "葡萄",
+    "pinyin": "pú tao",
+    "meaning": "grape"
+  },
+  "萄": {
+    "word": "葡萄",
+    "pinyin": "pú tao",
+    "meaning": "grape"
+  },
+  "巾": {
+    "word": "毛巾",
+    "pinyin": "máo jīn",
+    "meaning": "towel"
+  },
+  "邀": {
+    "word": "邀请",
+    "pinyin": "yāo qǐng",
+    "meaning": "to invite; invitation"
+  },
+  "寒": {
+    "word": "寒冷",
+    "pinyin": "hán lěng",
+    "meaning": "cold; frigid"
+  },
+  "评": {
+    "word": "批评",
+    "pinyin": "pī píng",
+    "meaning": "to criticize; criticism"
+  },
+  "羞": {
+    "word": "害羞",
+    "pinyin": "hài xiū",
+    "meaning": "shy; embarrassed"
+  },
+  "嗽": {
+    "word": "咳嗽",
+    "pinyin": "ké sou",
+    "meaning": "to cough"
+  },
+  "傲": {
+    "word": "骄傲",
+    "pinyin": "jiāo ào",
+    "meaning": "pride; arrogance"
+  },
+  "暑": {
+    "word": "暑假",
+    "pinyin": "shǔ jià",
+    "meaning": "summer vacation"
+  },
+  "递": {
+    "word": "快递",
+    "pinyin": "kuài dì",
+    "meaning": "express delivery"
+  },
+  "续": {
+    "word": "继续",
+    "pinyin": "jì xù",
+    "meaning": "to continue; to proceed with"
+  },
+  "咸": {
+    "word": "咸鱼",
+    "pinyin": "xián yú",
+    "meaning": "salted fish"
+  },
+  "咳": {
+    "word": "咳嗽",
+    "pinyin": "ké sou",
+    "meaning": "to cough"
+  },
+  "漫": {
+    "word": "浪漫",
+    "pinyin": "làng màn",
+    "meaning": "romantic"
+  },
+  "拾": {
+    "word": "收拾",
+    "pinyin": "shōu shi",
+    "meaning": "to put in order; to tidy up"
+  },
+  "汁": {
+    "word": "果汁",
+    "pinyin": "guǒ zhī",
+    "meaning": "fruit juice"
+  },
+  "郊": {
+    "word": "郊区",
+    "pinyin": "jiāo qū",
+    "meaning": "suburban district; outskirts"
+  },
+  "验": {
+    "word": "经验",
+    "pinyin": "jīng yàn",
+    "meaning": "experience; to experience"
+  },
+  "泼": {
+    "word": "活泼",
+    "pinyin": "huó po",
+    "meaning": "lively; vivacious"
+  },
+  "暂": {
+    "word": "暂时",
+    "pinyin": "zàn shí",
+    "meaning": "temporary; provisional"
+  },
+  "籍": {
+    "word": "国籍",
+    "pinyin": "guó jí",
+    "meaning": "nationality"
+  },
+  "硕": {
+    "word": "硕士",
+    "pinyin": "shuò shì",
+    "meaning": "master's degree"
+  },
+  "膏": {
+    "word": "牙膏",
+    "pinyin": "yá gāo",
+    "meaning": "toothpaste"
+  },
+  "乒": {
+    "word": "乒乓球",
+    "pinyin": "pīng pāng qiú",
+    "meaning": "table tennis; ping-pong"
+  },
+  "乓": {
+    "word": "乒乓球",
+    "pinyin": "pīng pāng qiú",
+    "meaning": "table tennis; ping-pong"
+  },
+  "聘": {
+    "word": "招聘",
+    "pinyin": "zhāo pìn",
+    "meaning": "to invite applications for a job"
+  },
+  "柿": {
+    "word": "柿子",
+    "pinyin": "shì zi",
+    "meaning": "persimmon"
+  },
+  "序": {
+    "word": "顺序",
+    "pinyin": "shùn xù",
+    "meaning": "sequence; order"
+  },
+  "译": {
+    "word": "翻译",
+    "pinyin": "fān yì",
+    "meaning": "to translate; to interpret"
+  },
+  "脾": {
+    "word": "脾气",
+    "pinyin": "pí qi",
+    "meaning": "character; temperament"
+  },
+  "馒": {
+    "word": "馒头",
+    "pinyin": "mán tou",
+    "meaning": "steamed roll; steamed bun"
+  },
+  "哦": {
+    "word": "哦",
+    "pinyin": "ó",
+    "meaning": "oh"
+  },
+  "搞": {
+    "word": "搞笑",
+    "pinyin": "gǎo xiào",
+    "meaning": "to get people to laugh; funny"
+  },
+  "呀": {
+    "word": "哎呀",
+    "pinyin": "āi yā",
+    "meaning": "interjection of wonder"
+  },
+  "政": {
+    "word": "政府",
+    "pinyin": "zhèng fǔ",
+    "meaning": "government"
+  },
+  "府": {
+    "word": "政府",
+    "pinyin": "zhèng fǔ",
+    "meaning": "government"
+  },
+  "曾": {
+    "word": "曾经",
+    "pinyin": "céng jīng",
+    "meaning": "once; already"
+  },
+  "统": {
+    "word": "系统",
+    "pinyin": "xì tǒng",
+    "meaning": "system"
+  },
+  "控": {
+    "word": "控制",
+    "pinyin": "kòng zhì",
+    "meaning": "to control"
+  },
+  "靠": {
+    "word": "依靠",
+    "pinyin": "yī kào",
+    "meaning": "to rely on sth; to depend on"
+  },
+  "哈": {
+    "word": "哈哈",
+    "pinyin": "hā hā",
+    "meaning": "laughing out loud"
+  },
+  "线": {
+    "word": "路线",
+    "pinyin": "lù xiàn",
+    "meaning": "itinerary; route"
+  },
+  "疗": {
+    "word": "治疗",
+    "pinyin": "zhì liáo",
+    "meaning": "to treat; medical treatment"
+  },
+  "拥": {
+    "word": "拥有",
+    "pinyin": "yōng yǒu",
+    "meaning": "to have; to possess"
+  },
+  "局": {
+    "word": "邮局",
+    "pinyin": "yóu jú",
+    "meaning": "post office"
+  },
+  "派": {
+    "word": "气派",
+    "pinyin": "qì pài",
+    "meaning": "impressive; stylish"
+  },
+  "未": {
+    "word": "未来",
+    "pinyin": "wèi lái",
+    "meaning": "future; tomorrow"
+  },
+  "令": {
+    "word": "命令",
+    "pinyin": "mìng lìng",
+    "meaning": "order; command"
+  },
+  "神": {
+    "word": "神秘",
+    "pinyin": "shén mì",
+    "meaning": "mysterious; mystery"
+  },
+  "括": {
+    "word": "包括",
+    "pinyin": "bāo kuò",
+    "meaning": "to comprise; to include"
+  },
+  "抓": {
+    "word": "抓紧",
+    "pinyin": "zhuā jǐn",
+    "meaning": "to keep a firm grip on"
+  },
+  "某": {
+    "word": "某时",
+    "pinyin": "mǒu shí",
+    "meaning": "sometime"
+  },
+  "似": {
+    "word": "似乎",
+    "pinyin": "sì hū",
+    "meaning": "it seems; seemingly"
+  },
+  "贝": {
+    "word": "宝贝",
+    "pinyin": "bǎo bèi",
+    "meaning": "treasured object; treasure"
+  },
+  "投": {
+    "word": "投入",
+    "pinyin": "tóu rù",
+    "meaning": "to throw into; to put into"
+  },
+  "类": {
+    "word": "人类",
+    "pinyin": "rén lèi",
+    "meaning": "humanity; human race"
+  },
+  "称": {
+    "word": "称为",
+    "pinyin": "chēng wéi",
+    "meaning": "to be called; to be known as"
+  },
+  "析": {
+    "word": "分析",
+    "pinyin": "fēn xī",
+    "meaning": "to analyze; analysis"
+  },
+  "冠": {
+    "word": "冠军",
+    "pinyin": "guàn jūn",
+    "meaning": "champion"
+  },
+  "军": {
+    "word": "冠军",
+    "pinyin": "guàn jūn",
+    "meaning": "champion"
+  },
+  "状": {
+    "word": "状态",
+    "pinyin": "zhuàng tài",
+    "meaning": "condition; state"
+  },
+  "群": {
+    "word": "人群",
+    "pinyin": "rén qún",
+    "meaning": "crowd"
+  },
+  "集": {
+    "word": "集中",
+    "pinyin": "jí zhōng",
+    "meaning": "to concentrate; to centralize"
+  },
+  "抢": {
+    "word": "抢救",
+    "pinyin": "qiǎng jiù",
+    "meaning": "to rescue"
+  },
+  "傻": {
+    "word": "傻瓜",
+    "pinyin": "shǎ guā",
+    "meaning": "idiot; fool"
+  },
+  "救": {
+    "word": "抢救",
+    "pinyin": "qiǎng jiù",
+    "meaning": "to rescue"
+  },
+  "恢": {
+    "word": "恢复",
+    "pinyin": "huī fù",
+    "meaning": "to reinstate; to resume"
+  },
+  "媒": {
+    "word": "媒体",
+    "pinyin": "méi tǐ",
+    "meaning": "media, esp. news media"
+  },
+  "追": {
+    "word": "追求",
+    "pinyin": "zhuī qiú",
+    "meaning": "to pursue stubbornly; to seek after"
+  },
+  "战": {
+    "word": "挑战",
+    "pinyin": "tiǎo zhàn",
+    "meaning": "to challenge; challenge"
+  },
+  "构": {
+    "word": "机构",
+    "pinyin": "jī gòu",
+    "meaning": "mechanism; structure"
+  },
+  "传": {
+    "word": "传统",
+    "pinyin": "chuán tǒng",
+    "meaning": "tradition; traditional"
+  },
+  "冲": {
+    "word": "冲突",
+    "pinyin": "chōng tū",
+    "meaning": "conflict; to conflict"
+  },
+  "朝": {
+    "word": "朝代",
+    "pinyin": "cháo dài",
+    "meaning": "dynasty; reign"
+  },
+  "旦": {
+    "word": "一旦",
+    "pinyin": "yī dàn",
+    "meaning": "in case; if"
+  },
+  "范": {
+    "word": "范围",
+    "pinyin": "fàn wéi",
+    "meaning": "range; scope"
+  },
+  "副": {
+    "word": "副作用",
+    "pinyin": "fù zuò yòng",
+    "meaning": "side effect"
+  },
+  "承": {
+    "word": "承认",
+    "pinyin": "chéng rèn",
+    "meaning": "to admit; to concede"
+  },
+  "执": {
+    "word": "执行",
+    "pinyin": "zhí xíng",
+    "meaning": "to implement; to carry out"
+  },
+  "架": {
+    "word": "书架",
+    "pinyin": "shū jià",
+    "meaning": "bookshelf"
+  },
+  "伟": {
+    "word": "伟大",
+    "pinyin": "wěi dà",
+    "meaning": "huge; great"
+  },
+  "颗": {
+    "word": "颗粒",
+    "pinyin": "kē lì",
+    "meaning": "kernel; granule"
+  },
+  "疯": {
+    "word": "疯狂",
+    "pinyin": "fēng kuáng",
+    "meaning": "crazy; frenzied"
+  },
+  "代": {
+    "word": "代表",
+    "pinyin": "dài biǎo",
+    "meaning": "representative; delegate"
+  },
+  "络": {
+    "word": "网络",
+    "pinyin": "wǎng luò",
+    "meaning": "network"
+  },
+  "宣": {
+    "word": "宣布",
+    "pinyin": "xuān bù",
+    "meaning": "to declare; to announce"
+  },
+  "伍": {
+    "word": "队伍",
+    "pinyin": "duì wǔ",
+    "meaning": "ranks; troops"
+  },
+  "器": {
+    "word": "机器",
+    "pinyin": "jī qì",
+    "meaning": "machine"
+  },
+  "武": {
+    "word": "武术",
+    "pinyin": "wǔ shù",
+    "meaning": "military skill or technique"
+  },
+  "巨": {
+    "word": "巨大",
+    "pinyin": "jù dà",
+    "meaning": "huge; immense"
+  },
+  "藏": {
+    "word": "收藏",
+    "pinyin": "shōu cáng",
+    "meaning": "to collect; to put away for safekeeping"
+  },
+  "版": {
+    "word": "出版",
+    "pinyin": "chū bǎn",
+    "meaning": "to publish"
+  },
+  "协": {
+    "word": "协议",
+    "pinyin": "xié yì",
+    "meaning": "agreement; pact"
+  },
+  "唯": {
+    "word": "唯一",
+    "pinyin": "wéi yī",
+    "meaning": "only; sole"
+  },
+  "配": {
+    "word": "配合",
+    "pinyin": "pèi hé",
+    "meaning": "matching; fitting in with"
+  },
+  "威": {
+    "word": "威胁",
+    "pinyin": "wēi xié",
+    "meaning": "to threaten; to menace"
+  },
+  "胁": {
+    "word": "威胁",
+    "pinyin": "wēi xié",
+    "meaning": "to threaten; to menace"
+  },
+  "婆": {
+    "word": "老婆",
+    "pinyin": "lǎo pó",
+    "meaning": "wife"
+  },
+  "占": {
+    "word": "占线",
+    "pinyin": "zhàn xiàn",
+    "meaning": "busy"
+  },
+  "秘": {
+    "word": "秘密",
+    "pinyin": "mì mì",
+    "meaning": "secret; private"
+  },
+  "团": {
+    "word": "团队",
+    "pinyin": "tuán duì",
+    "meaning": "team"
+  },
+  "抽": {
+    "word": "抽奖",
+    "pinyin": "chōu jiǎng",
+    "meaning": "to draw a prize; a lottery"
+  },
+  "殊": {
+    "word": "特殊",
+    "pinyin": "tè shū",
+    "meaning": "special; particular"
+  },
+  "彻": {
+    "word": "彻底",
+    "pinyin": "chè dǐ",
+    "meaning": "thorough; thoroughly"
+  },
+  "胜": {
+    "word": "胜利",
+    "pinyin": "shèng lì",
+    "meaning": "victory"
+  },
+  "布": {
+    "word": "宣布",
+    "pinyin": "xuān bù",
+    "meaning": "to declare; to announce"
+  },
+  "摄": {
+    "word": "拍摄",
+    "pinyin": "pāi shè",
+    "meaning": "to take; to shoot"
+  },
+  "域": {
+    "word": "区域",
+    "pinyin": "qū yù",
+    "meaning": "area; region"
+  },
+  "敌": {
+    "word": "敌人",
+    "pinyin": "dí rén",
+    "meaning": "enemy"
+  },
+  "墙": {
+    "word": "墙壁",
+    "pinyin": "qiáng bì",
+    "meaning": "wall"
+  },
+  "退": {
+    "word": "退出",
+    "pinyin": "tuì chū",
+    "meaning": "to withdraw; to abort"
+  },
+  "绪": {
+    "word": "情绪",
+    "pinyin": "qíng xù",
+    "meaning": "mood; state of mind"
+  },
+  "替": {
+    "word": "代替",
+    "pinyin": "dài tì",
+    "meaning": "to replace; to take the place of"
+  },
+  "掌": {
+    "word": "掌握",
+    "pinyin": "zhǎng wò",
+    "meaning": "to grasp; to control"
+  },
+  "佳": {
+    "word": "最佳",
+    "pinyin": "zuì jiā",
+    "meaning": "optimum; optimal"
+  },
+  "升": {
+    "word": "上升",
+    "pinyin": "shàng shēng",
+    "meaning": "to rise; to go up"
+  },
+  "营": {
+    "word": "经营",
+    "pinyin": "jīng yíng",
+    "meaning": "to engage in; to run"
+  },
+  "访": {
+    "word": "采访",
+    "pinyin": "cǎi fǎng",
+    "meaning": "to interview; to gather news"
+  },
+  "宝": {
+    "word": "宝贝",
+    "pinyin": "bǎo bèi",
+    "meaning": "treasured object; treasure"
+  },
+  "遗": {
+    "word": "遗憾",
+    "pinyin": "yí hàn",
+    "meaning": "regret; to regret"
+  },
+  "憾": {
+    "word": "遗憾",
+    "pinyin": "yí hàn",
+    "meaning": "regret; to regret"
+  },
+  "触": {
+    "word": "接触",
+    "pinyin": "jiē chù",
+    "meaning": "to touch; to contact"
+  },
+  "损": {
+    "word": "损失",
+    "pinyin": "sǔn shī",
+    "meaning": "loss; damage"
+  },
+  "骗": {
+    "word": "欺骗",
+    "pinyin": "qī piàn",
+    "meaning": "to deceive; to cheat"
+  },
+  "阶": {
+    "word": "阶段",
+    "pinyin": "jiē duàn",
+    "meaning": "stage; section"
+  },
+  "贴": {
+    "word": "补贴",
+    "pinyin": "bǔ tiē",
+    "meaning": "to subsidize; subsidy"
+  },
+  "售": {
+    "word": "销售",
+    "pinyin": "xiāo shòu",
+    "meaning": "to sell; to market"
+  },
+  "防": {
+    "word": "防止",
+    "pinyin": "fáng zhǐ",
+    "meaning": "to prevent; to guard against"
+  },
+  "灵": {
+    "word": "灵活",
+    "pinyin": "líng huó",
+    "meaning": "flexible; nimble"
+  },
+  "领": {
+    "word": "领导",
+    "pinyin": "lǐng dǎo",
+    "meaning": "lead; leading"
+  },
+  "滚": {
+    "word": "滚动",
+    "pinyin": "gǔn dòng",
+    "meaning": "to roll; in a loop"
+  },
+  "撞": {
+    "word": "碰撞",
+    "pinyin": "pèng zhuàng",
+    "meaning": "to collide; collision"
+  },
+  "势": {
+    "word": "优势",
+    "pinyin": "yōu shì",
+    "meaning": "superiority; dominance"
+  },
+  "卷": {
+    "word": "试卷",
+    "pinyin": "shì juàn",
+    "meaning": "examination paper; test paper"
+  },
+  "哎": {
+    "word": "哎呀",
+    "pinyin": "āi yā",
+    "meaning": "interjection of wonder"
+  },
+  "治": {
+    "word": "治疗",
+    "pinyin": "zhì liáo",
+    "meaning": "to treat; medical treatment"
+  },
+  "措": {
+    "word": "措施",
+    "pinyin": "cuò shī",
+    "meaning": "measure; step"
+  },
+  "施": {
+    "word": "措施",
+    "pinyin": "cuò shī",
+    "meaning": "measure; step"
+  },
+  "狂": {
+    "word": "疯狂",
+    "pinyin": "fēng kuáng",
+    "meaning": "crazy; frenzied"
+  },
+  "形": {
+    "word": "形象",
+    "pinyin": "xíng xiàng",
+    "meaning": "image; form"
+  },
+  "欠": {
+    "word": "拖欠",
+    "pinyin": "tuō qiàn",
+    "meaning": "in arrears; behind in payments"
+  },
+  "拖": {
+    "word": "拖鞋",
+    "pinyin": "tuō xié",
+    "meaning": "slippers; sandals"
+  },
+  "彼": {
+    "word": "彼此",
+    "pinyin": "bǐ cǐ",
+    "meaning": "each other; one another"
+  },
+  "荐": {
+    "word": "推荐",
+    "pinyin": "tuī jiàn",
+    "meaning": "to recommend; recommendation"
+  },
+  "盖": {
+    "word": "覆盖",
+    "pinyin": "fù gài",
+    "meaning": "to cover"
+  },
+  "炒": {
+    "word": "炒股",
+    "pinyin": "chǎo gǔ",
+    "meaning": "to speculate in stocks"
+  },
+  "录": {
+    "word": "记录",
+    "pinyin": "jì lù",
+    "meaning": "to record; record"
+  },
+  "烈": {
+    "word": "强烈",
+    "pinyin": "qiáng liè",
+    "meaning": "strong; intense"
+  },
+  "洞": {
+    "word": "漏洞",
+    "pinyin": "lòu dòng",
+    "meaning": "leak; hole"
+  },
+  "制": {
+    "word": "控制",
+    "pinyin": "kòng zhì",
+    "meaning": "to control"
+  },
+  "疾": {
+    "word": "疾病",
+    "pinyin": "jí bìng",
+    "meaning": "disease; sickness"
+  },
+  "凭": {
+    "word": "凭借",
+    "pinyin": "píng jiè",
+    "meaning": "to rely on; to depend on"
+  },
+  "娱": {
+    "word": "娱乐",
+    "pinyin": "yú lè",
+    "meaning": "to entertain; to amuse"
+  },
+  "企": {
+    "word": "企业",
+    "pinyin": "qǐ yè",
+    "meaning": "company; firm"
+  },
+  "欣": {
+    "word": "欣赏",
+    "pinyin": "xīn shǎng",
+    "meaning": "to appreciate; to enjoy"
+  },
+  "挑": {
+    "word": "挑选",
+    "pinyin": "tiāo xuǎn",
+    "meaning": "to choose; to select"
+  },
+  "碎": {
+    "word": "粉碎",
+    "pinyin": "fěn suì",
+    "meaning": "to crush; to smash"
+  },
+  "阻": {
+    "word": "阻止",
+    "pinyin": "zǔ zhǐ",
+    "meaning": "to prevent; to block"
+  },
+  "源": {
+    "word": "资源",
+    "pinyin": "zī yuán",
+    "meaning": "natural resource; resource"
+  },
+  "躲": {
+    "word": "躲避",
+    "pinyin": "duǒ bì",
+    "meaning": "to hide; to evade"
+  },
+  "醉": {
+    "word": "麻醉",
+    "pinyin": "má zuì",
+    "meaning": "anesthesia; to anesthetize"
+  },
+  "念": {
+    "word": "纪念",
+    "pinyin": "jì niàn",
+    "meaning": "to commemorate; to honor the memory of"
+  },
+  "扣": {
+    "word": "折扣",
+    "pinyin": "zhé kòu",
+    "meaning": "discount"
+  },
+  "辑": {
+    "word": "编辑",
+    "pinyin": "biān jí",
+    "meaning": "to edit; to compile"
+  },
+  "私": {
+    "word": "私人",
+    "pinyin": "sī rén",
+    "meaning": "private; personal"
+  },
+  "拼": {
+    "word": "拼命",
+    "pinyin": "pīn mìng",
+    "meaning": "to do one's utmost; with all one's might"
+  },
+  "硬": {
+    "word": "硬件",
+    "pinyin": "yìng jiàn",
+    "meaning": "hardware"
+  },
+  "恭": {
+    "word": "恭喜",
+    "pinyin": "gōng xǐ",
+    "meaning": "to congratulate; congratulations!"
+  },
+  "恋": {
+    "word": "恋爱",
+    "pinyin": "liàn ài",
+    "meaning": "love; in love"
+  },
+  "模": {
+    "word": "模式",
+    "pinyin": "mó shì",
+    "meaning": "mode; method"
+  },
+  "闭": {
+    "word": "关闭",
+    "pinyin": "guān bì",
+    "meaning": "to close; to shut"
+  },
+  "曲": {
+    "word": "歌曲",
+    "pinyin": "gē qǔ",
+    "meaning": "song"
+  },
+  "唉": {
+    "word": "唉姐",
+    "pinyin": "āi jiě",
+    "meaning": "granny"
+  },
+  "设": {
+    "word": "设计",
+    "pinyin": "shè jì",
+    "meaning": "to design; to plan"
+  },
+  "档": {
+    "word": "高档",
+    "pinyin": "gāo dàng",
+    "meaning": "superior quality; high grade"
+  },
+  "维": {
+    "word": "维持",
+    "pinyin": "wéi chí",
+    "meaning": "to keep; to maintain"
+  },
+  "迅": {
+    "word": "迅速",
+    "pinyin": "xùn sù",
+    "meaning": "rapid; speedy"
+  },
+  "拨": {
+    "word": "拨打",
+    "pinyin": "bō dǎ",
+    "meaning": "to call; to dial"
+  },
+  "玻": {
+    "word": "玻璃",
+    "pinyin": "bō li",
+    "meaning": "glass"
+  },
+  "璃": {
+    "word": "玻璃",
+    "pinyin": "bō li",
+    "meaning": "glass"
+  },
+  "古": {
+    "word": "古老",
+    "pinyin": "gǔ lǎo",
+    "meaning": "ancient; old"
+  },
+  "咬": {
+    "word": "咬伤",
+    "pinyin": "yǎo shāng",
+    "meaning": "bite"
+  },
+  "刺": {
+    "word": "刺激",
+    "pinyin": "cì jī",
+    "meaning": "to provoke; to irritate"
+  },
+  "肥": {
+    "word": "减肥",
+    "pinyin": "jiǎn féi",
+    "meaning": "to lose weight"
+  },
+  "湿": {
+    "word": "潮湿",
+    "pinyin": "cháo shī",
+    "meaning": "damp; moist"
+  },
+  "款": {
+    "word": "存款",
+    "pinyin": "cún kuǎn",
+    "meaning": "to deposit money; bank savings"
+  },
+  "乏": {
+    "word": "缺乏",
+    "pinyin": "quē fá",
+    "meaning": "to lack; to be short of"
+  },
+  "暗": {
+    "word": "黑暗",
+    "pinyin": "hēi àn",
+    "meaning": "dark; darkly"
+  },
+  "诗": {
+    "word": "诗人",
+    "pinyin": "shī rén",
+    "meaning": "bard; poet"
+  },
+  "型": {
+    "word": "类型",
+    "pinyin": "lèi xíng",
+    "meaning": "type; kind"
+  },
+  "锁": {
+    "word": "锁定",
+    "pinyin": "suǒ dìng",
+    "meaning": "to lock; to close with a latch"
+  },
+  "造": {
+    "word": "造成",
+    "pinyin": "zào chéng",
+    "meaning": "to bring about; to create"
+  },
+  "素": {
+    "word": "因素",
+    "pinyin": "yīn sù",
+    "meaning": "element; factor"
+  },
+  "立": {
+    "word": "建立",
+    "pinyin": "jiàn lì",
+    "meaning": "to establish; to set up"
+  },
+  "骂": {
+    "word": "责骂",
+    "pinyin": "zé mà",
+    "meaning": "to scold"
+  },
+  "守": {
+    "word": "遵守",
+    "pinyin": "zūn shǒu",
+    "meaning": "to comply with; to abide by"
+  },
+  "滑": {
+    "word": "滑雪",
+    "pinyin": "huá xuě",
+    "meaning": "to ski; skiing"
+  },
+  "魅": {
+    "word": "魅力",
+    "pinyin": "mèi lì",
+    "meaning": "charm; fascination"
+  },
+  "忍": {
+    "word": "忍受",
+    "pinyin": "rěn shòu",
+    "meaning": "to bear; to endure"
+  },
+  "摸": {
+    "word": "触摸",
+    "pinyin": "chù mō",
+    "meaning": "to touch"
+  },
+  "袋": {
+    "word": "口袋",
+    "pinyin": "kǒu dài",
+    "meaning": "pocket; bag"
+  },
+  "库": {
+    "word": "车库",
+    "pinyin": "chē kù",
+    "meaning": "garage"
+  },
+  "吵": {
+    "word": "吵架",
+    "pinyin": "chǎo jià",
+    "meaning": "to quarrel; to have a row"
+  },
+  "齐": {
+    "word": "整齐",
+    "pinyin": "zhěng qí",
+    "meaning": "orderly; neat"
+  },
+  "询": {
+    "word": "咨询",
+    "pinyin": "zī xún",
+    "meaning": "to consult; to seek advice"
+  },
+  "咨": {
+    "word": "咨询",
+    "pinyin": "zī xún",
+    "meaning": "to consult; to seek advice"
+  },
+  "率": {
+    "word": "效率",
+    "pinyin": "xiào lǜ",
+    "meaning": "efficiency"
+  },
+  "妇": {
+    "word": "妇女",
+    "pinyin": "fù nǚ",
+    "meaning": "woman"
+  },
+  "盾": {
+    "word": "矛盾",
+    "pinyin": "máo dùn",
+    "meaning": "contradiction; conflicting views"
+  },
+  "矛": {
+    "word": "矛盾",
+    "pinyin": "máo dùn",
+    "meaning": "contradiction; conflicting views"
+  },
+  "碰": {
+    "word": "碰见",
+    "pinyin": "pèng jiàn",
+    "meaning": "to run into; to meet"
+  },
+  "煮": {
+    "word": "煮开",
+    "pinyin": "zhǔ kāi",
+    "meaning": "to boil"
+  },
+  "补": {
+    "word": "补充",
+    "pinyin": "bǔ chōng",
+    "meaning": "to replenish; to supplement"
+  },
+  "插": {
+    "word": "插手",
+    "pinyin": "chā shǒu",
+    "meaning": "to get involved in; to meddle"
+  },
+  "索": {
+    "word": "搜索",
+    "pinyin": "sōu suǒ",
+    "meaning": "to search; to search for"
+  },
+  "圆": {
+    "word": "圆满",
+    "pinyin": "yuán mǎn",
+    "meaning": "satisfactory; consummate"
+  },
+  "臭": {
+    "word": "臭氧",
+    "pinyin": "chòu yǎng",
+    "meaning": "ozone"
+  },
+  "违": {
+    "word": "违法",
+    "pinyin": "wéi fǎ",
+    "meaning": "illegal; to break the law"
+  },
+  "堆": {
+    "word": "堆积",
+    "pinyin": "duī jī",
+    "meaning": "to pile up; to heap"
+  },
+  "斗": {
+    "word": "奋斗",
+    "pinyin": "fèn dòu",
+    "meaning": "to strive; to struggle"
+  },
+  "寓": {
+    "word": "公寓",
+    "pinyin": "gōng yù",
+    "meaning": "apartment building; block of flats"
+  },
+  "弱": {
+    "word": "脆弱",
+    "pinyin": "cuì ruò",
+    "meaning": "weak; frail"
+  },
+  "驶": {
+    "word": "驾驶",
+    "pinyin": "jià shǐ",
+    "meaning": "to pilot; to drive"
+  },
+  "甲": {
+    "word": "指甲",
+    "pinyin": "zhǐ jia",
+    "meaning": "fingernail"
+  },
+  "革": {
+    "word": "改革",
+    "pinyin": "gǎi gé",
+    "meaning": "reform; to reform"
+  },
+  "贡": {
+    "word": "贡献",
+    "pinyin": "gòng xiàn",
+    "meaning": "to contribute; to dedicate"
+  },
+  "暴": {
+    "word": "暴雨",
+    "pinyin": "bào yǔ",
+    "meaning": "torrential rain; rainstorm"
+  },
+  "移": {
+    "word": "移动",
+    "pinyin": "yí dòng",
+    "meaning": "to move; movement"
+  },
+  "测": {
+    "word": "测试",
+    "pinyin": "cè shì",
+    "meaning": "to test; a test"
+  },
+  "诊": {
+    "word": "诊断",
+    "pinyin": "zhěn duàn",
+    "meaning": "to diagnose"
+  },
+  "剪": {
+    "word": "剪刀",
+    "pinyin": "jiǎn dāo",
+    "meaning": "scissors"
+  },
+  "衡": {
+    "word": "平衡",
+    "pinyin": "píng héng",
+    "meaning": "balance; equilibrium"
+  },
+  "挤": {
+    "word": "拥挤",
+    "pinyin": "yōng jǐ",
+    "meaning": "crowded; to throng"
+  },
+  "炸": {
+    "word": "爆炸",
+    "pinyin": "bào zhà",
+    "meaning": "explosion; to explode"
+  },
+  "胃": {
+    "word": "胃口",
+    "pinyin": "wèi kǒu",
+    "meaning": "appetite; liking"
+  },
+  "置": {
+    "word": "设置",
+    "pinyin": "shè zhì",
+    "meaning": "to set up; to install"
+  },
+  "固": {
+    "word": "固定",
+    "pinyin": "gù dìng",
+    "meaning": "to fix; to fasten"
+  },
+  "摇": {
+    "word": "动摇",
+    "pinyin": "dòng yáo",
+    "meaning": "to sway; to waver"
+  },
+  "培": {
+    "word": "培养",
+    "pinyin": "péi yǎng",
+    "meaning": "to cultivate; to breed"
+  },
+  "软": {
+    "word": "软件",
+    "pinyin": "ruǎn jiàn",
+    "meaning": "software"
+  },
+  "述": {
+    "word": "描述",
+    "pinyin": "miáo shù",
+    "meaning": "to describe; description"
+  },
+  "描": {
+    "word": "描述",
+    "pinyin": "miáo shù",
+    "meaning": "to describe; description"
+  },
+  "挡": {
+    "word": "阻挡",
+    "pinyin": "zǔ dǎng",
+    "meaning": "to stop; to resist"
+  },
+  "届": {
+    "word": "届时",
+    "pinyin": "jiè shí",
+    "meaning": "when the time comes"
+  },
+  "亿": {
+    "word": "万亿",
+    "pinyin": "wàn yì",
+    "meaning": "trillion"
+  },
+  "敏": {
+    "word": "敏感",
+    "pinyin": "mǐn gǎn",
+    "meaning": "sensitive; susceptible"
+  },
+  "智": {
+    "word": "智慧",
+    "pinyin": "zhì huì",
+    "meaning": "wisdom; knowledge"
+  },
+  "慧": {
+    "word": "智慧",
+    "pinyin": "zhì huì",
+    "meaning": "wisdom; knowledge"
+  },
+  "含": {
+    "word": "含量",
+    "pinyin": "hán liàng",
+    "meaning": "content; quantity contained"
+  },
+  "创": {
+    "word": "创造",
+    "pinyin": "chuàng zào",
+    "meaning": "to create; to bring about"
+  },
+  "致": {
+    "word": "导致",
+    "pinyin": "dǎo zhì",
+    "meaning": "to lead to; to create"
+  },
+  "摔": {
+    "word": "摔倒",
+    "pinyin": "shuāi dǎo",
+    "meaning": "to fall down; to slip and fall"
+  },
+  "艰": {
+    "word": "艰苦",
+    "pinyin": "jiān kǔ",
+    "meaning": "difficult; hard"
+  },
+  "稳": {
+    "word": "稳定",
+    "pinyin": "wěn dìng",
+    "meaning": "steady; stable"
+  },
+  "绕": {
+    "word": "围绕",
+    "pinyin": "wéi rào",
+    "meaning": "to revolve around; to center on"
+  },
+  "腰": {
+    "word": "腰带",
+    "pinyin": "yāo dài",
+    "meaning": "belt"
+  },
+  "迹": {
+    "word": "奇迹",
+    "pinyin": "qí jì",
+    "meaning": "miracle; miraculous"
+  },
+  "渐": {
+    "word": "逐渐",
+    "pinyin": "zhú jiàn",
+    "meaning": "gradually"
+  },
+  "逐": {
+    "word": "逐渐",
+    "pinyin": "zhú jiàn",
+    "meaning": "gradually"
+  },
+  "罚": {
+    "word": "罚款",
+    "pinyin": "fá kuǎn",
+    "meaning": "to fine; penalty"
+  },
+  "拆": {
+    "word": "拆除",
+    "pinyin": "chāi chú",
+    "meaning": "to tear down; to demolish"
+  },
+  "蛇": {
+    "word": "蛇麻",
+    "pinyin": "shé má",
+    "meaning": "hops"
+  },
+  "隔": {
+    "word": "隔壁",
+    "pinyin": "gé bì",
+    "meaning": "next door; neighbor"
+  },
+  "宽": {
+    "word": "宽度",
+    "pinyin": "kuān dù",
+    "meaning": "width"
+  },
+  "善": {
+    "word": "改善",
+    "pinyin": "gǎi shàn",
+    "meaning": "to make better; to improve"
+  },
+  "均": {
+    "word": "平均",
+    "pinyin": "píng jūn",
+    "meaning": "average; on average"
+  },
+  "县": {
+    "word": "县域",
+    "pinyin": "xiàn yù",
+    "meaning": "county"
+  },
+  "伴": {
+    "word": "伙伴",
+    "pinyin": "huǒ bàn",
+    "meaning": "partner; companion"
+  },
+  "显": {
+    "word": "明显",
+    "pinyin": "míng xiǎn",
+    "meaning": "clear; distinct"
+  },
+  "肃": {
+    "word": "严肃",
+    "pinyin": "yán sù",
+    "meaning": "solemn; grave"
+  },
+  "肌": {
+    "word": "肌肉",
+    "pinyin": "jī ròu",
+    "meaning": "muscle; flesh"
+  },
+  "慰": {
+    "word": "安慰",
+    "pinyin": "ān wèi",
+    "meaning": "to comfort; to console"
+  },
+  "寻": {
+    "word": "寻找",
+    "pinyin": "xún zhǎo",
+    "meaning": "to seek; to look for"
+  },
+  "税": {
+    "word": "税收",
+    "pinyin": "shuì shōu",
+    "meaning": "taxation"
+  },
+  "独": {
+    "word": "独立",
+    "pinyin": "dú lì",
+    "meaning": "independent; independence"
+  },
+  "搜": {
+    "word": "搜索",
+    "pinyin": "sōu suǒ",
+    "meaning": "to search; to search for"
+  },
+  "荣": {
+    "word": "繁荣",
+    "pinyin": "fán róng",
+    "meaning": "prosperous; booming"
+  },
+  "佛": {
+    "word": "佛教",
+    "pinyin": "fó jiào",
+    "meaning": "Buddhism"
+  },
+  "晒": {
+    "word": "晒太阳",
+    "pinyin": "shài tài yáng",
+    "meaning": "to be in the sun; to put sth in the sun"
+  },
+  "依": {
+    "word": "依然",
+    "pinyin": "yī rán",
+    "meaning": "still; as before"
+  },
+  "属": {
+    "word": "属于",
+    "pinyin": "shǔ yú",
+    "meaning": "to be classified as; to belong to"
+  },
+  "劝": {
+    "word": "劝说",
+    "pinyin": "quàn shuō",
+    "meaning": "to persuade; persuasion"
+  },
+  "扇": {
+    "word": "扇子",
+    "pinyin": "shàn zi",
+    "meaning": "fan"
+  },
+  "珍": {
+    "word": "珍惜",
+    "pinyin": "zhēn xī",
+    "meaning": "to treasure; to value"
+  },
+  "匹": {
+    "word": "匹配",
+    "pinyin": "pǐ pèi",
+    "meaning": "to mate or marry; to match"
+  },
+  "饰": {
+    "word": "装饰",
+    "pinyin": "zhuāng shì",
+    "meaning": "to decorate; decoration"
+  },
+  "锅": {
+    "word": "火锅",
+    "pinyin": "huǒ guō",
+    "meaning": "hotpot"
+  },
+  "丑": {
+    "word": "丑闻",
+    "pinyin": "chǒu wén",
+    "meaning": "scandal"
+  },
+  "陆": {
+    "word": "陆地",
+    "pinyin": "lù dì",
+    "meaning": "dry land"
+  },
+  "冻": {
+    "word": "冻结",
+    "pinyin": "dòng jié",
+    "meaning": "to freeze"
+  },
+  "遵": {
+    "word": "遵守",
+    "pinyin": "zūn shǒu",
+    "meaning": "to comply with; to abide by"
+  },
+  "映": {
+    "word": "反映",
+    "pinyin": "fǎn yìng",
+    "meaning": "to mirror; to reflect"
+  },
+  "阵": {
+    "word": "一阵",
+    "pinyin": "yī zhèn",
+    "meaning": "a burst; a fit"
+  },
+  "返": {
+    "word": "返回",
+    "pinyin": "fǎn huí",
+    "meaning": "to return to; to come back"
+  },
+  "瑰": {
+    "word": "玫瑰",
+    "pinyin": "méi guī",
+    "meaning": "rugosa rose; rose flower"
+  },
+  "玫": {
+    "word": "玫瑰",
+    "pinyin": "méi guī",
+    "meaning": "rugosa rose; rose flower"
+  },
+  "挥": {
+    "word": "发挥",
+    "pinyin": "fā huī",
+    "meaning": "to display; to exhibit"
+  },
+  "池": {
+    "word": "电池",
+    "pinyin": "diàn chí",
+    "meaning": "battery"
+  },
+  "涨": {
+    "word": "上涨",
+    "pinyin": "shàng zhǎng",
+    "meaning": "to rise; to go up"
+  },
+  "吨": {
+    "word": "千吨",
+    "pinyin": "qiān dūn",
+    "meaning": "kiloton"
+  },
+  "沉": {
+    "word": "沉默",
+    "pinyin": "chén mò",
+    "meaning": "taciturn; uncommunicative"
+  },
+  "捡": {
+    "word": "捡骨",
+    "pinyin": "jiǎn gǔ",
+    "meaning": "bone-gathering"
+  },
+  "薄": {
+    "word": "薄弱",
+    "pinyin": "bó ruò",
+    "meaning": "weak; frail"
+  },
+  "召": {
+    "word": "召开",
+    "pinyin": "zhào kāi",
+    "meaning": "to convene; to convoke"
+  },
+  "综": {
+    "word": "综合",
+    "pinyin": "zōng hé",
+    "meaning": "comprehensive; composite"
+  },
+  "漏": {
+    "word": "漏洞",
+    "pinyin": "lòu dòng",
+    "meaning": "leak; hole"
+  },
+  "尺": {
+    "word": "尺子",
+    "pinyin": "chǐ zi",
+    "meaning": "ruler"
+  },
+  "雾": {
+    "word": "水雾",
+    "pinyin": "shuǐ wù",
+    "meaning": "mist"
+  },
+  "伸": {
+    "word": "延伸",
+    "pinyin": "yán shēn",
+    "meaning": "to extend; to spread"
+  },
+  "穷": {
+    "word": "贫穷",
+    "pinyin": "pín qióng",
+    "meaning": "poor; impoverished"
+  },
+  "驾": {
+    "word": "驾驶",
+    "pinyin": "jià shǐ",
+    "meaning": "to pilot; to drive"
+  },
+  "熬": {
+    "word": "熬夜",
+    "pinyin": "áo yè",
+    "meaning": "to stay up late or all night"
+  },
+  "姿": {
+    "word": "姿势",
+    "pinyin": "zī shì",
+    "meaning": "posture; position"
+  },
+  "途": {
+    "word": "前途",
+    "pinyin": "qián tú",
+    "meaning": "prospects; future outlook"
+  },
+  "慎": {
+    "word": "谨慎",
+    "pinyin": "jǐn shèn",
+    "meaning": "cautious; prudent"
+  },
+  "谨": {
+    "word": "谨慎",
+    "pinyin": "jǐn shèn",
+    "meaning": "cautious; prudent"
+  },
+  "握": {
+    "word": "掌握",
+    "pinyin": "zhǎng wò",
+    "meaning": "to grasp; to control"
+  },
+  "陌": {
+    "word": "陌生",
+    "pinyin": "mò shēng",
+    "meaning": "strange; unfamiliar"
+  },
+  "祸": {
+    "word": "车祸",
+    "pinyin": "chē huò",
+    "meaning": "traffic accident; car crash"
+  },
+  "扶": {
+    "word": "扶持",
+    "pinyin": "fú chí",
+    "meaning": "to help; to assist"
+  },
+  "载": {
+    "word": "下载",
+    "pinyin": "xià zǎi",
+    "meaning": "to download"
+  },
+  "膀": {
+    "word": "翅膀",
+    "pinyin": "chì bǎng",
+    "meaning": "wing"
+  },
+  "挣": {
+    "word": "挣钱",
+    "pinyin": "zhèng qián",
+    "meaning": "to make money"
+  },
+  "催": {
+    "word": "催眠",
+    "pinyin": "cuī mián",
+    "meaning": "hypnosis"
+  },
+  "胆": {
+    "word": "大胆",
+    "pinyin": "dà dǎn",
+    "meaning": "brazen; audacious"
+  },
+  "捐": {
+    "word": "捐赠",
+    "pinyin": "juān zèng",
+    "meaning": "to contribute; to donate"
+  },
+  "燃": {
+    "word": "燃烧",
+    "pinyin": "rán shāo",
+    "meaning": "to ignite; to combust"
+  },
+  "敬": {
+    "word": "尊敬",
+    "pinyin": "zūn jìng",
+    "meaning": "to respect; to revere"
+  },
+  "眠": {
+    "word": "睡眠",
+    "pinyin": "shuì mián",
+    "meaning": "sleep; to sleep"
+  },
+  "劳": {
+    "word": "劳动",
+    "pinyin": "láo dòng",
+    "meaning": "work; toil"
+  },
+  "献": {
+    "word": "贡献",
+    "pinyin": "gòng xiàn",
+    "meaning": "to contribute; to dedicate"
+  },
+  "淡": {
+    "word": "清淡",
+    "pinyin": "qīng dàn",
+    "meaning": "light; insipid"
+  },
+  "采": {
+    "word": "采取",
+    "pinyin": "cǎi qǔ",
+    "meaning": "to adopt or carry out; to take"
+  },
+  "浓": {
+    "word": "浓厚",
+    "pinyin": "nóng hòu",
+    "meaning": "dense; thick"
+  },
+  "沿": {
+    "word": "沿海",
+    "pinyin": "yán hǎi",
+    "meaning": "coastal"
+  },
+  "逻": {
+    "word": "逻辑",
+    "pinyin": "luó ji",
+    "meaning": "logic"
+  },
+  "擅": {
+    "word": "擅长",
+    "pinyin": "shàn cháng",
+    "meaning": "to be good at; to be expert in"
+  },
+  "弯": {
+    "word": "弯曲",
+    "pinyin": "wān qū",
+    "meaning": "to bend; to curve around"
+  },
+  "哲": {
+    "word": "哲学",
+    "pinyin": "zhé xué",
+    "meaning": "philosophy"
+  },
+  "嘉": {
+    "word": "嘉宾",
+    "pinyin": "jiā bīn",
+    "meaning": "esteemed guest; honored guest"
+  },
+  "浅": {
+    "word": "搁浅",
+    "pinyin": "gē qiǎn",
+    "meaning": "to be stranded; to run aground"
+  },
+  "犹": {
+    "word": "犹豫",
+    "pinyin": "yóu yù",
+    "meaning": "to hesitate"
+  },
+  "豫": {
+    "word": "犹豫",
+    "pinyin": "yóu yù",
+    "meaning": "to hesitate"
+  },
+  "践": {
+    "word": "实践",
+    "pinyin": "shí jiàn",
+    "meaning": "practice; to put into practice"
+  },
+  "腐": {
+    "word": "腐败",
+    "pinyin": "fǔ bài",
+    "meaning": "corruption; to corrupt"
+  },
+  "厦": {
+    "word": "大厦",
+    "pinyin": "dà shà",
+    "meaning": "or 帝国大厦 Empire State Building etc)"
+  },
+  "赔": {
+    "word": "赔偿",
+    "pinyin": "péi cháng",
+    "meaning": "to compensate"
+  },
+  "摘": {
+    "word": "摘要",
+    "pinyin": "zhāi yào",
+    "meaning": "summary; abstract"
+  },
+  "糟": {
+    "word": "糟糕",
+    "pinyin": "zāo gāo",
+    "meaning": "too bad; how terrible"
+  },
+  "赞": {
+    "word": "赞成",
+    "pinyin": "zàn chéng",
+    "meaning": "to approve; to endorse"
+  },
+  "玉": {
+    "word": "玉米",
+    "pinyin": "yù mǐ",
+    "meaning": "corn; maize"
+  },
+  "押": {
+    "word": "押金",
+    "pinyin": "yā jīn",
+    "meaning": "deposit; down payment"
+  },
+  "闲": {
+    "word": "休闲",
+    "pinyin": "xiū xián",
+    "meaning": "leisure; relaxation"
+  },
+  "震": {
+    "word": "地震",
+    "pinyin": "dì zhèn",
+    "meaning": "earthquake"
+  },
+  "限": {
+    "word": "限制",
+    "pinyin": "xiàn zhì",
+    "meaning": "to restrict; to limit"
+  },
+  "览": {
+    "word": "展览",
+    "pinyin": "zhǎn lǎn",
+    "meaning": "to put on display; to exhibit"
+  },
+  "猴": {
+    "word": "猴子",
+    "pinyin": "hóu zi",
+    "meaning": "monkey"
+  },
+  "番": {
+    "word": "番茄",
+    "pinyin": "fān qié",
+    "meaning": "tomato"
+  },
+  "泪": {
+    "word": "眼泪",
+    "pinyin": "yǎn lèi",
+    "meaning": "tears; crying"
+  },
+  "汇": {
+    "word": "汇率",
+    "pinyin": "huì lǜ",
+    "meaning": "exchange rate"
+  },
+  "训": {
+    "word": "训练",
+    "pinyin": "xùn liàn",
+    "meaning": "to train; to drill"
+  },
+  "漠": {
+    "word": "沙漠",
+    "pinyin": "shā mò",
+    "meaning": "desert"
+  },
+  "虚": {
+    "word": "虚心",
+    "pinyin": "xū xīn",
+    "meaning": "open-minded; humble"
+  },
+  "幼": {
+    "word": "幼稚",
+    "pinyin": "yòu zhì",
+    "meaning": "young; childish"
+  },
+  "删": {
+    "word": "删除",
+    "pinyin": "shān chú",
+    "meaning": "to delete; to cancel"
+  },
+  "织": {
+    "word": "组织",
+    "pinyin": "zǔ zhī",
+    "meaning": "to organize; organization"
+  },
+  "席": {
+    "word": "主席",
+    "pinyin": "zhǔ xí",
+    "meaning": "chairperson; premier"
+  },
+  "缩": {
+    "word": "缩小",
+    "pinyin": "suō xiǎo",
+    "meaning": "to reduce; to decrease"
+  },
+  "盆": {
+    "word": "盆地",
+    "pinyin": "pén dì",
+    "meaning": "basin; depression"
+  },
+  "避": {
+    "word": "避免",
+    "pinyin": "bì miǎn",
+    "meaning": "to avert; to prevent"
+  },
+  "辞": {
+    "word": "辞职",
+    "pinyin": "cí zhí",
+    "meaning": "to resign"
+  },
+  "临": {
+    "word": "面临",
+    "pinyin": "miàn lín",
+    "meaning": "to face sth; to be confronted with"
+  },
+  "铃": {
+    "word": "铃声",
+    "pinyin": "líng shēng",
+    "meaning": "ring; ringtone"
+  },
+  "征": {
+    "word": "特征",
+    "pinyin": "tè zhēng",
+    "meaning": "characteristic; diagnostic property"
+  },
+  "洒": {
+    "word": "潇洒",
+    "pinyin": "xiāo sǎ",
+    "meaning": "confident and at ease; free and easy"
+  },
+  "桃": {
+    "word": "桃花",
+    "pinyin": "táo huā",
+    "meaning": "peach blossom; love affair"
+  },
+  "泛": {
+    "word": "广泛",
+    "pinyin": "guǎng fàn",
+    "meaning": "extensive; wide range"
+  },
+  "币": {
+    "word": "货币",
+    "pinyin": "huò bì",
+    "meaning": "currency; monetary"
+  },
+  "沟": {
+    "word": "沟通",
+    "pinyin": "gōu tōng",
+    "meaning": "to join; to connect"
+  },
+  "悄": {
+    "word": "悄悄",
+    "pinyin": "qiāo qiāo",
+    "meaning": "quiet; making little or no noise"
+  },
+  "粮": {
+    "word": "粮食",
+    "pinyin": "liáng shi",
+    "meaning": "foodstuff; cereals"
+  },
+  "促": {
+    "word": "促进",
+    "pinyin": "cù jìn",
+    "meaning": "to promote; to advance"
+  },
+  "胡": {
+    "word": "胡子",
+    "pinyin": "hú zi",
+    "meaning": "beard; mustache or whiskers"
+  },
+  "惠": {
+    "word": "优惠",
+    "pinyin": "yōu huì",
+    "meaning": "privilege; favorable"
+  },
+  "碌": {
+    "word": "忙碌",
+    "pinyin": "máng lù",
+    "meaning": "busy; bustling"
+  },
+  "蝴": {
+    "word": "蝴蝶",
+    "pinyin": "hú dié",
+    "meaning": "butterfly"
+  },
+  "蝶": {
+    "word": "蝴蝶",
+    "pinyin": "hú dié",
+    "meaning": "butterfly"
+  },
+  "趋": {
+    "word": "趋势",
+    "pinyin": "qū shì",
+    "meaning": "trend; tendency"
+  },
+  "繁": {
+    "word": "繁荣",
+    "pinyin": "fán róng",
+    "meaning": "prosperous; booming"
+  },
+  "翅": {
+    "word": "翅膀",
+    "pinyin": "chì bǎng",
+    "meaning": "wing"
+  },
+  "扮": {
+    "word": "扮演",
+    "pinyin": "bàn yǎn",
+    "meaning": "to play the role of; to act"
+  },
+  "怨": {
+    "word": "抱怨",
+    "pinyin": "bào yuàn",
+    "meaning": "to complain; to grumble"
+  },
+  "充": {
+    "word": "充满",
+    "pinyin": "chōng mǎn",
+    "meaning": "full of; brimming with"
+  },
+  "尾": {
+    "word": "尾巴",
+    "pinyin": "wěi ba",
+    "meaning": "tail; colloquial pr."
+  },
+  "纷": {
+    "word": "纷纷",
+    "pinyin": "fēn fēn",
+    "meaning": "one after another; in succession"
+  },
+  "润": {
+    "word": "利润",
+    "pinyin": "lì rùn",
+    "meaning": "profits"
+  },
+  "厢": {
+    "word": "车厢",
+    "pinyin": "chē xiāng",
+    "meaning": "carriage"
+  },
+  "裹": {
+    "word": "包裹",
+    "pinyin": "bāo guǒ",
+    "meaning": "to wrap up; to bind up"
+  },
+  "延": {
+    "word": "延长",
+    "pinyin": "yán cháng",
+    "meaning": "to prolong; to extend"
+  },
+  "缓": {
+    "word": "缓解",
+    "pinyin": "huǎn jiě",
+    "meaning": "to bring relief; to alleviate"
+  },
+  "卧": {
+    "word": "卧室",
+    "pinyin": "wò shì",
+    "meaning": "bedroom"
+  },
+  "橡": {
+    "word": "橡皮",
+    "pinyin": "xiàng pí",
+    "meaning": "rubber; an eraser"
+  },
+  "柜": {
+    "word": "柜子",
+    "pinyin": "guì zi",
+    "meaning": "cupboard; cabinet"
+  },
+  "享": {
+    "word": "享受",
+    "pinyin": "xiǎng shòu",
+    "meaning": "to enjoy; to live it up"
+  },
+  "浏": {
+    "word": "浏览",
+    "pinyin": "liú lǎn",
+    "meaning": "to skim over; to browse"
+  },
+  "叉": {
+    "word": "叉子",
+    "pinyin": "chā zi",
+    "meaning": "fork"
+  },
+  "橘": {
+    "word": "橘子",
+    "pinyin": "jú zi",
+    "meaning": "tangerine"
+  },
+  "斜": {
+    "word": "倾斜",
+    "pinyin": "qīng xié",
+    "meaning": "to incline; to lean"
+  },
+  "浇": {
+    "word": "浇筑",
+    "pinyin": "jiāo zhù",
+    "meaning": "to pour"
+  },
+  "乙": {
+    "word": "乙方",
+    "pinyin": "yǐ fāng",
+    "meaning": "party B"
+  },
+  "梨": {
+    "word": "梨子",
+    "pinyin": "lí zi",
+    "meaning": "pear"
+  },
+  "亏": {
+    "word": "多亏",
+    "pinyin": "duō kuī",
+    "meaning": "thanks to; luckily"
+  },
+  "册": {
+    "word": "注册",
+    "pinyin": "zhù cè",
+    "meaning": "to register; to enroll"
+  },
+  "俗": {
+    "word": "风俗",
+    "pinyin": "fēng sú",
+    "meaning": "social custom"
+  },
+  "赏": {
+    "word": "欣赏",
+    "pinyin": "xīn shǎng",
+    "meaning": "to appreciate; to enjoy"
+  },
+  "余": {
+    "word": "其余",
+    "pinyin": "qí yú",
+    "meaning": "the rest; the others"
+  },
+  "良": {
+    "word": "良好",
+    "pinyin": "liáng hǎo",
+    "meaning": "good; favorable"
+  },
+  "宠": {
+    "word": "宠物",
+    "pinyin": "chǒng wù",
+    "meaning": "house pet"
+  },
+  "窄": {
+    "word": "狭窄",
+    "pinyin": "xiá zhǎi",
+    "meaning": "narrow"
+  },
+  "茄": {
+    "word": "番茄",
+    "pinyin": "fān qié",
+    "meaning": "tomato"
+  },
+  "喻": {
+    "word": "比喻",
+    "pinyin": "bǐ yù",
+    "meaning": "to compare; to liken to"
+  },
+  "郎": {
+    "word": "新郎",
+    "pinyin": "xīn láng",
+    "meaning": "bridegroom; groom"
+  },
+  "奈": {
+    "word": "无奈",
+    "pinyin": "wú nài",
+    "meaning": "to have no alternative; frustrated"
+  },
+  "赠": {
+    "word": "赠送",
+    "pinyin": "zèng sòng",
+    "meaning": "to present as a gift"
+  },
+  "糊": {
+    "word": "糊涂",
+    "pinyin": "hú tu",
+    "meaning": "muddled; silly"
+  },
+  "裁": {
+    "word": "裁判",
+    "pinyin": "cái pàn",
+    "meaning": "judgment; to referee"
+  },
+  "悠": {
+    "word": "悠久",
+    "pinyin": "yōu jiǔ",
+    "meaning": "long"
+  },
+  "傍": {
+    "word": "傍晚",
+    "pinyin": "bàng wǎn",
+    "meaning": "in the evening; when night falls"
+  },
+  "筑": {
+    "word": "建筑",
+    "pinyin": "jiàn zhù",
+    "meaning": "to construct; building"
+  },
+  "仿": {
+    "word": "模仿",
+    "pinyin": "mó fǎng",
+    "meaning": "to imitate; to copy"
+  },
+  "勤": {
+    "word": "勤奋",
+    "pinyin": "qín fèn",
+    "meaning": "hardworking; diligent"
+  },
+  "销": {
+    "word": "销售",
+    "pinyin": "xiāo shòu",
+    "meaning": "to sell; to market"
+  },
+  "倡": {
+    "word": "提倡",
+    "pinyin": "tí chàng",
+    "meaning": "to promote; to advocate"
+  },
+  "昆": {
+    "word": "昆虫",
+    "pinyin": "kūn chóng",
+    "meaning": "insect"
+  },
+  "姥": {
+    "word": "姥姥",
+    "pinyin": "lǎo lao",
+    "meaning": "mother's mother; maternal grandmother"
+  },
+  "扩": {
+    "word": "扩大",
+    "pinyin": "kuò dà",
+    "meaning": "to expand; to enlarge"
+  },
+  "竹": {
+    "word": "竹子",
+    "pinyin": "zhú zi",
+    "meaning": "bamboo"
+  },
+  "浆": {
+    "word": "豆浆",
+    "pinyin": "dòu jiāng",
+    "meaning": "soy milk"
+  },
+  "厘": {
+    "word": "厘米",
+    "pinyin": "lí mǐ",
+    "meaning": "centimeter"
+  },
+  "啦": {
+    "word": "啦啦队",
+    "pinyin": "lā lā duì",
+    "meaning": "cheerleading squad"
+  },
+  "杀": {
+    "word": "自杀",
+    "pinyin": "zì shā",
+    "meaning": "to kill oneself; to commit suicide"
+  },
+  "嘛": {
+    "word": "干嘛",
+    "pinyin": "gàn má",
+    "meaning": "what are you doing?; whatever for?"
+  },
+  "哇": {
+    "word": "哇塞",
+    "pinyin": "wā sāi",
+    "meaning": "wow!"
+  },
+  "亡": {
+    "word": "死亡",
+    "pinyin": "sǐ wáng",
+    "meaning": "to die; death"
+  },
+  "轮": {
+    "word": "轮椅",
+    "pinyin": "lún yǐ",
+    "meaning": "wheelchair"
+  },
+  "逼": {
+    "word": "逼近",
+    "pinyin": "bī jìn",
+    "meaning": "to press on towards; to close in on"
+  },
+  "枪": {
+    "word": "手枪",
+    "pinyin": "shǒu qiāng",
+    "meaning": "pistol"
+  },
+  "呆": {
+    "word": "发呆",
+    "pinyin": "fā dāi",
+    "meaning": "to stare blankly; to be stunned"
+  },
+  "雷": {
+    "word": "打雷",
+    "pinyin": "dǎ léi",
+    "meaning": "to rumble with thunder; clap of thunder"
+  },
+  "圈": {
+    "word": "圈子",
+    "pinyin": "quān zi",
+    "meaning": "circle; ring"
+  },
+  "雄": {
+    "word": "英雄",
+    "pinyin": "yīng xióng",
+    "meaning": "hero"
+  },
+  "击": {
+    "word": "攻击",
+    "pinyin": "gōng jī",
+    "meaning": "to attack; to accuse"
+  },
+  "镇": {
+    "word": "城镇",
+    "pinyin": "chéng zhèn",
+    "meaning": "town; cities and towns"
+  },
+  "俱": {
+    "word": "俱乐部",
+    "pinyin": "jù lè bù",
+    "meaning": "club"
+  },
+  "谓": {
+    "word": "所谓",
+    "pinyin": "suǒ wèi",
+    "meaning": "so-called; what is called"
+  },
+  "顶": {
+    "word": "山顶",
+    "pinyin": "shān dǐng",
+    "meaning": "hilltop"
+  },
+  "犯": {
+    "word": "犯罪",
+    "pinyin": "fàn zuì",
+    "meaning": "to commit a crime; crime"
+  },
+  "委": {
+    "word": "委托",
+    "pinyin": "wěi tuō",
+    "meaning": "to entrust; to trust"
+  },
+  "恨": {
+    "word": "怨恨",
+    "pinyin": "yuàn hèn",
+    "meaning": "to resent; to harbor a grudge against"
+  },
+  "射": {
+    "word": "射击",
+    "pinyin": "shè jī",
+    "meaning": "to shoot; to fire"
+  },
+  "股": {
+    "word": "股票",
+    "pinyin": "gǔ piào",
+    "meaning": "share certificate; stock"
+  },
+  "剑": {
+    "word": "花剑",
+    "pinyin": "huā jiàn",
+    "meaning": "foil"
+  },
+  "偷": {
+    "word": "偷偷",
+    "pinyin": "tōu tōu",
+    "meaning": "stealthily; secretly"
+  },
+  "官": {
+    "word": "法官",
+    "pinyin": "fǎ guān",
+    "meaning": "judge"
+  },
+  "混": {
+    "word": "混乱",
+    "pinyin": "hùn luàn",
+    "meaning": "confusion; chaos"
+  },
+  "摆": {
+    "word": "摆脱",
+    "pinyin": "bǎi tuō",
+    "meaning": "to break away from; to cast off"
+  },
+  "吓": {
+    "word": "吓人",
+    "pinyin": "xià rén",
+    "meaning": "to scare; scary"
+  },
+  "编": {
+    "word": "编辑",
+    "pinyin": "biān jí",
+    "meaning": "to edit; to compile"
+  },
+  "怜": {
+    "word": "可怜",
+    "pinyin": "kě lián",
+    "meaning": "pitiful; pathetic"
+  },
+  "爆": {
+    "word": "爆炸",
+    "pinyin": "bào zhà",
+    "meaning": "explosion; to explode"
+  },
+  "毒": {
+    "word": "病毒",
+    "pinyin": "bìng dú",
+    "meaning": "virus"
+  },
+  "吐": {
+    "word": "呕吐",
+    "pinyin": "ǒu tù",
+    "meaning": "to vomit"
+  },
+  "央": {
+    "word": "中央",
+    "pinyin": "zhōng yāng",
+    "meaning": "central; middle"
+  },
+  "州": {
+    "word": "州立",
+    "pinyin": "zhōu lì",
+    "meaning": "state-run"
+  },
+  "罪": {
+    "word": "犯罪",
+    "pinyin": "fàn zuì",
+    "meaning": "to commit a crime; crime"
+  },
+  "诺": {
+    "word": "承诺",
+    "pinyin": "chéng nuò",
+    "meaning": "to promise; to undertake to do something"
+  },
+  "启": {
+    "word": "启动",
+    "pinyin": "qǐ dòng",
+    "meaning": "to start; to set in motion"
+  },
+  "滴": {
+    "word": "滴度",
+    "pinyin": "dī dù",
+    "meaning": "titer"
+  },
+  "逃": {
+    "word": "逃跑",
+    "pinyin": "táo pǎo",
+    "meaning": "to flee from sth; to run away"
+  },
+  "姻": {
+    "word": "婚姻",
+    "pinyin": "hūn yīn",
+    "meaning": "matrimony; wedding"
+  },
+  "透": {
+    "word": "透露",
+    "pinyin": "tòu lù",
+    "meaning": "to leak out; to divulge"
+  },
+  "酷": {
+    "word": "残酷",
+    "pinyin": "cán kù",
+    "meaning": "cruel; cruelty"
+  },
+  "塞": {
+    "word": "堵塞",
+    "pinyin": "dǔ sè",
+    "meaning": "to clog up; blockage"
+  },
+  "塔": {
+    "word": "金字塔",
+    "pinyin": "jīn zì tǎ",
+    "meaning": "pyramid"
+  },
+  "搭": {
+    "word": "搭配",
+    "pinyin": "dā pèi",
+    "meaning": "to pair up; to match"
+  },
+  "毫": {
+    "word": "毫无",
+    "pinyin": "háo wú",
+    "meaning": "not in the least; to completely lack"
+  },
+  "泡": {
+    "word": "灯泡",
+    "pinyin": "dēng pào",
+    "meaning": "light bulb"
+  },
+  "归": {
+    "word": "归还",
+    "pinyin": "guī huán",
+    "meaning": "to return sth; to revert"
+  },
+  "胸": {
+    "word": "心胸",
+    "pinyin": "xīn xiōng",
+    "meaning": "heart; mind"
+  },
+  "探": {
+    "word": "探索",
+    "pinyin": "tàn suǒ",
+    "meaning": "to explore; to probe"
+  },
+  "嫁": {
+    "word": "嫁妆",
+    "pinyin": "jià zhuang",
+    "meaning": "dowry"
+  },
+  "策": {
+    "word": "政策",
+    "pinyin": "zhèng cè",
+    "meaning": "policy"
+  },
+  "辈": {
+    "word": "长辈",
+    "pinyin": "zhǎng bèi",
+    "meaning": "one's elders; older generation"
+  },
+  "仪": {
+    "word": "仪式",
+    "pinyin": "yí shì",
+    "meaning": "ceremony"
+  },
+  "烂": {
+    "word": "腐烂",
+    "pinyin": "fǔ làn",
+    "meaning": "to rot; to putrefy"
+  },
+  "端": {
+    "word": "极端",
+    "pinyin": "jí duān",
+    "meaning": "extreme"
+  },
+  "狼": {
+    "word": "狼狈",
+    "pinyin": "láng bèi",
+    "meaning": "in a difficult situation"
+  },
+  "德": {
+    "word": "道德",
+    "pinyin": "dào dé",
+    "meaning": "virtue; morality"
+  },
+  "挖": {
+    "word": "挖苦",
+    "pinyin": "wā kǔ",
+    "meaning": "to speak sarcastically"
+  },
+  "兵": {
+    "word": "士兵",
+    "pinyin": "shì bīng",
+    "meaning": "soldier"
+  },
+  "侧": {
+    "word": "侧面",
+    "pinyin": "cè miàn",
+    "meaning": "lateral side; side"
+  },
+  "异": {
+    "word": "异常",
+    "pinyin": "yì cháng",
+    "meaning": "unusual; abnormal"
+  },
+  "粉": {
+    "word": "面粉",
+    "pinyin": "miàn fěn",
+    "meaning": "flour"
+  },
+  "胞": {
+    "word": "细胞",
+    "pinyin": "xì bāo",
+    "meaning": "cell"
+  },
+  "托": {
+    "word": "委托",
+    "pinyin": "wěi tuō",
+    "meaning": "to entrust; to trust"
+  },
+  "症": {
+    "word": "症状",
+    "pinyin": "zhèng zhuàng",
+    "meaning": "symptom"
+  },
+  "艘": {
+    "word": "艘",
+    "pinyin": "sōu",
+    "meaning": "classifier for ships"
+  },
+  "财": {
+    "word": "财产",
+    "pinyin": "cái chǎn",
+    "meaning": "property; assets"
+  },
+  "患": {
+    "word": "患者",
+    "pinyin": "huàn zhě",
+    "meaning": "patient; sufferer"
+  },
+  "贷": {
+    "word": "贷款",
+    "pinyin": "dài kuǎn",
+    "meaning": "a loan; to provide a loan"
+  },
+  "凌": {
+    "word": "凌晨",
+    "pinyin": "líng chén",
+    "meaning": "very early in the morning"
+  },
+  "汰": {
+    "word": "淘汰",
+    "pinyin": "táo tài",
+    "meaning": "to wash out; to cull"
+  },
+  "撒": {
+    "word": "撒谎",
+    "pinyin": "sā huǎng",
+    "meaning": "to tell lies"
+  },
+  "予": {
+    "word": "给予",
+    "pinyin": "jǐ yǔ",
+    "meaning": "to give; to accord"
+  },
+  "露": {
+    "word": "透露",
+    "pinyin": "tòu lù",
+    "meaning": "to leak out; to divulge"
+  },
+  "嘿": {
+    "word": "嘿嘿",
+    "pinyin": "hēi hēi",
+    "meaning": "he he; mischievous laughter"
+  },
+  "液": {
+    "word": "血液",
+    "pinyin": "xuè yè",
+    "meaning": "blood"
+  },
+  "埋": {
+    "word": "埋藏",
+    "pinyin": "mái cáng",
+    "meaning": "to bury; to hide by burying"
+  },
+  "野": {
+    "word": "野生",
+    "pinyin": "yě shēng",
+    "meaning": "wild; undomesticated"
+  },
+  "碍": {
+    "word": "障碍",
+    "pinyin": "zhàng ài",
+    "meaning": "barrier; obstruction"
+  },
+  "障": {
+    "word": "障碍",
+    "pinyin": "zhàng ài",
+    "meaning": "barrier; obstruction"
+  },
+  "闪": {
+    "word": "闪电",
+    "pinyin": "shǎn diàn",
+    "meaning": "lightning"
+  },
+  "晕": {
+    "word": "头晕",
+    "pinyin": "tóu yūn",
+    "meaning": "dizzy"
+  },
+  "孤": {
+    "word": "孤独",
+    "pinyin": "gū dú",
+    "meaning": "lonely; solitary"
+  },
+  "尴": {
+    "word": "尴尬",
+    "pinyin": "gān gà",
+    "meaning": "awkward; embarrassed"
+  },
+  "尬": {
+    "word": "尴尬",
+    "pinyin": "gān gà",
+    "meaning": "awkward; embarrassed"
+  },
+  "婴": {
+    "word": "婴儿",
+    "pinyin": "yīng ér",
+    "meaning": "infant; baby"
+  },
+  "瞧": {
+    "word": "瞧不起",
+    "pinyin": "qiáo bù qǐ",
+    "meaning": "to look down upon; to hold in contempt"
+  },
+  "涉": {
+    "word": "涉及",
+    "pinyin": "shè jí",
+    "meaning": "to involve; to touch upon"
+  },
+  "踩": {
+    "word": "踩踏",
+    "pinyin": "cǎi tà",
+    "meaning": "to trample on"
+  },
+  "宫": {
+    "word": "皇宫",
+    "pinyin": "huáng gōng",
+    "meaning": "imperial palace"
+  },
+  "氛": {
+    "word": "气氛",
+    "pinyin": "qì fēn",
+    "meaning": "atmosphere; mood"
+  },
+  "踪": {
+    "word": "跟踪",
+    "pinyin": "gēn zōng",
+    "meaning": "to follow sb's tracks; to tail"
+  },
+  "讶": {
+    "word": "惊讶",
+    "pinyin": "jīng yà",
+    "meaning": "amazed; astonished"
+  },
+  "核": {
+    "word": "核心",
+    "pinyin": "hé xīn",
+    "meaning": "core; nucleus"
+  },
+  "纯": {
+    "word": "单纯",
+    "pinyin": "dān chún",
+    "meaning": "simple; pure"
+  },
+  "孕": {
+    "word": "怀孕",
+    "pinyin": "huái yùn",
+    "meaning": "pregnant; to have conceived"
+  },
+  "撑": {
+    "word": "支撑",
+    "pinyin": "zhī chēng",
+    "meaning": "to prop up; to support"
+  },
+  "遭": {
+    "word": "遭到",
+    "pinyin": "zāo dào",
+    "meaning": "to suffer; to meet with"
+  },
+  "喷": {
+    "word": "喷泉",
+    "pinyin": "pēn quán",
+    "meaning": "fountain"
+  },
+  "监": {
+    "word": "监督",
+    "pinyin": "jiān dū",
+    "meaning": "to control; to supervise"
+  },
+  "肺": {
+    "word": "水肺",
+    "pinyin": "shuǐ fèi",
+    "meaning": "scuba"
+  },
+  "栋": {
+    "word": "栋梁",
+    "pinyin": "dòng liáng",
+    "meaning": "ridgepole; ridgepole and beams"
+  },
+  "督": {
+    "word": "监督",
+    "pinyin": "jiān dū",
+    "meaning": "to control; to supervise"
+  },
+  "惧": {
+    "word": "恐惧",
+    "pinyin": "kǒng jù",
+    "meaning": "to be frightened; fear"
+  },
+  "砍": {
+    "word": "砍刀",
+    "pinyin": "kǎn dāo",
+    "meaning": "machete"
+  },
+  "踏": {
+    "word": "践踏",
+    "pinyin": "jiàn tà",
+    "meaning": "to trample"
+  },
+  "夺": {
+    "word": "争夺",
+    "pinyin": "zhēng duó",
+    "meaning": "to fight over; to contest"
+  },
+  "扎": {
+    "word": "扎根",
+    "pinyin": "zhā gēn",
+    "meaning": "to take root"
+  },
+  "柔": {
+    "word": "温柔",
+    "pinyin": "wēn róu",
+    "meaning": "gentle and soft; tender"
+  },
+  "恶": {
+    "word": "恶劣",
+    "pinyin": "è liè",
+    "meaning": "vile; nasty"
+  },
+  "偿": {
+    "word": "补偿",
+    "pinyin": "bǔ cháng",
+    "meaning": "to compensate; to make up"
+  },
+  "抛": {
+    "word": "抛弃",
+    "pinyin": "pāo qì",
+    "meaning": "to abandon; to discard"
+  },
+  "脖": {
+    "word": "脖子",
+    "pinyin": "bó zi",
+    "meaning": "neck"
+  },
+  "寂": {
+    "word": "寂寞",
+    "pinyin": "jì mò",
+    "meaning": "lonely; lonesome"
+  },
+  "寞": {
+    "word": "寂寞",
+    "pinyin": "jì mò",
+    "meaning": "lonely; lonesome"
+  },
+  "王": {
+    "word": "国王",
+    "pinyin": "guó wáng",
+    "meaning": "king"
+  },
+  "华": {
+    "word": "才华",
+    "pinyin": "cái huá",
+    "meaning": "talent"
+  },
+  "豪": {
+    "word": "自豪",
+    "pinyin": "zì háo",
+    "meaning": "proud"
+  },
+  "井": {
+    "word": "水井",
+    "pinyin": "shuǐ jǐng",
+    "meaning": "well"
+  },
+  "粘": {
+    "word": "粘贴",
+    "pinyin": "zhān tiē",
+    "meaning": "to stick; to affix"
+  },
+  "钻": {
+    "word": "钻研",
+    "pinyin": "zuān yán",
+    "meaning": "to study meticulously; to delve into"
+  },
+  "誉": {
+    "word": "荣誉",
+    "pinyin": "róng yù",
+    "meaning": "honor; credit"
+  },
+  "幻": {
+    "word": "幻想",
+    "pinyin": "huàn xiǎng",
+    "meaning": "delusion; fantasy"
+  },
+  "悲": {
+    "word": "悲剧",
+    "pinyin": "bēi jù",
+    "meaning": "tragedy"
+  },
+  "夹": {
+    "word": "夹子",
+    "pinyin": "jiā zi",
+    "meaning": "clip; clamp"
+  },
+  "械": {
+    "word": "机械",
+    "pinyin": "jī xiè",
+    "meaning": "machine; machinery"
+  },
+  "瞬": {
+    "word": "瞬间",
+    "pinyin": "shùn jiān",
+    "meaning": "in an instant; in a flash"
+  },
+  "娶": {
+    "word": "嫁娶",
+    "pinyin": "jià qǔ",
+    "meaning": "marriage"
+  },
+  "潜": {
+    "word": "潜力",
+    "pinyin": "qián lì",
+    "meaning": "potential; capacity"
+  },
+  "拔": {
+    "word": "选拔",
+    "pinyin": "xuǎn bá",
+    "meaning": "to select the best"
+  },
+  "讯": {
+    "word": "通讯",
+    "pinyin": "tōng xùn",
+    "meaning": "communications; news story"
+  },
+  "尚": {
+    "word": "时尚",
+    "pinyin": "shí shàng",
+    "meaning": "fashion; fad"
+  },
+  "隐": {
+    "word": "隐藏",
+    "pinyin": "yǐn cáng",
+    "meaning": "to hide; to conceal"
+  },
+  "狠": {
+    "word": "狠心",
+    "pinyin": "hěn xīn",
+    "meaning": "callous; heartless"
+  },
+  "蹲": {
+    "word": "深蹲",
+    "pinyin": "shēn dūn",
+    "meaning": "squat"
+  },
+  "牵": {
+    "word": "牵挂",
+    "pinyin": "qiān guà",
+    "meaning": "to worry about; to be concerned about"
+  },
+  "谐": {
+    "word": "和谐",
+    "pinyin": "hé xié",
+    "meaning": "harmonious; harmony"
+  },
+  "呈": {
+    "word": "呈现",
+    "pinyin": "chéng xiàn",
+    "meaning": "to appear; to emerge"
+  },
+  "戒": {
+    "word": "戒指",
+    "pinyin": "jiè zhi",
+    "meaning": "ring"
+  },
+  "摩": {
+    "word": "按摩",
+    "pinyin": "àn mó",
+    "meaning": "massage; to massage"
+  },
+  "惑": {
+    "word": "疑惑",
+    "pinyin": "yí huò",
+    "meaning": "to doubt; to distrust"
+  },
+  "倾": {
+    "word": "倾向",
+    "pinyin": "qīng xiàng",
+    "meaning": "trend; tendency"
+  },
+  "趁": {
+    "word": "趁机",
+    "pinyin": "chèn jī",
+    "meaning": "to seize an opportunity"
+  },
+  "抗": {
+    "word": "对抗",
+    "pinyin": "duì kàng",
+    "meaning": "to withstand; to resist"
+  },
+  "灭": {
+    "word": "消灭",
+    "pinyin": "xiāo miè",
+    "meaning": "to put an end to; to annihilate"
+  },
+  "秩": {
+    "word": "秩序",
+    "pinyin": "zhì xù",
+    "meaning": "order; social order"
+  },
+  "援": {
+    "word": "救援",
+    "pinyin": "jiù yuán",
+    "meaning": "to save; to support"
+  },
+  "兼": {
+    "word": "兼职",
+    "pinyin": "jiān zhí",
+    "meaning": "to hold concurrent posts; concurrent job"
+  },
+  "娃": {
+    "word": "娃娃",
+    "pinyin": "wá wa",
+    "meaning": "baby; small child"
+  },
+  "欺": {
+    "word": "欺骗",
+    "pinyin": "qī piàn",
+    "meaning": "to deceive; to cheat"
+  },
+  "贸": {
+    "word": "贸易",
+    "pinyin": "mào yì",
+    "meaning": "trade"
+  },
+  "攻": {
+    "word": "攻击",
+    "pinyin": "gōng jī",
+    "meaning": "to attack; to accuse"
+  },
+  "痕": {
+    "word": "痕迹",
+    "pinyin": "hén jì",
+    "meaning": "vestige; mark"
+  },
+  "晰": {
+    "word": "清晰",
+    "pinyin": "qīng xī",
+    "meaning": "clear; distinct"
+  },
+  "循": {
+    "word": "循环",
+    "pinyin": "xún huán",
+    "meaning": "to cycle; to circulate"
+  },
+  "鉴": {
+    "word": "鉴定",
+    "pinyin": "jiàn dìng",
+    "meaning": "to appraise; to identify"
+  },
+  "铺": {
+    "word": "铺路",
+    "pinyin": "pū lù",
+    "meaning": "to pave; to lay a road"
+  },
+  "泥": {
+    "word": "水泥",
+    "pinyin": "shuǐ ní",
+    "meaning": "cement"
+  },
+  "欲": {
+    "word": "欲望",
+    "pinyin": "yù wàng",
+    "meaning": "desire; longing"
+  },
+  "跌": {
+    "word": "下跌",
+    "pinyin": "xià diē",
+    "meaning": "to fall; to tumble"
+  },
+  "妙": {
+    "word": "巧妙",
+    "pinyin": "qiǎo miào",
+    "meaning": "ingenious; clever"
+  },
+  "狮": {
+    "word": "狮子",
+    "pinyin": "shī zi",
+    "meaning": "lion"
+  },
+  "祖": {
+    "word": "祖国",
+    "pinyin": "zǔ guó",
+    "meaning": "motherland"
+  },
+  "惩": {
+    "word": "惩罚",
+    "pinyin": "chéng fá",
+    "meaning": "penalty; punishment"
+  },
+  "寸": {
+    "word": "尺寸",
+    "pinyin": "chǐ cun",
+    "meaning": "size; dimensions"
+  },
+  "抵": {
+    "word": "抵抗",
+    "pinyin": "dǐ kàng",
+    "meaning": "to resist; resistance"
+  },
+  "妆": {
+    "word": "化妆",
+    "pinyin": "huà zhuāng",
+    "meaning": "to put on makeup"
+  },
+  "奏": {
+    "word": "节奏",
+    "pinyin": "jié zòu",
+    "meaning": "rhythm; tempo"
+  },
+  "肿": {
+    "word": "肿瘤",
+    "pinyin": "zhǒng liú",
+    "meaning": "tumor"
+  },
+  "径": {
+    "word": "途径",
+    "pinyin": "tú jìng",
+    "meaning": "way; means"
+  },
+  "轨": {
+    "word": "轨道",
+    "pinyin": "guǐ dào",
+    "meaning": "track; orbit"
+  },
+  "肩": {
+    "word": "肩膀",
+    "pinyin": "jiān bǎng",
+    "meaning": "shoulder"
+  },
+  "弥": {
+    "word": "弥补",
+    "pinyin": "mí bǔ",
+    "meaning": "to complement"
+  },
+  "残": {
+    "word": "残疾",
+    "pinyin": "cán jí",
+    "meaning": "disabled; handicapped"
+  },
+  "扑": {
+    "word": "扑克",
+    "pinyin": "pū kè",
+    "meaning": "poker; playing cards"
+  },
+  "肝": {
+    "word": "肝脏",
+    "pinyin": "gān zàng",
+    "meaning": "liver"
+  },
+  "酱": {
+    "word": "酱油",
+    "pinyin": "jiàng yóu",
+    "meaning": "soy sauce"
+  },
+  "迫": {
+    "word": "强迫",
+    "pinyin": "qiǎng pò",
+    "meaning": "to compel; to force"
+  },
+  "浮": {
+    "word": "浮现",
+    "pinyin": "fú xiàn",
+    "meaning": "to appear before one's eyes"
+  },
+  "仓": {
+    "word": "仓库",
+    "pinyin": "cāng kù",
+    "meaning": "depot; storehouse"
+  },
+  "岗": {
+    "word": "岗位",
+    "pinyin": "gǎng wèi",
+    "meaning": "a post; a job"
+  },
+  "洁": {
+    "word": "清洁",
+    "pinyin": "qīng jié",
+    "meaning": "clean; to clean"
+  },
+  "烫": {
+    "word": "烫发",
+    "pinyin": "tàng fà",
+    "meaning": "perm"
+  },
+  "蜜": {
+    "word": "蜜蜂",
+    "pinyin": "mì fēng",
+    "meaning": "bee; honeybee"
+  },
+  "闯": {
+    "word": "闯进",
+    "pinyin": "chuǎng jìn",
+    "meaning": "to burst in"
+  },
+  "疫": {
+    "word": "免疫",
+    "pinyin": "miǎn yì",
+    "meaning": "immunity"
+  },
+  "骨": {
+    "word": "骨头",
+    "pinyin": "gǔ tou",
+    "meaning": "bone; moral character"
+  },
+  "割": {
+    "word": "切割",
+    "pinyin": "qiē gē",
+    "meaning": "to cut"
+  },
+  "吊": {
+    "word": "吊销",
+    "pinyin": "diào xiāo",
+    "meaning": "to suspend; to revoke"
+  },
+  "臂": {
+    "word": "手臂",
+    "pinyin": "shǒu bì",
+    "meaning": "arm; helper"
+  },
+  "携": {
+    "word": "携带",
+    "pinyin": "xié dài",
+    "meaning": "to carry; to support"
+  },
+  "粒": {
+    "word": "颗粒",
+    "pinyin": "kē lì",
+    "meaning": "kernel; granule"
+  },
+  "逗": {
+    "word": "逗号",
+    "pinyin": "dòu hào",
+    "meaning": "comma"
+  },
+  "飘": {
+    "word": "飘扬",
+    "pinyin": "piāo yáng",
+    "meaning": "to wave; to flutter"
+  },
+  "添": {
+    "word": "添加",
+    "pinyin": "tiān jiā",
+    "meaning": "to add; to increase"
+  },
+  "履": {
+    "word": "履行",
+    "pinyin": "lǚ xíng",
+    "meaning": "to fulfill; to carry out"
+  },
+  "罐": {
+    "word": "罐头",
+    "pinyin": "guàn tou",
+    "meaning": "tin; can"
+  },
+  "铜": {
+    "word": "铜牌",
+    "pinyin": "tóng pái",
+    "meaning": "bronze medal"
+  },
+  "尖": {
+    "word": "顶尖",
+    "pinyin": "dǐng jiān",
+    "meaning": "peak; apex"
+  },
+  "箭": {
+    "word": "火箭",
+    "pinyin": "huǒ jiàn",
+    "meaning": "rocket"
+  },
+  "扭": {
+    "word": "扭曲",
+    "pinyin": "niǔ qū",
+    "meaning": "to twist; to warp"
+  },
+  "跃": {
+    "word": "活跃",
+    "pinyin": "huó yuè",
+    "meaning": "active; lively"
+  },
+  "焦": {
+    "word": "焦点",
+    "pinyin": "jiāo diǎn",
+    "meaning": "focal point; focus"
+  },
+  "诞": {
+    "word": "诞生",
+    "pinyin": "dàn shēng",
+    "meaning": "to be born"
+  },
+  "串": {
+    "word": "串门",
+    "pinyin": "chuàn mén",
+    "meaning": "to call on sb; to drop in"
+  },
+  "横": {
+    "word": "横向",
+    "pinyin": "héng xiàng",
+    "meaning": "horizontal; orthogonal"
+  },
+  "帝": {
+    "word": "皇帝",
+    "pinyin": "huáng dì",
+    "meaning": "emperor"
+  },
+  "筹": {
+    "word": "筹备",
+    "pinyin": "chóu bèi",
+    "meaning": "preparations; to get ready for sth"
+  },
+  "掏": {
+    "word": "掏钱",
+    "pinyin": "tāo qián",
+    "meaning": "to pay; to spend money"
+  },
+  "抑": {
+    "word": "抑制",
+    "pinyin": "yì zhì",
+    "meaning": "to inhibit; to keep down"
+  },
+  "略": {
+    "word": "策略",
+    "pinyin": "cè lu:è",
+    "meaning": "strategy; tactics"
+  },
+  "撤": {
+    "word": "撤销",
+    "pinyin": "chè xiāo",
+    "meaning": "to repeal; to revoke"
+  },
+  "皇": {
+    "word": "皇帝",
+    "pinyin": "huáng dì",
+    "meaning": "emperor"
+  },
+  "宅": {
+    "word": "住宅",
+    "pinyin": "zhù zhái",
+    "meaning": "residence; dwelling"
+  },
+  "丧": {
+    "word": "丧失",
+    "pinyin": "sàng shī",
+    "meaning": "to lose; to forfeit"
+  },
+  "旋": {
+    "word": "旋转",
+    "pinyin": "xuán zhuǎn",
+    "meaning": "to rotate; to revolve"
+  },
+  "吞": {
+    "word": "吞咽",
+    "pinyin": "tūn yàn",
+    "meaning": "to swallow; to gulp"
+  },
+  "壁": {
+    "word": "隔壁",
+    "pinyin": "gé bì",
+    "meaning": "next door; neighbor"
+  },
+  "歪": {
+    "word": "歪曲",
+    "pinyin": "wāi qū",
+    "meaning": "to distort; to misrepresent"
+  },
+  "跪": {
+    "word": "跪下",
+    "pinyin": "guì xia",
+    "meaning": "to kneel down"
+  },
+  "菌": {
+    "word": "细菌",
+    "pinyin": "xì jūn",
+    "meaning": "bacterium; germ"
+  },
+  "棉": {
+    "word": "棉花",
+    "pinyin": "mián hua",
+    "meaning": "cotton"
+  },
+  "潮": {
+    "word": "潮流",
+    "pinyin": "cháo liú",
+    "meaning": "tide; current"
+  },
+  "矩": {
+    "word": "规矩",
+    "pinyin": "guī ju",
+    "meaning": "lit. compass and set square"
+  },
+  "拜": {
+    "word": "崇拜",
+    "pinyin": "chóng bài",
+    "meaning": "to worship; adoration"
+  },
+  "崇": {
+    "word": "崇拜",
+    "pinyin": "chóng bài",
+    "meaning": "to worship; adoration"
+  },
+  "脂": {
+    "word": "脂肪",
+    "pinyin": "zhī fáng",
+    "meaning": "fat"
+  },
+  "肪": {
+    "word": "脂肪",
+    "pinyin": "zhī fáng",
+    "meaning": "fat"
+  },
+  "覆": {
+    "word": "覆盖",
+    "pinyin": "fù gài",
+    "meaning": "to cover"
+  },
+  "渠": {
+    "word": "渠道",
+    "pinyin": "qú dào",
+    "meaning": "irrigation ditch; channel"
+  },
+  "睁": {
+    "word": "睁开",
+    "pinyin": "zhēng kāi",
+    "meaning": "to open"
+  },
+  "赋": {
+    "word": "赋予",
+    "pinyin": "fù yǔ",
+    "meaning": "to assign; to entrust"
+  },
+  "纠": {
+    "word": "纠正",
+    "pinyin": "jiū zhèng",
+    "meaning": "to correct; to make right"
+  },
+  "拦": {
+    "word": "阻拦",
+    "pinyin": "zǔ lán",
+    "meaning": "to stop; to obstruct"
+  },
+  "奉": {
+    "word": "奉献",
+    "pinyin": "fèng xiàn",
+    "meaning": "to offer respectfully; to consecrate"
+  },
+  "廊": {
+    "word": "走廊",
+    "pinyin": "zǒu láng",
+    "meaning": "corridor; aisle"
+  },
+  "珠": {
+    "word": "珠宝",
+    "pinyin": "zhū bǎo",
+    "meaning": "pearls; jewels"
+  },
+  "赖": {
+    "word": "依赖",
+    "pinyin": "yī lài",
+    "meaning": "to depend on; to be dependent on"
+  },
+  "奔": {
+    "word": "奔跑",
+    "pinyin": "bēn pǎo",
+    "meaning": "to run"
+  },
+  "截": {
+    "word": "截止",
+    "pinyin": "jié zhǐ",
+    "meaning": "to close; to stop"
+  },
+  "愁": {
+    "word": "发愁",
+    "pinyin": "fā chóu",
+    "meaning": "to worry; to fret"
+  },
+  "披": {
+    "word": "披露",
+    "pinyin": "pī lù",
+    "meaning": "to reveal; to publish"
+  },
+  "迈": {
+    "word": "年迈",
+    "pinyin": "nián mài",
+    "meaning": "old; aged"
+  },
+  "忧": {
+    "word": "担忧",
+    "pinyin": "dān yōu",
+    "meaning": "to worry; to be concerned"
+  },
+  "嫌": {
+    "word": "涉嫌",
+    "pinyin": "shè xián",
+    "meaning": "to be a suspect; to be suspected of"
+  },
+  "牢": {
+    "word": "牢牢",
+    "pinyin": "láo láo",
+    "meaning": "firmly; safely"
+  },
+  "肠": {
+    "word": "香肠",
+    "pinyin": "xiāng cháng",
+    "meaning": "sausage"
+  },
+  "壮": {
+    "word": "强壮",
+    "pinyin": "qiáng zhuàng",
+    "meaning": "strong; sturdy"
+  },
+  "审": {
+    "word": "审美",
+    "pinyin": "shěn měi",
+    "meaning": "esthetics; appreciating the arts"
+  },
+  "嘲": {
+    "word": "嘲笑",
+    "pinyin": "cháo xiào",
+    "meaning": "to jeer at; to deride"
+  },
+  "贫": {
+    "word": "贫困",
+    "pinyin": "pín kùn",
+    "meaning": "impoverished; poverty"
+  },
+  "遥": {
+    "word": "遥远",
+    "pinyin": "yáo yuǎn",
+    "meaning": "distant; remote"
+  },
+  "捧": {
+    "word": "捧场",
+    "pinyin": "pěng chǎng",
+    "meaning": "to cheer on; to root for sb"
+  },
+  "吉": {
+    "word": "吉祥",
+    "pinyin": "jí xiáng",
+    "meaning": "lucky; auspicious"
+  },
+  "渡": {
+    "word": "过渡",
+    "pinyin": "guò dù",
+    "meaning": "to cross over; transition"
+  },
+  "勉": {
+    "word": "勉强",
+    "pinyin": "miǎn qiǎng",
+    "meaning": "to do with difficulty"
+  },
+  "砖": {
+    "word": "砖瓦",
+    "pinyin": "zhuān wǎ",
+    "meaning": "tiles and bricks"
+  },
+  "捉": {
+    "word": "捕捉",
+    "pinyin": "bǔ zhuō",
+    "meaning": "to catch; to seize"
+  },
+  "筒": {
+    "word": "话筒",
+    "pinyin": "huà tǒng",
+    "meaning": "microphone; receiver"
+  },
+  "额": {
+    "word": "金额",
+    "pinyin": "jīn é",
+    "meaning": "sum of money; monetary value"
+  },
+  "劣": {
+    "word": "恶劣",
+    "pinyin": "è liè",
+    "meaning": "vile; nasty"
+  },
+  "陷": {
+    "word": "陷入",
+    "pinyin": "xiàn rù",
+    "meaning": "to sink into; to get caught up in"
+  },
+  "罕": {
+    "word": "罕见",
+    "pinyin": "hǎn jiàn",
+    "meaning": "rare; rarely seen"
+  },
+  "恰": {
+    "word": "恰恰",
+    "pinyin": "qià qià",
+    "meaning": "exactly; just"
+  },
+  "庄": {
+    "word": "村庄",
+    "pinyin": "cūn zhuāng",
+    "meaning": "village; hamlet"
+  },
+  "链": {
+    "word": "项链",
+    "pinyin": "xiàng liàn",
+    "meaning": "necklace"
+  },
+  "杰": {
+    "word": "杰出",
+    "pinyin": "jié chū",
+    "meaning": "outstanding; distinguished"
+  },
+  "抄": {
+    "word": "抄写",
+    "pinyin": "chāo xiě",
+    "meaning": "to copy; to transcribe"
+  },
+  "棍": {
+    "word": "棍子",
+    "pinyin": "gùn zi",
+    "meaning": "stick; rod"
+  },
+  "佩": {
+    "word": "佩服",
+    "pinyin": "pèi fú",
+    "meaning": "to admire"
+  },
+  "妨": {
+    "word": "妨碍",
+    "pinyin": "fáng ài",
+    "meaning": "to hinder; to obstruct"
+  },
+  "凡": {
+    "word": "平凡",
+    "pinyin": "píng fán",
+    "meaning": "commonplace; ordinary"
+  },
+  "盼": {
+    "word": "盼望",
+    "pinyin": "pàn wàng",
+    "meaning": "to hope for; to look forward to"
+  },
+  "蜂": {
+    "word": "蜜蜂",
+    "pinyin": "mì fēng",
+    "meaning": "bee; honeybee"
+  },
+  "庞": {
+    "word": "庞大",
+    "pinyin": "páng dà",
+    "meaning": "huge; enormous"
+  },
+  "储": {
+    "word": "储存",
+    "pinyin": "chǔ cún",
+    "meaning": "stockpile; to store"
+  },
+  "券": {
+    "word": "债券",
+    "pinyin": "zhài quàn",
+    "meaning": "bond; debenture"
+  },
+  "盲": {
+    "word": "盲人",
+    "pinyin": "máng rén",
+    "meaning": "blind person"
+  },
+  "宴": {
+    "word": "宴会",
+    "pinyin": "yàn huì",
+    "meaning": "banquet; feast"
+  },
+  "岸": {
+    "word": "海岸",
+    "pinyin": "hǎi àn",
+    "meaning": "coastal; seacoast"
+  },
+  "浴": {
+    "word": "浴室",
+    "pinyin": "yù shì",
+    "meaning": "bathroom"
+  },
+  "榜": {
+    "word": "榜样",
+    "pinyin": "bǎng yàng",
+    "meaning": "example; model"
+  },
+  "刹": {
+    "word": "刹车",
+    "pinyin": "shā chē",
+    "meaning": "to brake; to stop"
+  },
+  "歇": {
+    "word": "歇宿",
+    "pinyin": "xiē sù",
+    "meaning": "to lodge; to stay"
+  },
+  "粥": {
+    "word": "一锅粥",
+    "pinyin": "yī guō zhōu",
+    "meaning": "a pot of porridge; a complete mess"
+  },
+  "盛": {
+    "word": "盛大",
+    "pinyin": "shèng dà",
+    "meaning": "grand; majestic"
+  },
+  "枕": {
+    "word": "枕头",
+    "pinyin": "zhěn tou",
+    "meaning": "pillow"
+  },
+  "拐": {
+    "word": "拐弯",
+    "pinyin": "guǎi wān",
+    "meaning": "to go round a curve; to turn a corner"
+  },
+  "栏": {
+    "word": "专栏",
+    "pinyin": "zhuān lán",
+    "meaning": "special column"
+  },
+  "腔": {
+    "word": "口腔",
+    "pinyin": "kǒu qiāng",
+    "meaning": "oral cavity"
+  },
+  "贯": {
+    "word": "一贯",
+    "pinyin": "yī guàn",
+    "meaning": "consistent; constant"
+  },
+  "辅": {
+    "word": "辅助",
+    "pinyin": "fǔ zhù",
+    "meaning": "to assist; to aid"
+  },
+  "痒": {
+    "word": "手痒",
+    "pinyin": "shǒu yǎng",
+    "meaning": "to itch"
+  },
+  "崭": {
+    "word": "崭新",
+    "pinyin": "zhǎn xīn",
+    "meaning": "brand new"
+  },
+  "峰": {
+    "word": "高峰",
+    "pinyin": "gāo fēng",
+    "meaning": "peak; summit"
+  },
+  "耗": {
+    "word": "消耗",
+    "pinyin": "xiāo hào",
+    "meaning": "to use up; to consume"
+  },
+  "疲": {
+    "word": "疲劳",
+    "pinyin": "pí láo",
+    "meaning": "fatigue; wearily"
+  },
+  "涌": {
+    "word": "涌现",
+    "pinyin": "yǒng xiàn",
+    "meaning": "to emerge in large numbers; to spring up"
+  },
+  "耽": {
+    "word": "耽误",
+    "pinyin": "dān wu",
+    "meaning": "to delay; to hold up"
+  },
+  "淋": {
+    "word": "淋巴",
+    "pinyin": "lín bā",
+    "meaning": "lymph"
+  },
+  "虹": {
+    "word": "彩虹",
+    "pinyin": "cǎi hóng",
+    "meaning": "rainbow"
+  },
+  "胶": {
+    "word": "胶带",
+    "pinyin": "jiāo dài",
+    "meaning": "adhesive tape; magnetic tape"
+  },
+  "枝": {
+    "word": "树枝",
+    "pinyin": "shù zhī",
+    "meaning": "branch; twig"
+  },
+  "旗": {
+    "word": "国旗",
+    "pinyin": "guó qí",
+    "meaning": "flag"
+  },
+  "劲": {
+    "word": "使劲",
+    "pinyin": "shǐ jìn",
+    "meaning": "to exert all one's strength"
+  },
+  "薪": {
+    "word": "薪水",
+    "pinyin": "xīn shuǐ",
+    "meaning": "salary; wage"
+  },
+  "刊": {
+    "word": "报刊",
+    "pinyin": "bào kān",
+    "meaning": "newspapers and periodicals; the press"
+  },
+  "昂": {
+    "word": "昂贵",
+    "pinyin": "áng guì",
+    "meaning": "expensive; costly"
+  },
+  "壶": {
+    "word": "水壶",
+    "pinyin": "shuǐ hú",
+    "meaning": "kettle; canteen"
+  },
+  "垂": {
+    "word": "垂直",
+    "pinyin": "chuí zhí",
+    "meaning": "perpendicular; vertical"
+  },
+  "骤": {
+    "word": "步骤",
+    "pinyin": "bù zhòu",
+    "meaning": "procedure; step"
+  },
+  "洪": {
+    "word": "洪水",
+    "pinyin": "hóng shuǐ",
+    "meaning": "deluge; flood"
+  },
+  "醋": {
+    "word": "醋劲",
+    "pinyin": "cù jìn",
+    "meaning": "jealousy"
+  },
+  "夸": {
+    "word": "夸张",
+    "pinyin": "kuā zhāng",
+    "meaning": "to exaggerate; overstated"
+  },
+  "燥": {
+    "word": "干燥",
+    "pinyin": "gān zào",
+    "meaning": "to dry; desiccation"
+  },
+  "嗓": {
+    "word": "嗓子",
+    "pinyin": "sǎng zi",
+    "meaning": "throat; voice"
+  },
+  "徒": {
+    "word": "徒弟",
+    "pinyin": "tú dì",
+    "meaning": "apprentice; disciple"
+  },
+  "坡": {
+    "word": "山坡",
+    "pinyin": "shān pō",
+    "meaning": "hillside"
+  },
+  "融": {
+    "word": "金融",
+    "pinyin": "jīn róng",
+    "meaning": "banking; finance"
+  },
+  "煤": {
+    "word": "煤气",
+    "pinyin": "méi qì",
+    "meaning": "coal gas; gas"
+  },
+  "淘": {
+    "word": "淘汰",
+    "pinyin": "táo tài",
+    "meaning": "to wash out; to cull"
+  },
+  "仗": {
+    "word": "打仗",
+    "pinyin": "dǎ zhàng",
+    "meaning": "to fight a battle; to go to war"
+  },
+  "钓": {
+    "word": "钓鱼",
+    "pinyin": "diào yú",
+    "meaning": "to fish; to dupe"
+  },
+  "捕": {
+    "word": "捕捉",
+    "pinyin": "bǔ zhuō",
+    "meaning": "to catch; to seize"
+  },
+  "臣": {
+    "word": "大臣",
+    "pinyin": "dà chén",
+    "meaning": "chancellor; cabinet minister"
+  },
+  "馈": {
+    "word": "反馈",
+    "pinyin": "fǎn kuì",
+    "meaning": "to send back information; feedback"
+  },
+  "挫": {
+    "word": "挫折",
+    "pinyin": "cuò zhé",
+    "meaning": "setback; reverse"
+  },
+  "蓄": {
+    "word": "储蓄",
+    "pinyin": "chǔ xù",
+    "meaning": "to deposit money; to save"
+  },
+  "涵": {
+    "word": "内涵",
+    "pinyin": "nèi hán",
+    "meaning": "meaningful content; implication"
+  },
+  "灾": {
+    "word": "火灾",
+    "pinyin": "huǒ zāi",
+    "meaning": "serious fire"
+  },
+  "麦": {
+    "word": "小麦",
+    "pinyin": "xiǎo mài",
+    "meaning": "wheat"
+  },
+  "氧": {
+    "word": "氧气",
+    "pinyin": "yǎng qì",
+    "meaning": "oxygen"
+  },
+  "裕": {
+    "word": "富裕",
+    "pinyin": "fù yù",
+    "meaning": "prosperous; well-to-do"
+  },
+  "脆": {
+    "word": "干脆",
+    "pinyin": "gān cuì",
+    "meaning": "candid; direct and to the point"
+  },
+  "株": {
+    "word": "植株",
+    "pinyin": "zhí zhū",
+    "meaning": "plant"
+  },
+  "鲨": {
+    "word": "鲨鱼",
+    "pinyin": "shā yú",
+    "meaning": "shark"
+  },
+  "壤": {
+    "word": "土壤",
+    "pinyin": "tǔ rǎng",
+    "meaning": "soil"
+  },
+  "眉": {
+    "word": "眉毛",
+    "pinyin": "méi mao",
+    "meaning": "eyebrow"
+  },
+  "殖": {
+    "word": "繁殖",
+    "pinyin": "fán zhí",
+    "meaning": "to breed; to reproduce"
+  },
+  "饥": {
+    "word": "饥饿",
+    "pinyin": "jī è",
+    "meaning": "hunger; starvation"
+  },
+  "竖": {
+    "word": "竖琴",
+    "pinyin": "shù qín",
+    "meaning": "harp"
+  },
+  "帆": {
+    "word": "帆船",
+    "pinyin": "fān chuán",
+    "meaning": "sailboat"
+  },
+  "畅": {
+    "word": "畅销",
+    "pinyin": "chàng xiāo",
+    "meaning": "to sell well; bestselling"
+  },
+  "诸": {
+    "word": "诸多",
+    "pinyin": "zhū duō",
+    "meaning": "a good deal, a lot of"
+  },
+  "匆": {
+    "word": "匆匆",
+    "pinyin": "cōng cōng",
+    "meaning": "hurriedly"
+  },
+  "绘": {
+    "word": "描绘",
+    "pinyin": "miáo huì",
+    "meaning": "to describe; to portray"
+  },
+  "舅": {
+    "word": "舅舅",
+    "pinyin": "jiù jiu",
+    "meaning": "mother's brother; maternal uncle"
+  },
+  "棕": {
+    "word": "棕色",
+    "pinyin": "zōng sè",
+    "meaning": "brown"
+  },
+  "衰": {
+    "word": "衰老",
+    "pinyin": "shuāi lǎo",
+    "meaning": "to age; to deteriorate with age"
+  },
+  "梁": {
+    "word": "桥梁",
+    "pinyin": "qiáo liáng",
+    "meaning": "bridge"
+  },
+  "谦": {
+    "word": "谦虚",
+    "pinyin": "qiān xū",
+    "meaning": "modest; self-effacing"
+  },
+  "巩": {
+    "word": "巩固",
+    "pinyin": "gǒng gù",
+    "meaning": "to consolidate; consolidation"
+  },
+  "阔": {
+    "word": "广阔",
+    "pinyin": "guǎng kuò",
+    "meaning": "wide; vast"
+  },
+  "叙": {
+    "word": "叙述",
+    "pinyin": "xù shù",
+    "meaning": "to relate; to tell or talk about"
+  },
+  "顽": {
+    "word": "顽强",
+    "pinyin": "wán qiáng",
+    "meaning": "tenacious; hard to defeat"
+  },
+  "笼": {
+    "word": "灯笼",
+    "pinyin": "dēng lóng",
+    "meaning": "lantern"
+  },
+  "尘": {
+    "word": "灰尘",
+    "pinyin": "huī chén",
+    "meaning": "dust"
+  },
+  "纳": {
+    "word": "采纳",
+    "pinyin": "cǎi nà",
+    "meaning": "to accept; to adopt"
+  },
+  "拟": {
+    "word": "模拟",
+    "pinyin": "mó nǐ",
+    "meaning": "imitation; to simulate"
+  },
+  "瓷": {
+    "word": "瓷器",
+    "pinyin": "cí qì",
+    "meaning": "chinaware; porcelain"
+  },
+  "屈": {
+    "word": "屈服",
+    "pinyin": "qū fú",
+    "meaning": "to surrender; to succumb"
+  },
+  "寿": {
+    "word": "寿命",
+    "pinyin": "shòu mìng",
+    "meaning": "life span; life expectancy"
+  },
+  "颖": {
+    "word": "新颖",
+    "pinyin": "xīn yǐng",
+    "meaning": "lit. new bud; fig. new and original"
+  },
+  "捷": {
+    "word": "快捷",
+    "pinyin": "kuài jié",
+    "meaning": "quick; fast"
+  },
+  "仰": {
+    "word": "信仰",
+    "pinyin": "xìn yǎng",
+    "meaning": "to believe in; firm belief"
+  },
+  "亚": {
+    "word": "亚军",
+    "pinyin": "yà jūn",
+    "meaning": "second place; runner-up"
+  },
+  "菊": {
+    "word": "菊花",
+    "pinyin": "jú huā",
+    "meaning": "chrysanthemum; anus"
+  },
+  "匀": {
+    "word": "均匀",
+    "pinyin": "jūn yún",
+    "meaning": "even; well-distributed"
+  },
+  "柴": {
+    "word": "火柴",
+    "pinyin": "huǒ chái",
+    "meaning": "match"
+  },
+  "祥": {
+    "word": "吉祥",
+    "pinyin": "jí xiáng",
+    "meaning": "lucky; auspicious"
+  },
+  "朗": {
+    "word": "晴朗",
+    "pinyin": "qíng lǎng",
+    "meaning": "sunny and cloudless"
+  },
+  "枯": {
+    "word": "枯燥",
+    "pinyin": "kū zào",
+    "meaning": "dry and dull; uninteresting"
+  },
+  "淹": {
+    "word": "淹没",
+    "pinyin": "yān mò",
+    "meaning": "to submerge; to drown"
+  },
+  "媳": {
+    "word": "媳妇",
+    "pinyin": "xí fù",
+    "meaning": "daughter-in-law; wife"
+  },
+  "稿": {
+    "word": "稿子",
+    "pinyin": "gǎo zi",
+    "meaning": "draft of a document; script"
+  },
+  "碳": {
+    "word": "低碳",
+    "pinyin": "dī tàn",
+    "meaning": "low-carbon; low-carb"
+  },
+  "宏": {
+    "word": "宏大",
+    "pinyin": "hóng dà",
+    "meaning": "great; grand"
+  },
+  "噪": {
+    "word": "噪声",
+    "pinyin": "zào shēng",
+    "meaning": "noise"
+  },
+  "旱": {
+    "word": "干旱",
+    "pinyin": "gān hàn",
+    "meaning": "drought; arid"
+  },
+  "晾": {
+    "word": "晾晒",
+    "pinyin": "liàng shài",
+    "meaning": "to sun-dry"
+  },
+  "炎": {
+    "word": "炎症",
+    "pinyin": "yán zhèng",
+    "meaning": "inflammation"
+  },
+  "艳": {
+    "word": "鲜艳",
+    "pinyin": "xiān yàn",
+    "meaning": "bright-colored; gaily-colored"
+  },
+  "稼": {
+    "word": "庄稼",
+    "pinyin": "zhuāng jia",
+    "meaning": "farm crop"
+  },
+  "棋": {
+    "word": "象棋",
+    "pinyin": "xiàng qí",
+    "meaning": "Chinese chess"
+  },
+  "旬": {
+    "word": "中旬",
+    "pinyin": "zhōng xún",
+    "meaning": "middle third of a month"
+  },
+  "筛": {
+    "word": "筛选",
+    "pinyin": "shāi xuǎn",
+    "meaning": "to filter"
+  },
+  "稻": {
+    "word": "水稻",
+    "pinyin": "shuǐ dào",
+    "meaning": "rice; paddy"
+  },
+  "朴": {
+    "word": "朴素",
+    "pinyin": "pǔ sù",
+    "meaning": "plain and simple; unadorned"
+  },
+  "坛": {
+    "word": "论坛",
+    "pinyin": "lùn tán",
+    "meaning": "forum"
+  },
+  "颈": {
+    "word": "颈椎",
+    "pinyin": "jǐng zhuī",
+    "meaning": "cervical vertebra"
+  },
+  "椎": {
+    "word": "颈椎",
+    "pinyin": "jǐng zhuī",
+    "meaning": "cervical vertebra"
+  },
+  "梅": {
+    "word": "梅花",
+    "pinyin": "méi huā",
+    "meaning": "plum blossom; clubs ♣"
+  },
+  "薯": {
+    "word": "薯片",
+    "pinyin": "shǔ piàn",
+    "meaning": "fried potato chips"
+  },
+  "粽": {
+    "word": "粽子",
+    "pinyin": "zòng zi",
+    "meaning": "glutinous rice and choice of filling"
+  },
+  "沃": {
+    "word": "肥沃",
+    "pinyin": "féi wò",
+    "meaning": "fertile"
+  },
+  "绒": {
+    "word": "羽绒服",
+    "pinyin": "yǔ róng fú",
+    "meaning": "down-filled garment"
+  },
+  "唐": {
+    "word": "唐朝",
+    "pinyin": "táng cháo",
+    "meaning": "Tang dynasty"
   }
 }

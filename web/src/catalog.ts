@@ -2,6 +2,7 @@ import { CHARACTERS, LEVELS, type Character } from './characters'
 import { WORDS, wordTags } from './words'
 import characterMetadata from './character-tags.json'
 import { toneFor } from './tones'
+import { RECORDED } from './audio'
 import type { WordExample } from './examples'
 import type { CharacterTotals, Progress } from './progress'
 import type { ReviewState } from './review'
@@ -24,7 +25,7 @@ export const CATALOG:StudyItem[]=[
   ...CHARACTERS.map(c=>({id:`char:${c.hanzi}`,text:c.hanzi,pinyin:c.pinyin,meaning:c.meaning,kind:'character' as const,character:c,strokes:meta[c.hanzi].strokes,tags:[
     tag('kind','character','Characters'),hskTag(meta[c.hanzi].hsk),tag('topic',meta[c.hanzi].topic,meta[c.hanzi].topic),
     ...(meta[c.hanzi].types.length?meta[c.hanzi].types:['Unclassified']).map(t=>tag('type',t,t)),
-    tag('tone',String(toneFor(c.pinyin).number),`Tone ${toneFor(c.pinyin).number}`),tag('audio','human','Human audio'),strokeTag(meta[c.hanzi].strokes),
+    tag('tone',String(toneFor(c.pinyin).number),`Tone ${toneFor(c.pinyin).number}`),RECORDED.has(c.hanzi)?tag('audio','human','Human audio'):tag('audio','tts','TTS only'),strokeTag(meta[c.hanzi].strokes),
     tag('set',String(c.level),`Set ${c.level} · ${LEVELS.find(l=>l.id===c.level)!.name}`),
   ]})),
   ...WORDS.map(w=>{

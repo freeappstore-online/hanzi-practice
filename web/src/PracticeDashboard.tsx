@@ -33,7 +33,7 @@ export function PracticeDashboard({preferences,stats,now,open,start}:{preference
     <SearchInput value={query} onChange={setQuery} placeholder="Find a pack: food, HSK 1, numbers…" />
     {!search&&saved.length>0&&<details aria-label="Saved packs"><summary className="min-h-11 cursor-pointer py-3 font-bold">Saved packs · {saved.length}</summary><div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{saved.map(card)}</div></details>}
     <div className="flex items-center justify-between gap-3"><select aria-label="Browse packs by" value={dimension} onChange={e=>{setDimension(e.target.value as Dimension);setQuery('')}} className="min-h-11 min-w-0 flex-1 rounded-sm border border-line-strong bg-panel px-3 text-sm">{Object.entries(DIMENSIONS).map(([id,label])=><option key={id} value={id}>{id==='hsk'?'HSK 3.0':id==='topic'?'Topics':id==='set'?'Study sets':label}</option>)}</select><span className="shrink-0 text-xs text-muted">{visible.length} packs</span></div>
-    {!search&&dimension==='set'&&<p className="text-xs text-muted">40 characters per set · curated practice, not HSK levels</p>}
+    {!search&&dimension==='set'&&<p className="text-xs text-muted">Up to 40 characters per set · the first 12 are curated, the rest follow HSK levels</p>}
     <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{visible.map(card)}</div>
     {!visible.length&&<EmptyState title="No matching packs" message="Try a topic, HSK level, or saved pack name." action={<Button onClick={()=>setQuery('')}>Clear search</Button>}/>}
   </section>
