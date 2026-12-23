@@ -6,7 +6,7 @@ import { audioPath } from './audio'
 import { answerText, useAppearance } from './appearance'
 import { cardOptions, roundOrder, toneChoices, usePracticeOptions, type PracticeOptions } from './practice-options'
 import { DictionaryPopup } from './DictionaryPopup'
-import { partsOf, partsToShow } from './parts'
+import { drawClue, partsOf, partsToShow } from './parts'
 import { CATALOG, type StudyItem, type StudyStats } from './catalog'
 import type { Attempt } from './progress'
 import type { ReviewEvent } from './review'
@@ -83,6 +83,10 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
   // Each fully right card in a row makes this character harder (see hint-fade.ts).
   const fade=useMemo<HintFade>(()=>hintFade(readCardStats()[item.text]?.run,options.fadeOver),[restartKey])
   const fadeRef=useRef(fade);fadeRef.current=fade
+  // Picked once per attempt, so the clue that stays at the hardest level can change each time.
+  const clueSeed=useMemo(()=>Math.floor(Math.random()*1000),[restartKey])
+  // The meaning question is skipped when the meaning was the clue while drawing.
+  const meaningGiven=useRef(false)
   const attempt=useRef<ReviewEvent|null>(null),hints=useRef(0),missed=useRef(false),partMistakes=useRef([0,0]),lastDraw=useRef<{clean:boolean;mode:ReviewEvent['mode']}|null>(null)
   const advanceTimer=useRef<ReturnType<typeof setTimeout>>(undefined),flashTimer=useRef<ReturnType<typeof setTimeout>>(undefined)
   const live=useRef<{onCharacterComplete:typeof onCharacterComplete;onReviewEvent:typeof onReviewEvent;stats:StudyStats;options:PracticeOptions;item:StudyItem;appearance:typeof appearance}>({onCharacterComplete,onReviewEvent,stats,options,item,appearance})
@@ -113,7 +117,7 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
   const nextRound=(from:Phase,delay:number)=>{
     const o=live.current.options,cur=live.current.item
     const order:Phase[]=roundOrder(o)
-    const upcoming=order.slice(from==='draw'?0:order.indexOf(from)+1).find(p=>o[p as 'meaning'|'pinyin'])
+    const upcoming=order.slice(from==='draw'?0:order.indexOf(from)+1).find(p=>o[p as 'meaning'|'pinyin']&&!(p==='meaning'&&meaningGiven.current))
     if(!upcoming){finish(delay);return}
     clearTimeout(advanceTimer.current)
     const show=()=>{setResult(null);setChoice({list:o.direction==='english'?toneChoices(cur.pinyin):choices(cur,upcoming as 'meaning'|'pinyin',live.current.appearance.answerCount,fadeRef.current.fraction),wrong:[],picked:null});setPhase(upcoming)}
@@ -196,7 +200,12 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
   const order=roundOrder(options)
   const hidden=(f:'meaning'|'pinyin')=>options[f]&&phase!=='done'&&(drawing||order.indexOf(f)>=order.indexOf(phase as 'meaning'|'pinyin'))
   // During the pronunciation question the meaning above the board is hidden too, unless Settings shows it.
-  const hideMeaning=hidden('meaning')||(!english&&phase==='pinyin'&&!options.meaningOnPinyin),hidePinyin=hidden('pinyin')
+  // Once the parts have faded out, one clue stays (Settings > Practice), so a character that sounds like
+  // others can still be told apart: a part, or the meaning if it is hidden while drawing.
+  const needsClue=!english&&hidden('meaning')
+  const clue=drawClue(partsOf(chars[part]??item.text),partsToShow(options.parts,fade.fraction),needsClue?options.clue:'off',clueSeed+part)
+  meaningGiven.current=needsClue&&clue.meaning
+  const hideMeaning=!meaningGiven.current&&(hidden('meaning')||(!english&&phase==='pinyin'&&!options.meaningOnPinyin)),hidePinyin=hidden('pinyin')
   // The outer card has no frame (more room for the answers); a wrong stroke flashes the drawing box red.
   const tone=result==='wrong'?'border-danger bg-danger-soft ring-2 ring-danger':'border-line bg-paper'
   const question=phase==='meaning'?'What does it mean?':phase==='pinyin'?(english?'Which tone?':'How is it pronounced?'):''
@@ -233,7 +242,7 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
       </div>
       <div className="w-full min-w-0 short:col-start-2 short:row-start-2 short:self-center">{question
         ?<AnswerGrid gridRef={answersRef} label={question} choice={choice} count={appearance.answerCount} pinyin={phase==='pinyin'} textClass={phase==='pinyin'?answerText[appearance.answerSize].pinyin:answerText[appearance.answerSize].meaning} onAnswer={answer}/>
-        :<DrawFooter parts={drawing?partsOf(chars[part]??item.text).slice(0,partsToShow(options.parts,fade.fraction)):[]} partsSize={options.partsSize} partsMeaning={options.partsMeaning}/>}</div>
+        :<DrawFooter parts={drawing?clue.parts:[]} partsSize={options.partsSize} partsMeaning={options.partsMeaning}/>}</div>
     </div>
     <audio ref={player} preload="none"/>
     {dictionary&&<DictionaryPopup text={item.text} pinyin={item.pinyin} stats={stats} onClose={()=>setDictionary(false)}/>}

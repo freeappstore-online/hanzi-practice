@@ -81,3 +81,40 @@ test('a hint sets the right-in-a-row count back to 0',async({page})=>{
   await drawOnCard(page)
   await expect.poll(()=>run(page,c)).toBe(0)
 })
+
+// Once the parts have faded out, one clue stays while drawing, so a character that sounds like others can be told apart.
+test('at the hardest level a clue stays: the meaning for a character with no parts, and none when turned off',async({page})=>{
+  await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({meaning:true})))
+  const c=await seedRun(page,5)
+  expect(c).toBe('一')
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-hardest','true')
+  await expect(page.getByTestId('character-parts')).toHaveCount(0)
+  await expect(page.getByTestId('card-meaning')).toHaveText('one')
+  // The meaning was the clue, so it isn't asked after drawing.
+  await drawOnCard(page)
+  await expect(page.getByRole('group',{name:'What does it mean?'})).toHaveCount(0)
+  await expect.poll(async()=>(await stat(page,c)).clean).toBe(1)
+})
+test('at the hardest level the part clue shows one part of a character that has them',async({page})=>{
+  await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({meaning:true})))
+  await seedRun(page,5)
+  await drawOnCard(page)
+  const screen=page.getByTestId('practice-screen')
+  await expect(screen).not.toHaveAttribute('data-character','一')
+  await expect(screen).toHaveAttribute('data-strokes',/^0\/[1-9]/)
+  const next=(await screen.getAttribute('data-character'))!
+  expect(JSON.parse(readFileSync('web/src/parts.json','utf8')).parts[next].length).toBeGreaterThan(0)
+  await page.evaluate(ch=>localStorage.setItem('hanzi-practice:card-stats:v1',JSON.stringify({...JSON.parse(localStorage.getItem('hanzi-practice:card-stats:v1')??'{}'),[ch]:{correct:0,wrong:0,lastSeen:1,run:5,clean:0}})),next)
+  await page.getByRole('button',{name:'Start this card again'}).click()
+  await expect(screen).toHaveAttribute('data-character',next)
+  await expect(screen).toHaveAttribute('data-hardest','true')
+  await expect(page.getByTestId('character-parts').getByRole('listitem')).toHaveCount(1)
+  await expect(page.getByTestId('card-meaning')).toHaveCount(0)
+})
+test('the clue can be turned off',async({page})=>{
+  await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({meaning:true,clue:'off'})))
+  await seedRun(page,5)
+  await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-hardest','true')
+  await expect(page.getByTestId('card-meaning')).toHaveCount(0)
+  await expect(page.getByTestId('character-parts')).toHaveCount(0)
+})

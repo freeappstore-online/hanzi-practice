@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Choice } from './Choice'
-import { FADE_OPTIONS, MASTERY_OPTIONS, MODES, PARTS_CHOICES, PARTS_SIZES, PRECISIONS, usePracticeOptions, type PartsShown, type RetireAfter } from './practice-options'
+import { CLUE_CHOICES, FADE_OPTIONS, MASTERY_OPTIONS, MODES, PARTS_CHOICES, PARTS_SIZES, PRECISIONS, usePracticeOptions, type PartsShown, type RetireAfter } from './practice-options'
 import type { FadeOver } from './hint-fade'
 import { ANSWER_COUNTS, ANSWER_SIZES, useAppearance, type AnswerCount } from './appearance'
 import { Avatar, PageHeader, ProfilePage, ThemeToggle, TextSizeToggle, useDocumentTitle } from '@freeappstore/sdk/ui'
@@ -77,7 +77,9 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
       <Choice legend="Stroke checking" value={practice.precision} options={PRECISIONS} onChange={precision=>setPractice({precision})}/>
       <Choice legend="Parts shown while drawing" value={String(practice.parts)} options={PARTS_CHOICES.map(n=>({value:String(n),label:n?String(n):'None'}))} onChange={n=>setPractice({parts:Number(n) as PartsShown})}/>
       <p className="text-xs text-muted">The radicals and other parts the character is made of, main ones first. Fewer show as a character gets harder.</p>
-      {practice.parts>0&&<>
+      <Choice legend="Clue once the parts fade out" value={practice.clue} options={CLUE_CHOICES} onChange={clue=>setPractice({clue})}/>
+      <p className="text-xs text-muted">When you also guess the meaning, one clue stays as a character gets harder, so you know which of the characters with that sound to draw. A part is picked at random each time. If the clue is the meaning, the meaning question is skipped for that card.</p>
+      {(practice.parts>0||practice.clue==='part'||practice.clue==='either')&&<>
         <Choice legend="Parts text size" value={practice.partsSize} options={PARTS_SIZES} onChange={partsSize=>setPractice({partsSize})}/>
         <Toggle label="Show each part's meaning" checked={practice.partsMeaning} onChange={()=>setPractice({partsMeaning:!practice.partsMeaning})}/>
       </>}
