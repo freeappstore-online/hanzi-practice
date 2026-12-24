@@ -145,7 +145,7 @@ test('answer size and count are set in Settings and change the card without push
   const appearance=page.getByRole('region',{name:'Appearance'})
   await appearance.getByRole('group',{name:'Number of answers'}).getByText('3',{exact:true}).click()
   await appearance.getByRole('group',{name:'Answer text size'}).getByText('Large',{exact:true}).click()
-  expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:appearance')!))).toEqual({answerSize:'l',answerCount:3})
+  expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('hanzi-practice:appearance')!))).toEqual({answerSize:'l',answerCount:3,guides:'clear'})
   await page.getByRole('link',{name:'Practice',exact:true}).click()
   await expect(page.getByRole('img',{name:/Draw the character/})).toBeVisible()
   expect(await noVerticalScroll(page)).toBe(true)
