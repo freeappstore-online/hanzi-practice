@@ -3,7 +3,7 @@ import { Choice } from './Choice'
 import { KNOWN } from './skills'
 import { CLUE_CHOICES, FADE_OPTIONS, MASTERY_OPTIONS, PARTS_CHOICES, PARTS_SIZES, PRECISIONS, usePracticeOptions, type PartsShown, type RetireAfter } from './practice-options'
 import type { FadeOver } from './hint-fade'
-import { ANSWER_COUNTS, ANSWER_SIZES, useAppearance, type AnswerCount } from './appearance'
+import { ANSWER_COUNTS, ANSWER_SIZES, GUIDES, useAppearance, type AnswerCount } from './appearance'
 import { Avatar, PageHeader, ProfilePage, ThemeToggle, TextSizeToggle, useDocumentTitle } from '@freeappstore/sdk/ui'
 import { useAuth } from '@freeappstore/sdk/hooks'
 import { mountPwaUpdates } from '@freeappstore/sdk/pwa'
@@ -93,6 +93,7 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
     <section aria-labelledby="appearance-heading" className={BOX}>
       <div className="flex items-center gap-3"><h2 id="appearance-heading" className="min-w-0 flex-1 scroll-mt-14 text-lg font-bold">Appearance</h2><TextSizeToggle /><ThemeToggle /></div>
       <Choice legend="Answer text size" value={appearance.answerSize} options={ANSWER_SIZES} onChange={answerSize=>setAppearance({answerSize})}/>
+      <Choice legend="Board guide lines" value={appearance.guides} options={GUIDES} onChange={guides=>setAppearance({guides})}/>
       <Choice legend="Number of answers" value={String(appearance.answerCount)} options={ANSWER_COUNTS.map(n=>({value:String(n),label:String(n)}))} onChange={n=>setAppearance({answerCount:Number(n) as AnswerCount})}/>
     </section>
     <section aria-labelledby="audio-heading" className={BOX}>

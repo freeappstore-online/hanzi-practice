@@ -538,3 +538,19 @@ test('Settings fits a small phone at the large text size, with nothing cut off o
   })
   expect(wide).toEqual([])
 })
+
+// Dec 24: the board's guide lines were barely visible. They are clearer by default, and Settings sets them.
+test('the board guide lines can be made stronger, fainter or hidden in Settings',async({page})=>{
+  await page.setViewportSize({width:390,height:844});await page.goto('/')
+  await expect(page.getByTestId('board-guides').first()).toHaveAttribute('data-guides','clear')
+  await page.goto('/profile')
+  const group=page.getByRole('group',{name:'Board guide lines'})
+  await group.getByText('Strong',{exact:true}).click()
+  await page.goto('/')
+  await expect(page.getByTestId('board-guides').first()).toHaveAttribute('data-guides','strong')
+  await page.goto('/profile')
+  await page.getByRole('group',{name:'Board guide lines'}).getByText('Off',{exact:true}).click()
+  await page.goto('/')
+  await expect(page.getByRole('img',{name:/Draw the character/})).toBeVisible()
+  await expect(page.getByTestId('board-guides')).toHaveCount(0)
+})

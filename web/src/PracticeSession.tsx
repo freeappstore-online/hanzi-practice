@@ -1,3 +1,4 @@
+import { BoardGuides } from './BoardGuides'
 import { useEffect, useRef, useState } from 'react'
 import HanziWriter from 'hanzi-writer'
 import { Button } from './Button'
@@ -123,7 +124,7 @@ export function PracticeSession({item,queue,index,mode,completed,autoplay,onMode
       {chars.map((char,i)=>{const tile=tiles[i]??empty();return <div key={i} data-testid={`writing-tile-${i}`} className={`min-w-0 rounded border-2 p-1 ${current===i&&phase==='drawing'?'border-accent':'border-line-strong'} bg-panel`}>
         <div className="mb-1 flex justify-between px-1 text-xs tabular-nums text-muted"><span>{i+1}/{chars.length}</span><span aria-label={`${tile.correct} of ${tile.strokes} strokes`}>{tile.done?<span className="text-success" aria-label="Completed">✓</span>:`${tile.correct}/${tile.strokes}`}</span></div>
         <div className="relative aspect-square overflow-hidden rounded-sm bg-paper">
-          <svg aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full text-line-strong" viewBox="0 0 100 100"><path d="M50 0V100 M0 50H100 M0 0L100 100 M100 0L0 100" stroke="currentColor" strokeWidth=".4" strokeDasharray="2 2" /></svg>
+          <BoardGuides/>
           <div ref={node=>{nodes.current[i]=node}} role="img" aria-label={`Writing area ${i+1} for ${mode==='recall'?'hidden character':char}`} aria-disabled={current!==i||phase!=='drawing'} className={`relative aspect-square w-full touch-none select-none ${current!==i||phase!=='drawing'?'pointer-events-none':''}`} />
         </div>
       </div>})}

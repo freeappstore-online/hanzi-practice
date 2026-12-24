@@ -1,3 +1,4 @@
+import { BoardGuides } from './BoardGuides'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useAudioSettings } from './audio-settings'
 import { playPronunciation, stopPlayback, unlockOnFirstTap } from './playback'
@@ -252,7 +253,7 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
           // A wrong stroke flashes the board being drawn; a word's waiting board is dimmed.
           const frame=active&&result==='wrong'?tone:word&&drawing&&i>part?'border-line bg-paper opacity-50':word&&active?'border-accent bg-paper':'border-line bg-paper'
           return <div key={i} data-testid="board" data-active={active} style={{width:`min(${boardSize}px, 100%)`}} className={`relative aspect-square max-w-full shrink-0 overflow-hidden rounded-2xl border transition-colors duration-200 ${frame}`}>
-            <svg aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full text-line-strong" viewBox="0 0 100 100"><path d="M50 0V100 M0 50H100 M0 0L100 100 M100 0L0 100" stroke="currentColor" strokeWidth=".4" strokeDasharray="2 2"/></svg>
+            <BoardGuides/>
             <div key={restartKey} ref={i===0?node:node2} role="img" aria-label={word?`Draw character ${i+1} of ${chars.length} of the word for ${english?item.meaning:hidePinyin?'this sound':item.pinyin}`:`Draw the character for ${english?item.meaning:hidePinyin?'this sound':item.pinyin}`} className={`relative aspect-square w-full touch-none select-none ${active?'':'pointer-events-none'}`}/>
           </div>
         })}
