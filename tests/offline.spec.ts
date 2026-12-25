@@ -24,7 +24,7 @@ test('after one online visit every screen and a practice card work offline, with
   const offline=page.getByTestId('offline-status')
   await expect(offline).toHaveAttribute('data-state','ready',{timeout:90000})
   await expect(offline).toContainText('Ready to use offline')
-  await expect(offline).toContainText('1924 characters')
+  await expect(offline).toContainText('3502 characters')
   await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller)).toBe(true)
 
   await context.setOffline(true);await page.reload()

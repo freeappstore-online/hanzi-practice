@@ -3,7 +3,7 @@ import {openLibrary,openItem,setFilters,draw} from './helpers'
 
 test('one mobile library combines dimensions, groups by any dimension, and saves reusable filter rules',async({page})=>{
   await page.setViewportSize({width:320,height:800});await openLibrary(page)
-  await expect(page.getByRole('button',{name:'Practice 3558 matching items'})).toBeVisible()
+  await expect(page.getByRole('button',{name:'Practice 6567 matching items'})).toBeVisible()
   await setFilters(page,{'Content':['Words'],'HSK':['HSK 1'],'Topic':['Food & drink'],'Audio':['Human audio']})
   await expect(page.getByRole('button',{name:'Practice 4 matching items'})).toBeVisible()
   await page.getByRole('combobox',{name:'Group by'}).selectOption('audio')
@@ -107,7 +107,7 @@ test('legacy character, word and review URLs become presets, and the old saved p
   await page.getByRole('button',{name:'Back to packs'}).click()
   await page.getByRole('region',{name:'Recent practice'}).getByRole('button',{name:/^Resume /}).first().click()
   await expect(page.getByRole('combobox',{name:'Practice item'})).toHaveValue('char:林')
-  await page.goto('/words');await expect(page.getByRole('button',{name:'Practice 1634 matching items'})).toBeVisible()
+  await page.goto('/words');await expect(page.getByRole('button',{name:'Practice 3065 matching items'})).toBeVisible()
   await page.goto('/review');await expect(page.getByRole('button',{name:'Remove Ready to review filter'})).toBeVisible()
 })
 test('failed downloads retry; navigation cancels pending writers; storage failure keeps practice usable',async({page})=>{
