@@ -22,6 +22,20 @@ Everything else the app needs for a character is built from that list and commit
    node scripts/add-hsk-characters.mjs /tmp/hanzi-hsk-complete.json /path/to/cedict.json --up-to 6 --extra 唐
    ```
 
+   The library also holds every one of the 3,500 level-one (everyday) characters of the Table of General
+   Standard Chinese Characters (通用规范汉字表, 2013). The list comes from the npm package togscc 1.3.1
+   (MIT, sha256 of the tarball 8507c668c0e3f643c3a03a8b85bb79313a3a49e428de80e933a41f7d7555f8db); its
+   `data/characters.txt` has one character per line in the table's order, and the first 3,500 lines are level one:
+
+   ```sh
+   node scripts/add-hsk-characters.mjs /tmp/hanzi-hsk-complete.json /path/to/cedict.json --up-to 6 --extra 唐 \
+     --common /path/to/togscc/package/data/characters.txt --take 3500
+   ```
+
+   Characters on that list but outside HSK 1–6 go into "Everyday characters" sets in the table's own order
+   (by stroke count, so simpler ones come first). Names and characters used only inside one word take
+   their meaning from CC-CEDICT ("as in 柠檬, lemon"); the hand-checked ones are in `OVERRIDES`.
+
    It orders new characters by the lowest HSK level they appear at, then by how common they are, puts
    40 in each new set, takes the reading a character has in most of its words, and gives each one an
    example word (a two-character HSK word, which also becomes a practice word). `READINGS` and the

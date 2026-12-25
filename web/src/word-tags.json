@@ -15251,5 +15251,13372 @@
     "types": [
       "Unclassified"
     ]
+  },
+  "若干": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Number"
+    ]
+  },
+  "魔鬼": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "粉丝": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "恐怖": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "袭击": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "砸锅": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "政党": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "爽快": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "联盟": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun",
+      "Verb"
+    ]
+  },
+  "盯市": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "尸体": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "栏杆": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "灵魂": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "枚举": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "罗勒": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "哼声": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "调剂": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "吻合": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "糖尿病": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "摧毁": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "赌博": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "启蒙": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "偏偏": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adverb"
+    ]
+  },
+  "玩耍": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "牺牲": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "惹祸": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "屁股": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "丁丁": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "拳头": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "猛烈": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "牵扯": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "监狱": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "吼声": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "皆然": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "诉讼": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "悲惨": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "董事": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "甩尾": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "涂抹": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "乖巧": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "瓦解": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "轿车": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "慈善": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "罢工": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "窃贼": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "宇宙": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "白瞎": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "坑木": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "勋章": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "领袖": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "亦或": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "宗教": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "诱惑": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "嫉妒": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "贱内": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "签署": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "肾脏": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "拯救": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "崩溃": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "虹膜": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "跨越": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "优雅": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "芯片": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "凶手": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "侵犯": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "生涯": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "标桩": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "引擎": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "沙爹": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "窝巢": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "祈祷": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "抹杀": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "边缘": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective",
+      "Noun"
+    ]
+  },
+  "别墅": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "缝合": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "折磨": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "裸露": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "宁愿": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adverb",
+      "Conjunction",
+      "Verb"
+    ]
+  },
+  "渣子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "保佑": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "拿捏": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "纤维": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "抢劫": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "绑架": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "阴谋": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun",
+      "Verb"
+    ]
+  },
+  "无辜": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective",
+      "Noun"
+    ]
+  },
+  "过磅": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "谎言": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "背叛": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "辐射": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun",
+      "Verb"
+    ]
+  },
+  "趴踢": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "姜黄": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "摇晃": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "沉闷": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "邮戳": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "曝光": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "浑身": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "宪法": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "钉子": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "防御": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "忠诚": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective",
+      "Verb"
+    ]
+  },
+  "震撼": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "隧道": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "债务": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "飞鹰": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "流氓": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "扁坯": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "呵护": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "倒霉": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "情侣": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "纯粹": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective",
+      "Adverb"
+    ]
+  },
+  "废话": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "纠缠": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "雌鹿": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "幢幢": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "保姆": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "颁奖": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "刑事": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective",
+      "Noun"
+    ]
+  },
+  "毕兹": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "明虾": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "连翘": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "演绎": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "过孔": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "灌输": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "滋味": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "挖掘": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "乐谱": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "驻扎": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "永恒": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "主宰": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "沾光": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "打捞": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "动脉": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "愚蠢": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "凤凰": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun",
+      "Place name"
+    ]
+  },
+  "贿赂": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun",
+      "Verb"
+    ]
+  },
+  "鞭炮": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "挂钩": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "盗窃": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "颇多": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "溜达": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "温馨": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "挨着": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "嘴唇": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "凑合": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "警惕": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective",
+      "Verb"
+    ]
+  },
+  "膝盖": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "乃至": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Conjunction"
+    ]
+  },
+  "撕咬": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "机舱": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "间谍": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "贝壳": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "巡逻": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "煎炸": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "喉咙": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "邪恶": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "陈述": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "垫底": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "揭晓": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "发誓": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "悲哀": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "笼罩": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "神圣": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "勾结": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "癌症": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "坦克": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "水晶": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "瞄准": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "捅破": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "掩饰": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "艾滋病": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "轮胎": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "操纵": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "报酬": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "丫头": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "搅拌": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "讽刺": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "赐教": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "揍死": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "恐慌": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "伪装": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun",
+      "Verb"
+    ]
+  },
+  "喘息": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "拖拽": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "坟墓": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "颤抖": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "霜白": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "八卦": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "辉煌": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "嫩主": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "沙滩": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "感恩": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "火炬": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "地毯": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "雇佣": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "光芒": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "骚扰": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "憋屈": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "摊儿": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "轰炸": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "定心丸": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "侮辱": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "兜售": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "火焰": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "起哄": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "祭祀": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "沮丧": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "谜团": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "治愈": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "隐瞒": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "步伐": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "诈骗": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "歧视": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "分裂": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "切勿": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "隆重": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "蹦高": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "波动": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun",
+      "Verb"
+    ]
+  },
+  "瞪羚": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "泡沫": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "谴责": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "绳子": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "灿烂": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "拘留": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "辩护": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "岩石": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "皱纹": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "海豹": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "墨水": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "赶赴": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "掐表": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "战役": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "虐待": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "上瘾": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "窒息": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "熏陶": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "油漆": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun",
+      "Verb"
+    ]
+  },
+  "默契": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "舔吮": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "折叠": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "奴隶": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "旗帜": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "悬崖": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "吩咐": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "剥夺": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "旺盛": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "疲惫": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective",
+      "Verb"
+    ]
+  },
+  "拧巴": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "莫非": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adverb",
+      "Verb"
+    ]
+  },
+  "廉价": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "束缚": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "炸垮": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "小溪": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "蔓延": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "靴子": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "目睹": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "手腕": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "无耻": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "天鹅": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "仇恨": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun",
+      "Verb"
+    ]
+  },
+  "厌倦": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "饶恕": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "奔驰": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Proper noun",
+      "Verb"
+    ]
+  },
+  "兑现": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "喜悦": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "作弊": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "蜡烛": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "肩扛": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "炫耀": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "啃书": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "寺庙": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "帐篷": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "解剖": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "沸腾": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "呼吁": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "堕落": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "妥协": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "歹徒": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "野蛮": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "敞开": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "挪用": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "推卸": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "潜艇": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "澄清": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "劈离": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "忧郁": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "昏迷": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "占卜": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "萝卜": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "倒塌": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "龟公": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "排斥": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "帖子": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "咀嚼": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "抚养": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "谣言": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "瘫痪": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "逮捕": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "钙质": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "敷衍": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "英俊": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "鄙视": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "苍白": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "婚纱": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "栽培": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "遮盖": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "扒钉": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蘑菇": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "钞票": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "徘徊": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "黎明": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Time word"
+    ]
+  },
+  "屠杀": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "琢磨": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "殴打": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "下坠": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "正弦": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "囚犯": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "分泌": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "窜访": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "疏散": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "滥用": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "草坪": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "侦探": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun",
+      "Verb"
+    ]
+  },
+  "阻挠": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "稀罕": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective",
+      "Verb"
+    ]
+  },
+  "麻痹": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective",
+      "Verb"
+    ]
+  },
+  "招募": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "绅士": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "不堪": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "灯盏": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "揉制": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "呼唤": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "盈利": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun",
+      "Verb"
+    ]
+  },
+  "削弱": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "铲子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "通宵": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "贪婪": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "叛逆": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun",
+      "Verb"
+    ]
+  },
+  "奢侈": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "严峻": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "小巷": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "粪便": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "框架": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "舆论": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "支柱": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "琴弓": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "喇叭": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "捆绑": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "贩卖": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "富翁": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "蒸发": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "崛起": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "苍蝇": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "搂钱": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "包袱": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "窗帘": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "缴纳": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "咽喉": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "畸形": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun",
+      "Verb"
+    ]
+  },
+  "鸽子": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "隐蔽": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective",
+      "Verb"
+    ]
+  },
+  "苏醒": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "分辨": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "派遣": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "揪住": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "海湾": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "头衔": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "肢体": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "脑筋": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "肇事": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "斩眼": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "猎人": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "蹭饭": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "葱头": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "沉浸": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "野兽": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "公亩": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "撬棍": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "慷慨": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "烦躁": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "每逢": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "溅开": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "寝室": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "伤疤": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "叼盘": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "磕磕": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "起伏": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "挑衅": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "膨胀": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "丙糖": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "堤坝": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "过滤": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "攀升": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "抽屉": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "飞翔": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "敏锐": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "粗糙": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "掺和": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蚊子": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "妄想": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "压榨": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "卓越": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "瀑布": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "鳄鱼": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun",
+      "Proper noun"
+    ]
+  },
+  "痰液": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "狡猾": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "闪烁": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "卵子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "秘诀": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "剔除": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "棺材": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "俘虏": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun",
+      "Verb"
+    ]
+  },
+  "锤子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "租赁": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "山谷": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "凹凸": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "唠叨": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "管辖": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "衰竭": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "丑陋": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "衷心": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective",
+      "Adverb"
+    ]
+  },
+  "酥脆": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "烹调": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "陶瓷": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "玄机": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "滑稽": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "宗旨": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "荒谬": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "拓展": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "肥皂": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "发泄": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "振奋": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "雕塑": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "卑鄙": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "惊叹": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "驳回": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "芝麻": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "峡谷": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "沐浴": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "炉子": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "紊乱": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "萎缩": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "废墟": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "驱逐": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "苛刻": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "梳理": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "疫苗": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "先锋": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "颠覆": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "海滨": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Location",
+      "Noun"
+    ]
+  },
+  "腐蚀": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "不愧": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adverb"
+    ]
+  },
+  "垄断": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "酝酿": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "饲料": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "分拣": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "捍卫": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "君子": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "拎起": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "机翼": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "共鸣": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "绷带": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "扳机": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "乞丐": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "棘手": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "大肆": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adverb"
+    ]
+  },
+  "眨眼": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "伦理": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "畏惧": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "雅驯": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "宫殿": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "遗嘱": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "撇去": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "仙女": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "搓揉": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "发愣": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "惭愧": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "海绵": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "愚昧": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "复秤": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "茶缸": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "摔跤": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "够呛": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "表彰": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "前夕": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Location"
+    ]
+  },
+  "赎款": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "捂住": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "收敛": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "脉搏": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "掰掰": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "风筝": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "葬礼": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "郑重": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "阐述": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "轮廓": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "大蒜": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "门槛": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "痴迷": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "诚恳": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "女婿": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "匿名": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "凝聚": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "偏僻": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "领悟": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "伺机": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adverb"
+    ]
+  },
+  "鼻涕": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "融洽": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective",
+      "Verb"
+    ]
+  },
+  "迁移": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "凸显": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "绽放": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "丝绸": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "招揽": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "爪子": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "洞穴": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "脚蹬": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "冤枉": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective",
+      "Verb"
+    ]
+  },
+  "追溯": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "聋哑": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun",
+      "Verb"
+    ]
+  },
+  "脸颊": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "萌芽": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "刺绣": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun",
+      "Verb"
+    ]
+  },
+  "范畴": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "剃刀": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "芭蕾": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "堡垒": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "僵硬": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "口哨": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "通缉": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "捎来": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "绰号": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "矣": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Particle"
+    ]
+  },
+  "妖怪": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "告诫": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "绞刀": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "掠夺": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "细腻": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "晋升": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "溶解": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "矫正": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "呻吟": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "挥霍": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "凳子": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "不屑": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "铭记": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "宽恕": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "捣乱": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "腹泻": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "胶囊": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "洋溢": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "巅峰": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "搁置": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "混淆": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "渔船": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "镶嵌": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "精髓": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "惦记": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "岛屿": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "茫茫": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "煤炭": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "针灸": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "懒惰": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "酗酒": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "池塘": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "斑点": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "熄灭": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "海啸": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "开辟": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "胚胎": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "磁带": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "牧场": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "嚷劈": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "吓唬": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "拴住": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "拱形": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "荧光": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "丝缕": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "仲裁": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "身躯": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "迄今": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adverb"
+    ]
+  },
+  "掀起": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "花瓣": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "光泽": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "鞠躬": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Proper noun",
+      "Verb"
+    ]
+  },
+  "车闸": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "禁忌": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "逝世": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "寡妇": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "仁慈": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "寻觅": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "钦佩": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "渗透": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "船桨": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "诽谤": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "譬如": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "悼念": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "焚烧": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "纽带": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "濒临": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "挽救": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "孵化": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "曙光": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun",
+      "Proper noun"
+    ]
+  },
+  "嫂子": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "胸膛": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "眯缝": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "煽动": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "渺小": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "牲畜": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "安逸": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "朦胧": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "明媚": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "苦窑": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "清澈": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "官僚": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "铸造": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "遏制": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "荒唐": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "瞅见": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "昔日": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Time word"
+    ]
+  },
+  "开涮": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "揣测": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "宫廷": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "猩猩": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "惋惜": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "撰写": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "秃瓢": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "耸立": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "丛林": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "动荡": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "嗜好": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "土腥": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "和睦": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "毅力": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "霸道": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective",
+      "Verb"
+    ]
+  },
+  "诚挚": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "粗鲁": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "点缀": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "抠门": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "家禽": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "岳父": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "滞留": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "颓废": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "偷窥": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "烟囱": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "倘若": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Conjunction"
+    ]
+  },
+  "纺织": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun",
+      "Verb"
+    ]
+  },
+  "诗曰": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "灌溉": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "松弛": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "腐朽": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "沼泽": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "颠簸": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "嗅觉": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "拐杖": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "军舰": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "凄凉": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "螺丝": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "捶打": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "诱饵": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "吝啬": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "陨石": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "间隙": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "抒情": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "糟蹋": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "理睬": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "屡次": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adverb"
+    ]
+  },
+  "缅怀": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "汹涌": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective",
+      "Noun"
+    ]
+  },
+  "乌云": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun",
+      "Proper noun"
+    ]
+  },
+  "萧条": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "流淌": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "墓碑": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "枪毙": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "迁徙": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "生锈": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "肖像": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "赤字": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "辫子": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "椰子": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "歼灭": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "杠杆": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "篮筐": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "笨拙": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "桑拿": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "委婉": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "坚韧": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "阀门": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "确凿": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "手帕": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "淀粉": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "充沛": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "孝顺": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective",
+      "Verb"
+    ]
+  },
+  "唾液": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "甘心": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "刨子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "花卉": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "贬低": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "胆怯": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "狭隘": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "瘟疫": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "夺魁": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "昼夜": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adverb",
+      "Noun"
+    ]
+  },
+  "发酵": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "和蔼": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "奥秘": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "烘干": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "蔑视": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "湖泊": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "渊源": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "朗诵": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "显赫": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "窍门": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "燕子": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "歌颂": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "拉拢": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "不懈": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "投掷": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "球茎": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "大纲": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "喧闹": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "奠定": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "挟持": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "鲁莽": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "凭倚": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "杜绝": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "牡丹": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "庸俗": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "瘸子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "耕地": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "闺女": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "跳槽": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "取缔": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "波澜": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "胡抡": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "滔滔": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "楷模": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "预兆": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "稠密": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "莲子": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "韵味": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "冰雹": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "疙瘩": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "把柄": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "陡峭": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "启迪": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "僧人": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "山寨": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "枢纽": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "勘探": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "包庇": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "公顷": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Measure word"
+    ]
+  },
+  "谦逊": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "芬芳": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "诬陷": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "荆棘": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "蕴藏": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "河畔": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "打岔": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "木匠": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "窘迫": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "逞强": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "苟同": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "沧桑": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective",
+      "Noun"
+    ]
+  },
+  "屹立": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "魄力": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "公仆": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "海藻": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "焕发": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "遭殃": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "靶子": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "气馁": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "鼎新": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "泥潭": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "忌讳": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "请柬": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "笛子": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "伯父": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "叮嘱": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "眼馋": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "刁难": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "猖狂": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "倔强": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "哆嗦": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "敦促": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "鸟巢": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "节俭": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "窟窿": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "逾期": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "佳肴": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "浩劫": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "缤纷": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "喧哗": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "蓬勃": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "竣工": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "棱角": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "贮藏": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "衣裳": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "怠慢": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "荡漾": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "哺乳": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "恍若": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "酸枣": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "辽阔": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "礁石": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "眼眶": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "挎斗": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "拄": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "萨蒂": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "忠贞": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective",
+      "Noun"
+    ]
+  },
+  "船舶": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "徐徐": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adverb"
+    ]
+  },
+  "污秽": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "没辙": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "骏马": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "灼热": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "缆车": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "冗长": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "椭圆": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "吭声": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "斟酌": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "丘陵": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "竹竿": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "纬度": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "山川": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "赡养": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "凌兢": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "波涛": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "殷勤": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "柳树": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "边疆": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Location"
+    ]
+  },
+  "下驮": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "茂盛": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "骇客": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "晶莹": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "圣贤": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "脊梁": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "两栖": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "彬蔚": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "树荫": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "斧子": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "侍候": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "翠绿": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "寥寥": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "熙提": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "簇拥": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "搀兑": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "讥笑": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "瞻仰": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "商贾": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "奸诈": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "开垦": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "豁出去": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "旭日": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "呜咽": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "汪洋": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective",
+      "Noun"
+    ]
+  },
+  "旷课": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "亭子": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "官吏": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "碧绿": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "诞辰": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "混浊": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "秧歌": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "瞩目": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "弘扬": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "夷然": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "俊俏": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "磊落": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "钧": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "龙舟": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "堆砌": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "旗袍": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "仙鹤": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "咧嘴": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "荷花": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "树梢": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "旋涡": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "沉甸甸": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "柏树": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "娇气": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective",
+      "Noun"
+    ]
+  },
+  "锦旗": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "津贴": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "山岭": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "踊跃": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "醇厚": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "昌盛": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "国徽": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "俯首": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "讹诈": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "秉承": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "禾苗": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "絮叨": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "杨树": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "鸦片": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "山雀": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "岂止": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "酣睡": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "泰斗": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "瑞雪": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "大雁": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "浮萍": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "干戈": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "武侠": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "抚恤": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "桂花": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "怡人": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "内涝": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "卤味": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "耿直": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "箭矢": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "朱红": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "日暮": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "迭起": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "槐树": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "陶冶": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "鹏鸟": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "搬唆": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "哈啰": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "防汛": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "打盹儿": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "匕首": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "巳时": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "兵刃": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "猎犬": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "屯子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "山冈": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "壬申": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "夭亡": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "加仑": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "亢进": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "邓": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "木夯": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "戊糖": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "轧染": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "卢布": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "磨叽": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "叩球": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "冉冉": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "器皿": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "乍看": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "卯时": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "冯": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "兰姆": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "尼龙": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "列弗": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "联邦": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "迂气": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "兵戎": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "芋头": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "戌时": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "尧": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "律吕": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "吆呼": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "乔装": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "脱臼": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "伊塔": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "肋骨": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "匈": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "刘海": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "亥时": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "汝": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "王妃": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "缝纫": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "玖": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "玛瑙": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "扼腕": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "升汞": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "坎坎": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "牌坊": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "泡芙": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "芜繁": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "芦苇": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "芹菜": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "芥菜": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "芦花": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "银杏": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "云杉": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "巫婆": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "台甫": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "弹匣": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "吾人": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "酉时": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "轩昂": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "吴": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "吱呀": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "狗吠": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "采邑": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "囤货": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "吮吸": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "崎岖": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "佐料": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "佃户": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "伶俐": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "肛门": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "手肘": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "彤": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蜗庐": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "闰年": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "炉灶": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "滴沥": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "沦没": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "沪": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "沈": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "沁入": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "谢忱": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "宋朝": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "艺妓": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "家姊": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "驴骡": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "坷垃": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "坯模": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "乾坤": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "拂扫": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "拇趾": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "拗断": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "茉莉": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "文苑": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "苞片": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "茁壮": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "海苔": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "茅台酒": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "枫木": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "杭": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "明矾": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "欧洲": {
+    "hsk": 5,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Place name"
+    ]
+  },
+  "挤咕": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "魔咒": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "咋呼": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "歌咏": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "咄咄": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "尸罗": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "凯歌": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "禾秆": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "侥幸": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "侄孙": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "外侨": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "怨忿": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "肮脏": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "狐猴": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "狞猫": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "京都": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "疟疾": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "罪疚": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "小卒": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "贵庚": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "野炊": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "尿炕": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "沽": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "泥泞": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "魔怔": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "宛如": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "诡计": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "扫帚": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "括弧": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "孟浪": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "陕": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "函授": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "妮子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "迢": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "叁": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "马驹": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "牵绊": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "羊驼": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "佐贰": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "玷污": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "玲玲": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "珊": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "拂拭": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "拷花": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "赵": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "善哉": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "耳垢": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "垛口": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "茸毛": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "根茬": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "重茧": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "绿茵": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "油荤": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "荔枝": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "栈板": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "柑橘": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "栅栏": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "柠檬": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "砂糖": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "泵浦": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "砚瓦": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "小鸥": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "车轴": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "韭菜": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "昭仪": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蚂蚁": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "猫咪": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "哎哟": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Interjection"
+    ]
+  },
+  "贻贝": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "钝角": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "钠": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "旋钮": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "毛毡": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "氢气": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "联俄": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "禹": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "侯爵": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "狰狞": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "峰峦": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "暗疮": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "闽": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "内阁": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "籽实": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "娄子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "水洼": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "柒": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "洛": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "绿洲": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "可恃": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "恬噪": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "宦官": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "袄子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "神祠": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "教诲": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "眼屎": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "姚": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "娜": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "天癸": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "客蚤": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "绚烂": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "骆马": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "耕耘": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "耙地": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "秦朝": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "桑蚕": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "土匪": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "埂子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "反袁": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "捌": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "埃居": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "聂": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "莱姆": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "夜莺": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "丧梆": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "桔子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "桐油": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "桦木": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "血栓": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "栗色": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "砰砰": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "砂砾": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "殉道": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "哮喘": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "晌午": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蛤蚌": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蜈蚣": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蝌蚪": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蚯蚓": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "加哩": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "园圃": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "鸳鸯": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "慰唁": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "唧咕": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "巍峨": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "分赃": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "钳子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "钾盐": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "氨气": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "芦笋": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "俺": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "舀子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "豺狼": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "胰腺": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "肚脐": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "脓水": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "河狸": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "九卿": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "鸵鸟": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "城郭": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "书斋": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "疹子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "羊羔": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "烙铁": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "浙": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "帮浦": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "涣然": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "洗涤剂": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "涧峡": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "酸涩": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "悖论": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "勇悍": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "怜悯": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "幽冥": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "谆谆": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "邪祟": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "娟秀": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "娥": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "手绢": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "琐事": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "琉璃": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "琳琅": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "按捺": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "于焉": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "宽赦": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "埠头": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "捻": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "掂量": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "聆讯": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "菱形": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "菲达": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "菩萨": {
+    "hsk": 7,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "菠萝": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "萤幕": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "烂梗": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "魁梧": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "梭鱼": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "市曹": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "硅藻": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "头盔": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "牌匾": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "颅骨": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "彪形": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "劈啪": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "曼波": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "悖晦": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "剥啄": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "脚趾": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蛀蚀": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "鄂": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "啥子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "崔巍": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "窗帷": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "手铐": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "饼铛": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "铝": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "秸秆": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "耕犁": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "竹笙": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "偎傍": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "舵手": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "肉脯": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "海豚": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "馅儿": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "庶妻": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "庵堂": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "痊可": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "阎": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "羚牛": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "亲眷": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "焊料": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "鸿雁": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "贤淑": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "淮河": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "淫念": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "淳厚": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "淤灌": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "不惟": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "憔悴": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "草寇": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "寅时": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "谚语": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "上尉": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "隋": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "海隅": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "婶子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "琼脂": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "围堰": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "揩擦": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "彭": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "壹": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "抓搔": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "斯文": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "糖葫芦": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "杯葛": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蒋": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "韩国": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "葵花": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "大棚": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "榔头": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "粟子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "硝烟": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "硫醇": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "霹雳": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "棠梨": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "青睐": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "喳喳": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "跋涉": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "跛足": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "青蛙": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "蛛蛛": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蜻蜓": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蜗蜒": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "噪鹃": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "啼哭": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "锄头": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "镀锌": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "甥女": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "氮气": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "氯气": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "筏子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "皓齿": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "皖": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "粤": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "腊克": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "腋窝": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "刺猬": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "斌": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "牛痘": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "痢疾": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "遂心": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Verb"
+    ]
+  },
+  "湘": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "渤": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "澎湃": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "不渝": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "渲染": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "愕然": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "惶恐": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "冰窖": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "禅杖": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "禄食": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "犀鸟": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "缎子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "卢瑟": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "鹦鹉": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "喜鹊": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蒲团": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "薯蓉": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "椿象": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "榄角": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "榆树": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "乳酪": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "碘酸": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "睫毛": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "闲暇": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "高跷": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "跺脚": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蜗杆": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "灯蛾": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "遗蜕": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "嗡嗡": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蜀葵": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "幌子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "锚链": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "焊锡": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "铜锣": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "锥子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "锯子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "锰矿": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "衙门": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "腮红": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "腺体": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "鲍鱼": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "猿人": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "煞车": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "雏型": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "馍馍": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "馏分": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "入禀": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "靖乱": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "誊录": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "滇": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "淋漓": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "溺亡": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "高粱": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "褂子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "剿说": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "冗赘": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "临摹": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蔡": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蔗渣": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蔚蓝": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "海榴": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "榕树": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "光碟": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "洋碱": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "辗转": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "雌雄": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "蜘蛛": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蝉科": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "嘀咕": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "铁锹": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "镀上": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "扶箕": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "淘箩": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "排箫": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "熔岩": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "漱口": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "谭": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "褐色": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "褪光": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "马骡": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "撵走": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "撩起": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "公撮": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "生擒": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "墩布": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "鞍子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "雄蕊": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "樱桃": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "樟脑": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "橄榄": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "豌豆": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "碾子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "云霄": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "嘻皮": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "嘶喊": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "嘹亮": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蝙蝠": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "天蝎": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蝗虫": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "洋镐": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "镑": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "篓子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "锦鲤": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "鲫鱼": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "褒扬": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "瘪陷": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "凛遵": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "澳宝": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "潘": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "懊恼": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "憎厌": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "翩翩": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "褥疮": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "憨子": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "缭乱": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "擂茶": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "薛": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "紫薇": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "挥翰": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "噩梦": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "书橱": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "橙汁": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "瓢羹": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "波霎": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "希冀": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "踱步": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蹄印": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蹂躏": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蛤蟆": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "螃蟹": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "鹦哥": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "黔": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "穆黑": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "篡贼": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "树篱": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "犬儒": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "鲸鱼": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "缰绳": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "狼藉": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "藐孤": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "帽檐": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "檀越": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "磷虾": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "彩霞": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "瞭望": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "瞳人": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蟋蟀": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "嚎哭": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "接穗": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "阿魏": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "簧片": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "爵士": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "害臊": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Adjective"
+    ]
+  },
+  "米糠": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "懦夫": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "窟臀": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "莲藕": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "藤椅": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Noun"
+    ]
+  },
+  "叫嚣": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "镰刀": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "鱼鳍": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "襟翼": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "璧谢": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "作孽": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "相簿": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "奢靡": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "干癣": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "羹汤": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "马鳖": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "鬓角": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "蠕虫": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "鳞茎": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "糯米": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "黯然": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "赣": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "松瓤": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
+  },
+  "高矗": {
+    "hsk": null,
+    "topics": [
+      "Other"
+    ],
+    "types": [
+      "Unclassified"
+    ]
   }
 }

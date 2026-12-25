@@ -79,7 +79,7 @@ export function StudyLibrary({preferences,onChange,stats,start,onBack}:{preferen
       <p>HSK vocabulary levels use the 2026 HSK 3.0 syllabus. Unlisted means no confirmed match for this entry. Stroke count measures writing load. Study sets are curated character groups; they are not HSK levels.</p>
       <p>Review counts the items in your selection that are ready to practise again. Hints, mistakes, or guided practice bring an item back sooner; correct recall spaces reviews farther apart. Characters and whole words have separate schedules.</p>
       <p>A word is complete only after both tiles. Review opens in From memory mode. Each queue visits its selected items once and stops.</p>
-      <a className="text-accent underline" href="https://www.chinesetest.cn/syllabus">HSK syllabus</a> · <a className="text-accent underline" href="/licenses/HSK-VOCABULARY-MIT.txt">Vocabulary data license</a>
+      <a className="text-accent underline" href="https://www.chinesetest.cn/syllabus">HSK syllabus</a> · <a className="text-accent underline" href="/licenses/HSK-VOCABULARY-MIT.txt">Vocabulary data license</a> · <a className="text-accent underline" href="/licenses/TOGSCC-MIT.txt">Everyday character list license</a>
     </div></Modal>
   </>
 }

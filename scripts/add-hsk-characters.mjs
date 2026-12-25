@@ -11,8 +11,11 @@ import { readFileSync, writeFileSync } from 'node:fs'
 const args = process.argv.slice(2)
 const flag = name => { const i = args.indexOf(name); if (i < 0) return undefined; const [v] = args.splice(i, 2).slice(1); return v }
 const upTo = Number(flag('--up-to') ?? 6), extra = [...(flag('--extra') ?? '')]
+// --common <characters.txt> --take 3500: also every character in the first part of a list, one per line, such as
+// the 3,500 level-one characters of the Table of General Standard Chinese Characters (togscc, MIT; docs/adding-characters.md).
+const commonPath = flag('--common'), take = Number(flag('--take') ?? 3500)
 const [hskPath, cedictPath] = args
-if (!hskPath || !cedictPath) { console.error('Usage: node scripts/add-hsk-characters.mjs <complete.json> <cedict.json> --up-to 6 [--extra 唐]'); process.exit(1) }
+if (!hskPath || !cedictPath) { console.error('Usage: node scripts/add-hsk-characters.mjs <complete.json> <cedict.json> --up-to 6 [--extra 唐] [--common characters.txt --take 3500]'); process.exit(1) }
 
 const LIST = 'web/src/data/characters.json', EXAMPLES = 'web/src/examples.json'
 const CHAR_TOPICS = 'scripts/character-topics.json', WORD_TOPICS = 'scripts/word-topics.json'
@@ -53,17 +56,31 @@ const meaningOf = senses => { const [a, b] = clean(senses); return b && `${a}; $
 const usable = e => !/^[A-Z]/.test(e.pinyin) && !/^(surname|variant|old variant|see )/i.test(e.english[0] ?? '')
 const cedictOf = c => cedict.filter(e => e.simplified === c && usable(e))
 // The meaning a learner recognises, where CC-CEDICT lists it under a capitalised (name) entry.
-const OVERRIDES = { 唐: { pinyin: 'táng', meaning: 'Tang dynasty; Chinese' }, 佛: { pinyin: 'fó', meaning: 'Buddha; Buddhism' } }
+const OVERRIDES = { 唐: { pinyin: 'táng', meaning: 'Tang dynasty; Chinese' }, 佛: { pinyin: 'fó', meaning: 'Buddha; Buddhism' },
+  // Everyday characters outside HSK where CC-CEDICT's first fit is a rare word or a name.
+  宋: { pinyin: 'sòng', meaning: 'Song dynasty' }, 秦: { pinyin: 'qín', meaning: 'Qin dynasty' }, 韩: { pinyin: 'hán', meaning: 'Korea; Korean' },
+  蒋: { pinyin: 'jiǎng', meaning: 'surname Jiang' }, 斌: { pinyin: 'bīn', meaning: 'refined and elegant' }, 玛: { pinyin: 'mǎ', meaning: 'as in 玛瑙, agate' },
+  柠: { pinyin: 'níng', meaning: 'as in 柠檬, lemon' }, 莉: { pinyin: 'lì', meaning: 'as in 茉莉, jasmine' }, 萨: { pinyin: 'sà', meaning: 'as in 菩萨, bodhisattva' },
+  葵: { pinyin: 'kuí', meaning: 'as in 向日葵, sunflower' }, 霹: { pinyin: 'pī', meaning: 'as in 霹雳, thunderclap' } }
 // Everyday readings where the vote picks a rarer one (checked by hand for the HSK 1–6 characters with several readings).
 const READINGS = { 都: 'dōu', 吧: 'ba', 几: 'jǐ', 更: 'gèng', 差: 'chà', 应: 'yīng', 拾: 'shí', 哦: 'ó', 趟: 'tàng', 朝: 'cháo', 薄: 'báo', 塞: 'sāi', 挑: 'tiāo', 萄: 'táo' }
-const EXAMPLE_OVERRIDES = { 唐: { word: '唐朝', pinyin: 'táng cháo', meaning: 'Tang dynasty' }, 玻: { word: '玻璃', pinyin: 'bō li', meaning: 'glass' }, 璃: { word: '玻璃', pinyin: 'bō li', meaning: 'glass' }, 佛: { word: '佛教', pinyin: 'fó jiào', meaning: 'Buddhism' } }
+const EXAMPLE_OVERRIDES = { 唐: { word: '唐朝', pinyin: 'táng cháo', meaning: 'Tang dynasty' },
+  宋: { word: '宋朝', pinyin: 'sòng cháo', meaning: 'Song dynasty' }, 秦: { word: '秦朝', pinyin: 'qín cháo', meaning: 'Qin dynasty' },
+  欧: { word: '欧洲', pinyin: 'ōu zhōu', meaning: 'Europe' }, 韩: { word: '韩国', pinyin: 'hán guó', meaning: 'South Korea' },
+  玛: { word: '玛瑙', pinyin: 'mǎ nǎo', meaning: 'agate' }, 柠: { word: '柠檬', pinyin: 'níng méng', meaning: 'lemon' },
+  莉: { word: '茉莉', pinyin: 'mò lì', meaning: 'jasmine' }, 萨: { word: '菩萨', pinyin: 'pú sà', meaning: 'bodhisattva' },
+  霹: { word: '霹雳', pinyin: 'pī lì', meaning: 'thunderclap' }, 葵: { word: '葵花', pinyin: 'kuí huā', meaning: 'sunflower' }, 淮: { word: '淮河', pinyin: 'huái hé', meaning: 'Huai River' }, 玻: { word: '玻璃', pinyin: 'bō li', meaning: 'glass' }, 璃: { word: '玻璃', pinyin: 'bō li', meaning: 'glass' }, 佛: { word: '佛教', pinyin: 'fó jiào', meaning: 'Buddhism' } }
 
 // Characters of HSK words up to the level, by the lowest level they appear at, then the most common first.
 const level = new Map([...byChar].map(([c, words]) => [c, words[0].level]))
 const wanted = [...byChar.keys()].filter(c => !have.has(c) && level.get(c) <= upTo)
 for (const c of extra) if (!have.has(c) && !wanted.includes(c)) wanted.push(c)
+// Common characters outside HSK keep the list's own order (by stroke count, so simpler ones come first).
+const common = commonPath ? readFileSync(commonPath, 'utf8').split(/\r?\n/).map(l => l.trim()).filter(han).slice(0, take) : []
+const commonOrder = new Map(common.map((c, i) => [c, i]))
+for (const c of common) if (!have.has(c) && !wanted.includes(c)) wanted.push(c)
 const rank = c => byChar.get(c)?.find(e => e.text === c)?.frequency ?? Math.min(...(byChar.get(c) ?? []).map(e => e.frequency), 1e9)
-wanted.sort((a, b) => (level.get(a) ?? 99) - (level.get(b) ?? 99) || rank(a) - rank(b))
+wanted.sort((a, b) => (level.get(a) ?? 99) - (level.get(b) ?? 99) || (level.has(a) ? rank(a) - rank(b) : (commonOrder.get(a) ?? -1) - (commonOrder.get(b) ?? -1)))
 const library = new Set([...have, ...wanted])
 
 // The syllable a character has in a word, where the word's syllables line up with its characters.
@@ -83,6 +100,9 @@ function usualReading(c) {
   if (best && tone(best) === 5) { const d = cedictOf(c).find(e => plain(mark(e.pinyin)) === plain(best) && !/5$/.test(e.pinyin)); if (d) return mark(d.pinyin) }
   return best
 }
+// How basic a word's other character is: in the library and early in its order first.
+const order = new Map([...library].map((x, i) => [x, i]))
+const partner = (e, c) => { const o = [...e.simplified].find(x => x !== c); return o === undefined ? 0 : order.get(o) ?? 1e6 }
 function reading(c) {
   if (OVERRIDES[c]) return OVERRIDES[c]
   const pinyin = usualReading(c)
@@ -96,7 +116,16 @@ function reading(c) {
   // A character used only inside one word (咖啡, 葡萄): say which word, and what it means.
   const word = (allByChar.get(c) ?? []).find(e => e.text !== c && e.forms.some(f => syllable(f, e.text, c) && meaningOf(f.meanings)))
   const f = word?.forms.find(f => syllable(f, word.text, c) && meaningOf(f.meanings))
-  return f && { pinyin: pinyin && tone(pinyin) !== 5 ? pinyin : syllable(f, word.text, c), meaning: `as in ${word.text}, ${clean(f.meanings)[0]}` }
+  if (f) return { pinyin: pinyin && tone(pinyin) !== 5 ? pinyin : syllable(f, word.text, c), meaning: `as in ${word.text}, ${clean(f.meanings)[0]}` }
+  // A character CC-CEDICT gives only as a name (宋 Song dynasty, 浙 Zhejiang, 邓 a surname).
+  const named = cedict.filter(e => e.simplified === c && /^[A-Z]/.test(e.pinyin))
+  const sense = named.flatMap(e => e.english.flatMap(m => m.split(/;\s*/))).map(m => m.replace(/\(.*?\)\s*/g, '').replace(/\[.*?\]/g, '').replace(/^abbr\. for /i, '').replace(/[\u4e00-\u9fff]+\|/g, '').trim())
+  const pick = sense.find(m => m && !/^(surname|variant|old variant|see )/i.test(m) && m.length <= 40) ?? sense.find(m => /^surname/i.test(m) && m.length <= 40)
+  if (pick && named[0]) return { pinyin: mark(named[0].pinyin.toLowerCase()), meaning: pick }
+  // Outside HSK: a character used only inside one CC-CEDICT word (柠檬, 蜻蜓), named by that word.
+  const two = cedict.filter(e => e.simplified.length === 2 && e.simplified.includes(c) && usable(e) && meaningOf(e.english))
+    .sort((a, b) => partner(a, c) - partner(b, c) || meaningOf(a.english).length - meaningOf(b.english).length)[0]
+  if (two) { const s = two.pinyin.split(' ')[[...two.simplified].indexOf(c)]; if (s && !/5$/.test(s)) return { pinyin: mark(s.toLowerCase()), meaning: `as in ${two.simplified}, ${meaningOf(two.english)}` } }
 }
 function example(c, pinyin) {
   // A two-character HSK word with one clear reading and meaning, using the character's reading, ideally made only
@@ -124,7 +153,7 @@ const setFor = new Map()
 for (const c of wanted) {
   const r = reading(c), ex = EXAMPLE_OVERRIDES[c] ?? (r && (example(c, r.pinyin) ?? selfExample(c, r)))
   if (!r || !ex) { skipped.push(c + (r ? "(no example)" : "(no reading)")); continue }
-  const lvl = level.get(c) ?? 7, group = lvl <= upTo ? `HSK ${lvl}` : 'Beyond HSK 6'
+  const lvl = level.get(c) ?? 7, group = lvl <= upTo ? `HSK ${lvl}` : commonOrder.has(c) && !extra.includes(c) ? 'Everyday characters' : 'Beyond HSK 6'
   counts[group] = (counts[group] ?? 0) + 1
   if (!setFor.has(group) || counts[group] % 40 === 1) setFor.set(group, ++set)
   list.push({ hanzi: c, pinyin: r.pinyin, meaning: r.meaning, group, level: setFor.get(group) })

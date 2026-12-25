@@ -10,6 +10,6 @@
   "unmatched": "Unlisted in the imported source; not an inferred proficiency level",
   "officialSupplement": "scripts/hsk-official-supplement.json",
   "topicSource": "Curated in scripts/word-topics.json",
-  "words": 1672,
-  "matched": 1470
+  "words": 3152,
+  "matched": 2224
 }
