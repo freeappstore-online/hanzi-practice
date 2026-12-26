@@ -51,7 +51,7 @@ test('a faint outline shows the pinyin and meaning while drawing, and skips thei
 })
 
 test('a readable outline keeps the pinyin and meaning hidden for their questions',async({page})=>{
-  const {screen,c}=await cardAt(page,2)
+  const {screen,c}=await cardAt(page,1)
   await expect(page.getByTestId('card-pinyin')).toHaveCount(0)
   await expect(page.getByTestId('card-meaning')).toHaveCount(0)
   await drawOnCard(page,c)

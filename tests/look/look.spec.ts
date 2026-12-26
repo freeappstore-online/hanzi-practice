@@ -1,5 +1,5 @@
 import {test,expect,type Page} from '@playwright/test'
-import {mkdirSync,writeFileSync} from 'node:fs'
+import {mkdirSync,readFileSync,writeFileSync} from 'node:fs'
 
 // Pictures and measurements to look at by hand (run by .github/workflows/look.yml, not by the deploy).
 test.skip(!process.env.LOOK,'Only for the look workflow')
@@ -66,4 +66,49 @@ for(const width of [320,375,390,430])test(`nothing past the edge at ${width} wid
   }
   writeFileSync(`${OUT}/edge-${width}.json`,JSON.stringify(report,null,1))
   console.log(`EDGE ${width}`,JSON.stringify(report))
+})
+
+async function drawOnCard(page:Page,character:string,index=0) {
+  const board=page.getByRole('img',{name:/Draw (the )?character/}).nth(index)
+  const box=(await board.boundingBox())!,padding=20,scale=(box.width-padding*2)/1024
+  const data=JSON.parse(readFileSync(`web/public/characters/${character}.json`,'utf8'))
+  for(const points of data.medians){
+    const coords=points.map(([x,y]:number[])=>({x:box.x+padding+x*scale,y:box.y+padding+(900-y)*scale}))
+    await page.mouse.move(coords[0].x,coords[0].y);await page.mouse.down()
+    for(const point of coords.slice(1))await page.mouse.move(point.x,point.y,{steps:2})
+    await page.mouse.up()
+  }
+}
+
+for(const width of [320,375,390])test(`nothing past the edge on question screens, faint cues and after turning, ${width} wide`,async({page})=>{
+  test.setTimeout(400_000)
+  const phone={width,height:Math.round(width*2.16)}
+  await page.setViewportSize(phone)
+  const report:Record<string,string[]>={}
+  await page.goto('/')
+  for(const text of ['lg','xl','xxl'])for(const answerSize of ['m','xl'])for(const word of [false,true]){
+    await page.evaluate(a=>localStorage.setItem('hanzi-practice:appearance',JSON.stringify({answerSize:a,answerCount:4,guides:'clear'})),answerSize)
+    const tag=`${width} text=${text} answers=${answerSize} ${word?'word':'char'}`
+    // Faint level: pinyin and meaning show above the board.
+    const screen=await open(page,{options:{outline:true,meaning:true,pinyin:true,fadeOver:5,partsSize:'xl',words:true},text,added:word?['中国']:[],run:3})
+    report[`${tag} faint`]=await offenders(page)
+    if(text==='xxl')await page.screenshot({path:`${OUT}/faint-${width}-${text}-${answerSize}-${word?'word':'char'}.png`})
+    // Turned sideways and back.
+    await page.setViewportSize({width:phone.height,height:phone.width});await page.waitForTimeout(300)
+    await page.setViewportSize(phone);await page.waitForTimeout(300)
+    report[`${tag} turned`]=await offenders(page)
+    // Question screens.
+    const c=(await screen.getAttribute('data-character'))!
+    await open(page,{options:{outline:true,meaning:true,pinyin:true,fadeOver:5,partsSize:'xl',words:true},text,added:word?['中国']:[]})
+    const chars=[...((await screen.getAttribute('data-character'))!)]
+    for(let i=0;i<chars.length;i++){await drawOnCard(page,chars[i],i);await page.waitForTimeout(300)}
+    const phase=await screen.getAttribute('data-phase')
+    report[`${tag} ${phase}`]=await offenders(page)
+    if(text==='xxl')await page.screenshot({path:`${OUT}/question-${width}-${text}-${answerSize}-${word?'word':'char'}.png`})
+    void c
+    // Dictionary.
+    await page.getByRole('button',{name:'Dictionary'}).click();await page.waitForTimeout(300)
+    report[`${tag} dictionary`]=await offenders(page)
+  }
+  console.log(`EDGE2 ${width}`,JSON.stringify(Object.fromEntries(Object.entries(report).filter(([,v])=>v.length))))
 })

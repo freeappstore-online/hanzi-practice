@@ -16,7 +16,7 @@ export function hintFade(run:number|undefined,over:number):HintFade {
   return {level,steps,fraction:f,outline:round2(1-f),hint:round2(1-.7*f),extraMisses:Math.round(4*f),autoHint:f<1,speed:round2(2+4*f),blur:Math.round(60*f),warp:Math.round(340*f)}
 }
 /** From this far toward the hardest level the outline and hints are too faint and warped to read. */
-export const FAINT_FROM=0.5
+export const FAINT_FROM=0.35
 export const isFaint=(fade:HintFade)=>fade.steps>0&&fade.fraction>=FAINT_FROM
 /** Whether a card at this level counts toward mastery: the hardest level, or any card when it never gets harder. */
 export const atHardest=(fade:HintFade)=>!fade.steps||fade.fraction>=1
