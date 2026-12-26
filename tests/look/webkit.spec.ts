@@ -118,3 +118,18 @@ for(const mode of ['tab','installed'] as const)for(const phone of phones)test(`W
   writeFileSync(`${OUT}/wk-${mode}-${phone.name}.json`,JSON.stringify(report,null,1))
   console.log(`WEBKIT ${mode} ${phone.name} checked=${Object.keys(report).length}`,JSON.stringify(found))
 })
+
+test('WebKit board size after drawing, iPhone SE, largest text',async({page})=>{
+  test.setTimeout(120_000)
+  await installed(page)
+  await page.setViewportSize({width:320,height:568})
+  const screen=await open(page,{text:'xxl',word:false,answerSize:'m'})
+  const probe=()=>page.evaluate(()=>[...document.querySelectorAll<HTMLElement>('[data-testid=board]')].map(b=>{
+    const t=b.querySelector<HTMLElement>('[role=img]')!,svg=t.querySelector('svg'),g=svg?.querySelector('g')
+    return {board:Math.round(b.getBoundingClientRect().width),style:b.style.width,target:t.clientWidth,targetH:t.clientHeight,svgW:svg?.getAttribute('width'),svgBox:Math.round(svg?.getBoundingClientRect().width??0),g:g?.getAttribute('transform')}
+  }))
+  console.log('DBG before',JSON.stringify(await probe()))
+  const chars=[...((await screen.getAttribute('data-character'))!)]
+  await drawOnCard(page,chars[0])
+  for(const t of [50,300,1000,3000]){await page.waitForTimeout(t);console.log(`DBG after ${t}`,await screen.getAttribute('data-phase'),JSON.stringify(await probe()))}
+})
