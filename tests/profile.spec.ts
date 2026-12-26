@@ -8,6 +8,7 @@ async function mockSpeech(page:Page, options:{voices?:boolean; fail?:boolean; th
     w.speechCalls=[];w.speechCancels=0
     Object.defineProperty(window,'SpeechSynthesisUtterance',{configurable:true,value:class {text:string;voice=null;lang='';onstart=null;onend=null;onerror=null;constructor(text:string){this.text=text}}})
     let timer:ReturnType<typeof setTimeout>
+    let speaking=false
     const voices=options.voices===false ? [] : [
       {name:'Cantonese',lang:'zh-yue',localService:true},
       {name:'English',lang:'en-US',localService:true},
@@ -15,11 +16,12 @@ async function mockSpeech(page:Page, options:{voices?:boolean; fail?:boolean; th
     ]
     Object.defineProperty(window,'speechSynthesis',{configurable:true,value:{
       getVoices:()=>voices,
+      get speaking(){return speaking},get pending(){return false},
       addEventListener:events.addEventListener.bind(events),removeEventListener:events.removeEventListener.bind(events),
-      cancel:()=>{clearTimeout(timer);w.speechCancels++},
-      speak:(u:any)=>{if(options.throws)throw new Error('Speech service unavailable');w.speechCalls.push({text:u.text,lang:u.lang,voice:u.voice?.name});timer=setTimeout(()=>{
-        if(options.fail)u.onerror?.({error:'synthesis-failed'})
-        else {u.onstart?.();timer=setTimeout(()=>u.onend?.(),1000)}
+      cancel:()=>{clearTimeout(timer);speaking=false;w.speechCancels++},
+      speak:(u:any)=>{if(options.throws)throw new Error('Speech service unavailable');w.speechCalls.push({text:u.text,lang:u.lang,voice:u.voice?.name});speaking=true;timer=setTimeout(()=>{
+        if(options.fail){speaking=false;u.onerror?.({error:'synthesis-failed'})}
+        else {u.onstart?.();timer=setTimeout(()=>{speaking=false;u.onend?.()},1000)}
       },options.delay ?? 0)},
     }})
   },options)
@@ -88,13 +90,22 @@ test('a word without a recording skips missing files and uses browser speech',as
   await expect.poll(()=>page.evaluate(()=>(window as any).speechCancels)).toBeGreaterThan(0)
 })
 test('an unavailable Mandarin voice falls back and disabled sources are skipped',async({page})=>{
-  await mockSpeech(page,{voices:false})
+  await mockSpeech(page,{voices:false,fail:true})
   await page.addInitScript(key=>localStorage.setItem(key,JSON.stringify({order:['browser','kokoro','recordings'],disabled:['kokoro']})),key)
   await openLibrary(page)
   await page.getByRole('button',{name:'Pronounce yī',exact:true}).click()
   await expect.poll(()=>page.locator('audio').first().evaluate((el:HTMLAudioElement)=>el.currentTime)).toBeGreaterThan(0)
   await expect(page.locator('audio').first()).toHaveAttribute('src','/audio/v2/4e00.mp3')
-  expect(await page.evaluate(()=>(window as any).speechCalls)).toEqual([])
+  expect(await page.evaluate(()=>(window as any).speechCalls)).toEqual([{text:'一',lang:'zh-CN'}])
+})
+test('a phone that lists no voices still speaks with its own Mandarin voice',async({page})=>{
+  // Home-screen apps on iPhone can report an empty voice list although a Mandarin voice is installed.
+  await mockSpeech(page,{voices:false})
+  await page.addInitScript(key=>localStorage.setItem(key,JSON.stringify({order:['browser','kokoro','recordings'],disabled:[]})),key)
+  await openLibrary(page)
+  await page.getByRole('button',{name:'Pronounce yī',exact:true}).click()
+  await expect.poll(()=>page.evaluate(()=>(window as any).speechCalls)).toEqual([{text:'一',lang:'zh-CN'}])
+  await expect(page.locator('audio').first()).not.toHaveAttribute('src',/audio/)
 })
 test('changing character cancels pending fallback and prevents stale speech',async({page})=>{
   await mockSpeech(page)

@@ -39,7 +39,11 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
   const [status,setStatus]=useState('')
   const [voice,setVoice]=useState('')
   useEffect(()=>{
-    const refresh=()=>setVoice(mandarinVoices()[0]?.name ?? 'No Mandarin browser voice available')
+    const refresh=()=>{
+      let listed=0
+      try {listed='speechSynthesis' in globalThis ? speechSynthesis.getVoices().length : 0} catch {/* none listed */}
+      setVoice(mandarinVoices()[0]?.name ?? (listed ? 'No Mandarin browser voice available' : "The device's own Mandarin voice"))
+    }
     refresh()
     if('speechSynthesis' in globalThis) speechSynthesis.addEventListener('voiceschanged',refresh)
     return ()=>{if('speechSynthesis' in globalThis)speechSynthesis.removeEventListener('voiceschanged',refresh);stopPlayback(player)}

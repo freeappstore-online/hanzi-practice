@@ -20,6 +20,10 @@ export function mandarinVoices() {
   } catch {return []}
 }
 let active: {owner:object;cancel:()=>void} | null = null
+let lastCancel=0
+function cancelSpeech(){
+  try {if(speechSynthesis.speaking || speechSynthesis.pending){speechSynthesis.cancel();lastCancel=Date.now()}} catch {/* nothing to cancel */}
+}
 export function stopPlayback(owner?:object) {
   if(active && (!owner || active.owner===owner)) { const previous=active; active=null;previous.cancel() }
 }
@@ -53,23 +57,37 @@ export function playPronunciation(player: HTMLAudioElement, owner: object, item:
       let utterance:SpeechSynthesisUtterance | null=null
       let timer:ReturnType<typeof setTimeout>
       let voiceTimer:ReturnType<typeof setTimeout>
-      const speak=()=>{
+      let delayTimer:ReturnType<typeof setTimeout>
+      const say=(voice:SpeechSynthesisVoice|null)=>{
         if(stopped || settled || utterance)return
-        const voice=mandarinVoices()[0]
-        if(!voice)return
-        clearTimeout(voiceTimer);speechSynthesis.removeEventListener('voiceschanged',speak)
-        utterance=new SpeechSynthesisUtterance(item.text);utterance.voice=voice;utterance.lang=voice.lang
+        clearTimeout(voiceTimer);speechSynthesis.removeEventListener('voiceschanged',onVoices)
+        utterance=new SpeechSynthesisUtterance(item.text)
+        // Home-screen apps on iPhone often list no voices at all, though the phone has a Mandarin one.
+        // With no voice named, the phone picks its own voice for the language.
+        if(voice){utterance.voice=voice;utterance.lang=voice.lang} else utterance.lang='zh-CN'
         utterance.onstart=()=>{clearTimeout(timer);timer=setTimeout(fail,15000);if(!stopped)callbacks.started('browser')}
         utterance.onend=()=>finish();utterance.onerror=()=>fail()
         timer=setTimeout(fail,5000)
-        try {speechSynthesis.speak(utterance)} catch {fail()}
+        const go=()=>{if(stopped || settled)return;try {speechSynthesis.speak(utterance!)} catch {fail()}}
+        // iPhones drop an utterance that is started right after the previous one was cancelled.
+        const wait=lastCancel+250-Date.now()
+        if(wait>0) delayTimer=setTimeout(go,wait); else go()
       }
+      const onVoices=()=>{const voice=mandarinVoices()[0];if(voice)say(voice)}
       clearCurrent=()=>{
-        clearTimeout(timer);clearTimeout(voiceTimer);speechSynthesis.removeEventListener('voiceschanged',speak)
-        if(utterance){utterance.onstart=null;utterance.onend=null;utterance.onerror=null;speechSynthesis.cancel()}
+        clearTimeout(timer);clearTimeout(voiceTimer);clearTimeout(delayTimer);speechSynthesis.removeEventListener('voiceschanged',onVoices)
+        if(utterance){utterance.onstart=null;utterance.onend=null;utterance.onerror=null;cancelSpeech()}
       }
-      voiceTimer=setTimeout(fail,1000)
-      speechSynthesis.addEventListener('voiceschanged',speak);speak()
+      let listed:SpeechSynthesisVoice[]=[]
+      try {listed=speechSynthesis.getVoices()} catch {/* treated as an empty list */}
+      const voice=mandarinVoices()[0]
+      if(voice) say(voice)
+      else if(!listed.length) say(null)
+      else {
+        // Voices are listed but none is Mandarin yet: wait briefly for the list to finish loading.
+        voiceTimer=setTimeout(fail,1000)
+        speechSynthesis.addEventListener('voiceschanged',onVoices)
+      }
     }
   }
   next(0)
