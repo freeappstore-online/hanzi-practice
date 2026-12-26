@@ -132,4 +132,12 @@ test('WebKit board size after drawing, iPhone SE, largest text',async({page})=>{
   const chars=[...((await screen.getAttribute('data-character'))!)]
   await drawOnCard(page,chars[0])
   for(const t of [50,300,1000,3000]){await page.waitForTimeout(t);console.log(`DBG after ${t}`,await screen.getAttribute('data-phase'),JSON.stringify(await probe()))}
+  const board=page.getByTestId('board').first()
+  await board.screenshot({path:`${OUT}/dbg-0-stale.png`})
+  console.log('DBG groups',await page.evaluate(()=>[...document.querySelectorAll('[data-testid=board] svg > g')].map(g=>g.getAttribute('transform')+' kids='+g.childElementCount+' style='+(g.getAttribute('style')??'')).join(' | ')))
+  console.log('DBG filters',await page.evaluate(()=>[...document.querySelectorAll('[data-testid=board] [filter],[data-testid=board] [style*=filter],[data-testid=board] [mask],[data-testid=board] filter')].map(e=>e.tagName+' '+(e.getAttribute('filter')??e.getAttribute('style')??'')+' '+[...e.attributes].map(a=>a.name+'='+a.value.slice(0,60)).join(',')).join(' | ')))
+  await page.evaluate(()=>{const svg=document.querySelector<SVGSVGElement>('[data-testid=board] svg')!;svg.style.display='none';void svg.getBoundingClientRect();svg.style.display=''})
+  await page.waitForTimeout(200);await board.screenshot({path:`${OUT}/dbg-1-display.png`})
+  await page.evaluate(()=>{const svg=document.querySelector<SVGSVGElement>('[data-testid=board] svg')!;svg.parentElement!.append(svg)})
+  await page.waitForTimeout(200);await board.screenshot({path:`${OUT}/dbg-2-reappend.png`})
 })
