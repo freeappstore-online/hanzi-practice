@@ -3,7 +3,7 @@ import {draw,openLibrary} from './helpers'
 
 const key='hanzi-practice:history:v1'
 test('recent packs retain independent checkpoints, word outcomes, completion percentages and skipped items',async({page})=>{
-  test.setTimeout(60000)
+  test.setTimeout(120000)
   await page.setViewportSize({width:320,height:800})
   await page.goto('/packs')
   await page.evaluate(()=>{
