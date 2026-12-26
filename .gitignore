@@ -13,3 +13,4 @@ dist
 # Browser test artifacts
 test-results/
 playwright-report/
+look-results

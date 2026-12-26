@@ -1,0 +1,25 @@
+name: Look
+
+# Pictures of the practice screen at phone sizes, for a person to look at. Run by hand.
+on:
+  workflow_dispatch:
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: pnpm exec playwright install --with-deps chromium
+      - run: LOOK=1 pnpm exec playwright test tests/look --workers=4
+        continue-on-error: true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: look
+          path: look-results
