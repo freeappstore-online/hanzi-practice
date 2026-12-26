@@ -331,5 +331,8 @@ html, body { height: 100%; overflow: hidden; }
 #root, #root > div:first-child { width: 100%; max-width: 100vw; min-width: 0; }
 
 /* The drawing fills its box and scales with it (viewBox set in draw-quiz.ts), so its own size never
- * widens the box or the page while the box shrinks to the answer screen. */
-[data-testid="board"] > [role="img"] > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+ * widens the box or the page while the box shrinks to the answer screen.
+ * Not on a phone on its side, where the drawing's own size sets how wide the boards' column is. */
+@media not all and (orientation: landscape) and (max-height: 540px) {
+  [data-testid="board"] > [role="img"] > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+}
