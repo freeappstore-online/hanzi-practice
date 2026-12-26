@@ -14,7 +14,12 @@ const OPTIONS={outline:true,meaning:true,pinyin:true,fadeOver:5,partsSize:'xl',w
 const installed=(page:Page)=>page.addInitScript(()=>{
   Object.defineProperty(navigator,'standalone',{get:()=>true})
   const real=window.matchMedia.bind(window)
-  window.matchMedia=(q:string)=>/display-mode:\s*standalone/.test(q)?{...real('(min-width:0px)'),media:q,matches:true} as MediaQueryList:real(q)
+  window.matchMedia=(q:string)=>{
+    if(!/display-mode:\s*standalone/.test(q))return real(q)
+    const m=real('all')
+    return {matches:true,media:q,onchange:null,addEventListener:m.addEventListener.bind(m),removeEventListener:m.removeEventListener.bind(m),
+      addListener:m.addListener.bind(m),removeListener:m.removeListener.bind(m),dispatchEvent:m.dispatchEvent.bind(m)} as MediaQueryList
+  }
   const add=()=>{const s=document.createElement('style');s.textContent='html,body{height:100vh}html{background-color:var(--panel)}';document.head.append(s)}
   if(document.head)add();else document.addEventListener('DOMContentLoaded',add)
 })
@@ -94,6 +99,7 @@ for(const mode of ['tab','installed'] as const)for(const phone of phones)test(`W
     report[`${tag} ${await screen.getAttribute('data-phase')}`]=await offenders(page)
     if(text==='xxl')await page.screenshot({path:`${OUT}/${file}-question.png`})
   }
+  writeFileSync(`${OUT}/wk-${mode}-${phone.name}.json`,JSON.stringify(report,null,1))
   // Text size changed in Settings, then back to Practice without a reload.
   await open(page,{text:'default',word:false,answerSize:'m'})
   await page.goto('/profile')
@@ -101,12 +107,12 @@ for(const mode of ['tab','installed'] as const)for(const phone of phones)test(`W
   for(let i=0;i<4;i++){
     await textButton.click();await page.waitForTimeout(200)
     const label=await textButton.evaluate(b=>b.getAttribute('aria-label')||b.getAttribute('title')||b.textContent)
-    await page.getByRole('link',{name:'Practice'}).click()
+    await page.getByRole('link',{name:'Practice',exact:true}).click()
     await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-strokes',/^0\/[1-9]/)
     await page.waitForTimeout(400)
     report[`${mode} ${phone.name} after Settings ${label}`]=await offenders(page)
     if(report[`${mode} ${phone.name} after Settings ${label}`].length)await page.screenshot({path:`${OUT}/wk-${mode}-${phone.name}-settings-${i}.png`})
-    await page.getByRole('link',{name:'Settings'}).click()
+    await page.getByRole('link',{name:'Settings',exact:true}).click()
   }
   const found=Object.fromEntries(Object.entries(report).filter(([,v])=>v.length))
   writeFileSync(`${OUT}/wk-${mode}-${phone.name}.json`,JSON.stringify(report,null,1))
