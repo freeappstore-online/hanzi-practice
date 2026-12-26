@@ -103,9 +103,13 @@ test('a phone that lists no voices still speaks with its own Mandarin voice',asy
   await mockSpeech(page,{voices:false})
   await page.addInitScript(key=>localStorage.setItem(key,JSON.stringify({order:['browser','kokoro','recordings'],disabled:[]})),key)
   await openLibrary(page)
+  const recordings:string[]=[]
+  page.on('request',request=>{if(/\/audio\/(v2|kokoro)\//.test(request.url()))recordings.push(request.url())})
   await page.getByRole('button',{name:'Pronounce yī',exact:true}).click()
   await expect.poll(()=>page.evaluate(()=>(window as any).speechCalls)).toEqual([{text:'一',lang:'zh-CN'}])
-  await expect(page.locator('audio').first()).not.toHaveAttribute('src',/audio/)
+  // The voice started, so no later source is tried.
+  await page.waitForTimeout(1500)
+  expect(recordings).toEqual([])
 })
 test('changing character cancels pending fallback and prevents stale speech',async({page})=>{
   await mockSpeech(page)
