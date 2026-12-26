@@ -119,25 +119,3 @@ for(const mode of ['tab','installed'] as const)for(const phone of phones)test(`W
   console.log(`WEBKIT ${mode} ${phone.name} checked=${Object.keys(report).length}`,JSON.stringify(found))
 })
 
-test('WebKit board size after drawing, iPhone SE, largest text',async({page})=>{
-  test.setTimeout(120_000)
-  await installed(page)
-  await page.setViewportSize({width:320,height:568})
-  const screen=await open(page,{text:'xxl',word:false,answerSize:'m'})
-  const probe=()=>page.evaluate(()=>[...document.querySelectorAll<HTMLElement>('[data-testid=board]')].map(b=>{
-    const t=b.querySelector<HTMLElement>('[role=img]')!,svg=t.querySelector('svg'),g=svg?.querySelector('g')
-    return {board:Math.round(b.getBoundingClientRect().width),style:b.style.width,target:t.clientWidth,targetH:t.clientHeight,svgW:svg?.getAttribute('width'),svgBox:Math.round(svg?.getBoundingClientRect().width??0),g:g?.getAttribute('transform')}
-  }))
-  console.log('DBG before',JSON.stringify(await probe()))
-  const chars=[...((await screen.getAttribute('data-character'))!)]
-  await drawOnCard(page,chars[0])
-  for(const t of [50,300,1000,3000]){await page.waitForTimeout(t);console.log(`DBG after ${t}`,await screen.getAttribute('data-phase'),JSON.stringify(await probe()))}
-  const board=page.getByTestId('board').first()
-  await board.screenshot({path:`${OUT}/dbg-0-stale.png`})
-  console.log('DBG groups',await page.evaluate(()=>[...document.querySelectorAll('[data-testid=board] svg > g')].map(g=>g.getAttribute('transform')+' kids='+g.childElementCount+' style='+(g.getAttribute('style')??'')).join(' | ')))
-  console.log('DBG filters',await page.evaluate(()=>[...document.querySelectorAll('[data-testid=board] [filter],[data-testid=board] [style*=filter],[data-testid=board] [mask],[data-testid=board] filter')].map(e=>e.tagName+' '+(e.getAttribute('filter')??e.getAttribute('style')??'')+' '+[...e.attributes].map(a=>a.name+'='+a.value.slice(0,60)).join(',')).join(' | ')))
-  await page.evaluate(()=>{const svg=document.querySelector<SVGSVGElement>('[data-testid=board] svg')!;svg.style.display='none';void svg.getBoundingClientRect();svg.style.display=''})
-  await page.waitForTimeout(200);await board.screenshot({path:`${OUT}/dbg-1-display.png`})
-  await page.evaluate(()=>{const svg=document.querySelector<SVGSVGElement>('[data-testid=board] svg')!;svg.parentElement!.append(svg)})
-  await page.waitForTimeout(200);await board.screenshot({path:`${OUT}/dbg-2-reappend.png`})
-})

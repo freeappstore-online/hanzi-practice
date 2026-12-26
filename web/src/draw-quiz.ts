@@ -38,7 +38,11 @@ export function useDrawQuiz(node:RefObject<HTMLDivElement|null>,{text,outline,pr
       charDataLoader:loadCharacterData,strokeAnimationSpeed:1,delayBetweenStrokes:250})
     writer.current=w
     const seed=Math.floor(Math.random()*1000)
-    const resize=new ResizeObserver(()=>{const s=target.clientWidth;if(s){w.updateDimensions({width:s,height:s,padding:20});applyFog(target,fade,seed)}})
+    // The drawing scales with its box (index.css), so when the box shrinks after drawing it never sticks out
+    // or shows big for a moment before the size below catches up, as Safari's engine showed.
+    const fit=(s:number)=>target.querySelector('svg')?.setAttribute('viewBox',`0 0 ${s} ${s}`)
+    fit(size)
+    const resize=new ResizeObserver(()=>{const s=target.clientWidth;if(s){w.updateDimensions({width:s,height:s,padding:20});fit(s);applyFog(target,fade,seed)}})
     resize.observe(target)
     void w.setCharacter(text).then(()=>w.getCharacterData()).then(data=>{
       if(canceled)return
