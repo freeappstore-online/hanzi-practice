@@ -105,7 +105,7 @@ test('at the hardest level a clue stays: the meaning for a character with no par
   await expect.poll(async()=>(await stat(page,c)).clean).toBe(1)
 })
 test('at the hardest level the part clue shows one part of a character that has them',async({page})=>{
-  await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({meaning:true})))
+  await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({meaning:true,faintCue:false})))
   await seedRun(page,5)
   await drawOnCard(page)
   const screen=page.getByTestId('practice-screen')
@@ -121,7 +121,7 @@ test('at the hardest level the part clue shows one part of a character that has 
   await expect(page.getByTestId('card-meaning')).toHaveCount(0)
 })
 test('the clue can be turned off',async({page})=>{
-  await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({meaning:true,clue:'off'})))
+  await page.addInitScript(()=>localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({meaning:true,clue:'off',faintCue:false})))
   await seedRun(page,5)
   await expect(page.getByTestId('practice-screen')).toHaveAttribute('data-hardest','true')
   await expect(page.getByTestId('card-meaning')).toHaveCount(0)

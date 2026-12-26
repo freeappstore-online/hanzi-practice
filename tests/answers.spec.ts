@@ -50,7 +50,7 @@ for(const phone of [{width:375,height:667},{width:390,height:844},{width:430,hei
       await page.goto('/')
       await page.evaluate(([answerSize,answerCount])=>{
         localStorage.setItem('hanzi-practice:appearance',JSON.stringify({answerSize,answerCount}))
-        localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({direction:'sound',outline:true,meaning:true,pinyin:false}))
+        localStorage.setItem('hanzi-practice:cards-options',JSON.stringify({direction:'sound',outline:true,meaning:true,pinyin:false,faintCue:false}))
       },[answerSize,answerCount] as const)
       await page.reload()
       await drawOnCard(page)

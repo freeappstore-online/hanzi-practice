@@ -229,7 +229,8 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
   const faint=options.faintCue&&isFaint(fade)
   if(drawing){
     meaningGiven.current=(needsClue&&clue.meaning)||(faint&&plan.ask.meaning)
-    pinyinGiven.current=faint&&plan.ask.pinyin
+    // Written from the meaning, the meaning is already the cue, so the pronunciation question stays.
+    pinyinGiven.current=faint&&!english&&plan.ask.pinyin
   }
   const hideMeaning=!meaningGiven.current&&(hidden('meaning')||(!english&&phase==='pinyin'&&!options.meaningOnPinyin)),hidePinyin=!pinyinGiven.current&&(hidden('pinyin')||(english&&drawing))
   // The outer card has no frame (more room for the answers); a wrong stroke flashes the drawing box red.

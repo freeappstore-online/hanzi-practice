@@ -70,3 +70,17 @@ test('the hardest level of a two-character word shows its pinyin and meaning too
   await expect(page.getByTestId('card-pinyin')).toBeVisible()
   await expect(page.getByTestId('card-meaning')).toBeVisible()
 })
+
+for(const width of [320,375])test(`at the largest text and answer sizes nothing runs past the edge at ${width} wide, words and faint cues included`,async({page})=>{
+  test.setTimeout(90_000)
+  await page.setViewportSize({width,height:Math.round(width*2.16)})
+  await page.goto('/')
+  await page.evaluate(()=>{localStorage.setItem('stores-text-size','xxl');localStorage.setItem('hanzi-practice:appearance',JSON.stringify({answerSize:'xl',answerCount:4,guides:'clear'}))})
+  for(const added of [[],['中国']]){
+    await cardAt(page,3,{partsSize:'xl'},added)
+    await expect(page.getByTestId('card-meaning')).toBeVisible()
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+    const board=(await page.getByTestId('board').first().boundingBox())!
+    expect(board.x).toBeGreaterThanOrEqual(0);expect(board.x+board.width).toBeLessThanOrEqual(width)
+  }
+})
