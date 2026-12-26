@@ -16,7 +16,7 @@ import { isRetired, readCardStats, recordCardResult, unretire, useCardStats } fr
 import { readAdded } from './added'
 import { RECENT_LIMIT, pickCard, practiceOrder, readRecent, saveRecent } from './progression'
 import { setPracticeBusy } from './busy'
-import { atHardest, hintFade, type HintFade } from './hint-fade'
+import { atHardest, hintFade, isFaint, type HintFade } from './hint-fade'
 import { makeChoices, type ChoiceItem } from './choices'
 import { useFitAnswers } from './fit-answers'
 import { useBoardFit } from './board-fit'
@@ -93,7 +93,7 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
   // Picked once per attempt, so the clue that stays at the hardest level can change each time.
   const clueSeed=useMemo(()=>Math.floor(Math.random()*1000),[restartKey])
   // The meaning question is skipped when the meaning was the clue while drawing.
-  const meaningGiven=useRef(false)
+  const meaningGiven=useRef(false),pinyinGiven=useRef(false)
   const attempt=useRef<ReviewEvent|null>(null),hints=useRef(0),missed=useRef(false),partMistakes=useRef([0,0]),lastDraw=useRef<{clean:boolean;mode:ReviewEvent['mode']}|null>(null)
   const advanceTimer=useRef<ReturnType<typeof setTimeout>>(undefined),flashTimer=useRef<ReturnType<typeof setTimeout>>(undefined)
   const live=useRef<{onCharacterComplete:typeof onCharacterComplete;onReviewEvent:typeof onReviewEvent;stats:StudyStats;options:PracticeOptions;item:StudyItem;appearance:typeof appearance}>({onCharacterComplete,onReviewEvent,stats,options,item,appearance})
@@ -124,7 +124,7 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
   const nextRound=(from:Phase,delay:number)=>{
     const o=live.current.options,cur=live.current.item
     const order:Phase[]=roundOrder(o)
-    const upcoming=order.slice(from==='draw'?0:order.indexOf(from)+1).find(p=>planRef.current.ask[p as 'meaning'|'pinyin']&&!(p==='meaning'&&meaningGiven.current))
+    const upcoming=order.slice(from==='draw'?0:order.indexOf(from)+1).find(p=>planRef.current.ask[p as 'meaning'|'pinyin']&&!(p==='meaning'&&meaningGiven.current)&&!(p==='pinyin'&&pinyinGiven.current))
     // Written from the meaning with no question after it: say the word as the card ends.
     if(!upcoming){if(planRef.current.prompt==='meaning'&&from==='draw')play(cur.text);finish(delay);return}
     clearTimeout(advanceTimer.current)
@@ -222,8 +222,16 @@ export function PracticeCards({stats,onCharacterComplete,onWordComplete,onReview
   // others can still be told apart: a part, or the meaning if it is hidden while drawing.
   const needsClue=!english&&hidden('meaning')
   const clue=drawClue(partsOf(chars[part]??item.text),partsToShow(options.parts,fade.fraction),needsClue?options.clue:'off',clueSeed+part,options.outline)
-  meaningGiven.current=needsClue&&clue.meaning
-  const hideMeaning=!meaningGiven.current&&(hidden('meaning')||(!english&&phase==='pinyin'&&!options.meaningOnPinyin)),hidePinyin=hidden('pinyin')||(english&&drawing)
+  // Once the outline and hints are too faint to read, the pinyin and the meaning show while drawing too,
+  // so a character that sounds like others can still be told apart (Settings > Practice).
+  // A question whose answer was on screen is skipped for this card, and not scored either way.
+  // Worked out while drawing and kept for the rest of the card.
+  const faint=options.faintCue&&isFaint(fade)
+  if(drawing){
+    meaningGiven.current=(needsClue&&clue.meaning)||(faint&&plan.ask.meaning)
+    pinyinGiven.current=faint&&plan.ask.pinyin
+  }
+  const hideMeaning=!meaningGiven.current&&(hidden('meaning')||(!english&&phase==='pinyin'&&!options.meaningOnPinyin)),hidePinyin=!pinyinGiven.current&&(hidden('pinyin')||(english&&drawing))
   // The outer card has no frame (more room for the answers); a wrong stroke flashes the drawing box red.
   const tone=result==='wrong'?'border-danger bg-danger-soft ring-2 ring-danger':'border-line bg-paper'
   const question=phase==='meaning'?'What does it mean?':phase==='pinyin'?'How is it pronounced?':''

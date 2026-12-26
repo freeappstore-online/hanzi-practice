@@ -81,6 +81,8 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
       <Choice legend="Stroke checking" value={practice.precision} options={PRECISIONS} onChange={precision=>setPractice({precision})}/>
       <Choice legend="Parts shown while drawing" value={String(practice.parts)} options={PARTS_CHOICES.map(n=>({value:String(n),label:n?String(n):'None'}))} onChange={n=>setPractice({parts:Number(n) as PartsShown})}/>
       <p className="text-xs text-muted">The radicals and other parts the character is made of, main ones first. Fewer show as a character gets harder.</p>
+      <Toggle label="Show pinyin and meaning once the outline is faint" checked={practice.faintCue} onChange={()=>setPractice({faintCue:!practice.faintCue})}/>
+      <p className="text-xs text-muted">Once a character's outline and hints are too faint to read, its pinyin and meaning show while you draw. A question whose answer was showing is skipped for that card.</p>
       <Choice legend="Clue once the parts fade out" value={practice.clue} options={CLUE_CHOICES} onChange={clue=>setPractice({clue})}/>
       <p className="text-xs text-muted">When you also guess the meaning, one clue stays as a character gets harder, so you know which of the characters with that sound to draw. A part is picked at random each time. If the clue is the meaning, the meaning question is skipped for that card.</p>
       {(practice.parts>0||practice.clue==='part'||practice.clue==='either')&&<>

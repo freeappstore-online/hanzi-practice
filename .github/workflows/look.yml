@@ -7,6 +7,8 @@ on:
 jobs:
   look:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
@@ -17,9 +19,12 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm build
       - run: pnpm exec playwright install --with-deps chromium
-      - run: LOOK=1 pnpm exec playwright test tests/look --workers=4
+      - run: LOOK=1 pnpm exec playwright test tests/look/look.spec.ts --workers=4
         continue-on-error: true
-      - uses: actions/upload-artifact@v4
-        with:
-          name: look
-          path: look-results
+      # The pictures go on their own branch, look-results, so they can be fetched with git.
+      - run: |
+          cd look-results
+          git init -q -b look-results
+          git -c user.name=look -c user.email=look@users.noreply.github.com commit -qm "Look pictures" --allow-empty
+          git add -A && git -c user.name=look -c user.email=look@users.noreply.github.com commit -qm "Look pictures ${{ github.sha }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" look-results

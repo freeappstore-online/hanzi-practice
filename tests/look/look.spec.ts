@@ -56,6 +56,7 @@ for(const width of [320,375,390,430])test(`nothing past the edge at ${width} wid
   test.setTimeout(300_000)
   await page.setViewportSize({width,height:Math.round(width*2.16)})
   const report:Record<string,string[]>={}
+  await page.goto('/')
   for(const text of ['default','lg','xl','xxl'])for(const answerSize of ['m','xl'])for(const word of [false,true]){
     await page.evaluate(a=>localStorage.setItem('hanzi-practice:appearance',JSON.stringify({answerSize:a,answerCount:4,guides:'clear'})),answerSize)
     await open(page,{options:{outline:true,meaning:true,pinyin:true,fadeOver:5,partsSize:'xl',words:true},text,added:word?['中国']:[]})
@@ -64,4 +65,5 @@ for(const width of [320,375,390,430])test(`nothing past the edge at ${width} wid
     if(text==='xxl'||report[key].length)await page.screenshot({path:`${OUT}/edge-${width}-${text}-${answerSize}-${word?'word':'char'}.png`})
   }
   writeFileSync(`${OUT}/edge-${width}.json`,JSON.stringify(report,null,1))
+  console.log(`EDGE ${width}`,JSON.stringify(report))
 })
