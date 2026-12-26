@@ -90,17 +90,18 @@ test('a word without a recording skips missing files and uses browser speech',as
   await expect.poll(()=>page.evaluate(()=>(window as any).speechCancels)).toBeGreaterThan(0)
 })
 test('an unavailable Mandarin voice falls back and disabled sources are skipped',async({page})=>{
-  await mockSpeech(page,{voices:false,fail:true})
+  await mockSpeech(page,{voices:false})
   await page.addInitScript(key=>localStorage.setItem(key,JSON.stringify({order:['browser','kokoro','recordings'],disabled:['kokoro']})),key)
   await openLibrary(page)
   await page.getByRole('button',{name:'Pronounce yī',exact:true}).click()
   await expect.poll(()=>page.locator('audio').first().evaluate((el:HTMLAudioElement)=>el.currentTime)).toBeGreaterThan(0)
   await expect(page.locator('audio').first()).toHaveAttribute('src','/audio/v2/4e00.mp3')
-  expect(await page.evaluate(()=>(window as any).speechCalls)).toEqual([{text:'一',lang:'zh-CN'}])
+  expect(await page.evaluate(()=>(window as any).speechCalls)).toEqual([])
 })
 test('a phone that lists no voices still speaks with its own Mandarin voice',async({page})=>{
   // Home-screen apps on iPhone can report an empty voice list although a Mandarin voice is installed.
   await mockSpeech(page,{voices:false})
+  await page.addInitScript(()=>Object.defineProperty(navigator,'userAgent',{configurable:true,get:()=>'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148'}))
   await page.addInitScript(key=>localStorage.setItem(key,JSON.stringify({order:['browser','kokoro','recordings'],disabled:[]})),key)
   await openLibrary(page)
   const recordings:string[]=[]

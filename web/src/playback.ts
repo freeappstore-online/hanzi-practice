@@ -21,6 +21,11 @@ export function mandarinVoices() {
 }
 let active: {owner:object;cancel:()=>void} | null = null
 let lastCancel=0
+/** iPhones and iPads, including iPads that report a Mac, where a home-screen app may list no voices. */
+export function appleMobile() {
+  try {return /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform==='MacIntel' && navigator.maxTouchPoints>1)}
+  catch {return false}
+}
 function cancelSpeech(){
   try {if(speechSynthesis.speaking || speechSynthesis.pending){speechSynthesis.cancel();lastCancel=Date.now()}} catch {/* nothing to cancel */}
 }
@@ -63,7 +68,8 @@ export function playPronunciation(player: HTMLAudioElement, owner: object, item:
         clearTimeout(voiceTimer);speechSynthesis.removeEventListener('voiceschanged',onVoices)
         utterance=new SpeechSynthesisUtterance(item.text)
         // Home-screen apps on iPhone often list no voices at all, though the phone has a Mandarin one.
-        // With no voice named, the phone picks its own voice for the language.
+        // With no voice named, the phone picks its own voice for the language. Other devices that list
+        // no voices usually have none, and asking them to speak can hang, so they skip to the next source.
         if(voice){utterance.voice=voice;utterance.lang=voice.lang} else utterance.lang='zh-CN'
         utterance.onstart=()=>{clearTimeout(timer);timer=setTimeout(fail,15000);if(!stopped)callbacks.started('browser')}
         utterance.onend=()=>finish();utterance.onerror=()=>fail()
@@ -82,7 +88,7 @@ export function playPronunciation(player: HTMLAudioElement, owner: object, item:
       try {listed=speechSynthesis.getVoices()} catch {/* treated as an empty list */}
       const voice=mandarinVoices()[0]
       if(voice) say(voice)
-      else if(!listed.length) say(null)
+      else if(!listed.length && appleMobile()) say(null)
       else {
         // Voices are listed but none is Mandarin yet: wait briefly for the list to finish loading.
         voiceTimer=setTimeout(fail,1000)

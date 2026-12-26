@@ -11,7 +11,7 @@ import type { FreeAppStore } from '@freeappstore/sdk'
 import { Button } from './Button'
 import { PracticeIcon } from './PracticeIcon'
 import { SOURCE_NAMES, useAudioSettings, type AudioSource } from './audio-settings'
-import { MODEL_CHARACTERS, mandarinVoices, playPronunciation, stopPlayback } from './playback'
+import { MODEL_CHARACTERS, appleMobile, mandarinVoices, playPronunciation, stopPlayback } from './playback'
 import { EXAMPLES } from './examples'
 import { exampleAudioPath, RECORDED } from './audio'
 import { OfflineStatus } from './OfflineStatus'
@@ -42,7 +42,7 @@ export function Profile({app,navigate}:{app:FreeAppStore;navigate:(href:string)=
     const refresh=()=>{
       let listed=0
       try {listed='speechSynthesis' in globalThis ? speechSynthesis.getVoices().length : 0} catch {/* none listed */}
-      setVoice(mandarinVoices()[0]?.name ?? (listed ? 'No Mandarin browser voice available' : "The device's own Mandarin voice"))
+      setVoice(mandarinVoices()[0]?.name ?? (!listed && appleMobile() ? "The device's own Mandarin voice" : 'No Mandarin browser voice available'))
     }
     refresh()
     if('speechSynthesis' in globalThis) speechSynthesis.addEventListener('voiceschanged',refresh)
