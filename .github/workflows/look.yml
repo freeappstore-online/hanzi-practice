@@ -3,6 +3,10 @@ name: Look
 # Pictures of the practice screen at phone sizes, for a person to look at. Run by hand.
 on:
   workflow_dispatch:
+    inputs:
+      spec:
+        description: Which look file to run
+        default: tests/look/look.spec.ts
 
 jobs:
   look:
@@ -18,8 +22,10 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm build
-      - run: pnpm exec playwright install --with-deps chromium
-      - run: LOOK=1 pnpm exec playwright test tests/look/look.spec.ts --workers=4
+      - run: pnpm exec playwright install --with-deps chromium webkit
+      - run: LOOK=1 pnpm exec playwright test "$SPEC" --workers=4
+        env:
+          SPEC: ${{ inputs.spec }}
         continue-on-error: true
       # The pictures go on their own branch, look-results, so they can be fetched with git.
       - run: |
